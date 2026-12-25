@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "spec": {
+    "order": [
+      "techqa",
+      "rushallu",
+      "cuad",
+      "trivia"
+    ],
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "checkpoint": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+    "model": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "echo": true,
+    "epoch": 4,
+    "thresholds": {
+      "g_thr": 0.5,
+      "tau": 0.5
+    },
+    "cleanup": {
+      "min_len": 3,
+      "merge_gap": 2
+    },
+    "torch": "2.11.0a0+eb65b36914.nv26.02",
+    "data": "331a97a990a02a81cfe06c970e7ad5d7e8e35b66e5e918c4191366faf3b8e6a5",
+    "lengths": "46bd3aa8a8ff5f7307506bbca46b131ec7072b2ae96e0c75d38d521f04fb5e94",
+    "code": {
+      "scripts/rag_transfer_queue.py": "19d2a70420c03c68ba100d8a4a7d2bd84635176005323cb7ee91ffa613494157",
+      "scripts/report_rag_transfer.py": "7386de0a685193f258c589f40fef44a0f5e3e1fc01200a51e847e25dd5f57a1d",
+      "scripts/guardian_gate.py": "ac4c32060b6f64a140f2d572d458b96e58c2b152fa3240c722076503b59edb8c",
+      "scripts/report_guardian_gate.py": "edecf1f2257a25e6f8b6db4daf5177a4aa0ba1b64f8c1ddf98fad99b39d3641b",
+      "shroom/backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+      "shroom/guardian_binary.py": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8",
+      "shroom/scoring.py": "38dca1087bbb705c10ef5f42a3a0ebde4e7dc1aa9be425c2c6c56fd66996a8d3",
+      "shroom/locator.py": "a3bba4f4ca5b50e1d62f80ab3b980d6f173dc179a50bb3c2c3c468318007f652",
+      "shroom/span_types.py": "872a7fdb3df9dfbc319f057b3462f9735bcebd47a364f748bf1955bdf1fa550d"
+    }
+  },
+  "smoke": false,
+  "started": 1798234450.7152412,
+  "current": null,
+  "pending": [],
+  "completed": {
+    "techqa": {
+      "name": "techqa",
+      "n": 314,
+      "positive": 131,
+      "longest": 18829,
+      "tokens": 1892170,
+      "seconds_this_session": 203.98967642057687,
+      "peak_gib": 25.029296875,
+      "sha256": "fc214ae7b02123abd7a6fd1309f18807497c77708890e804319a068560f30ed9",
+      "metrics_sha256": "32580e1cf293fdcf7525a3ced72a1c71b820f58b9b330982fcbf351904766c36",
+      "smoke": false
+    },
+    "rushallu": {
+      "name": "rushallu",
+      "n": 816,
+      "positive": 149,
+      "longest": 3217,
+      "tokens": 1031000,
+      "seconds_this_session": 92.99376637674868,
+      "peak_gib": 22.88671875,
+      "sha256": "fd5c3e86618ca2ecc91d3e573cf57f133b828131d47a14ed6cc12276a64ef75e",
+      "metrics_sha256": "3bd2a03a0d3eb3fea4600780632b961cffa5dea6238da01d617d2a5f1babd048",
+      "smoke": false
+    },
+    "cuad": {
+      "name": "cuad",
+      "n": 510,
+      "positive": 38,
+      "longest": 58060,
+      "tokens": 4673846,
+      "seconds_this_session": 517.7007665047422,
+      "peak_gib": 30.26953125,
+      "sha256": "4365af225625f90a871b0b9e2ed399267cecdb09cc5f921022f69eb50cb282bc",
+      "metrics_sha256": "226e901f2a548557ecd1784ede8eadfe96d18dc5a15916817a07233f0f522fdb",
+      "smoke": false
+    },
+    "trivia": {
+      "name": "trivia",
+      "n": 645,
+      "positive": 224,
+      "longest": 29413,
+      "tokens": 1530036,
+      "seconds_this_session": 172.75771390181035,
+      "peak_gib": 26.48046875,
+      "sha256": "7346c5276f8116aa8d720f6cbc7663da0f543614d42d2f9dd0908a6edc4f239b",
+      "metrics_sha256": "f25aebda2d95419cc15df96a13204e0106b74caa6884a7da45fe15c24d934d96",
+      "smoke": false
+    }
+  },
+  "control_max_delta": 0.005846381187438965,
+  "finished": 1798235449.3543735
+}

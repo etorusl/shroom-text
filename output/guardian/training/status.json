@@ -1,0 +1,34 @@
+{
+  "status": "stopped",
+  "spec": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "order": [
+      "transfer",
+      "scratch"
+    ],
+    "tokens": "2da141165f6f2002bc92020833c9b153a690ce9d10c4ee459c9099691e404a23",
+    "trainer": "1c9a4b8d840fbb28d77bdd8f6eb642f07014176f8dac5e77766323935671bd5c",
+    "runner": "39845809dcfe1b5235e774f5cb0d0a4c3bfc952795a32760533be1bb2c0d74ca",
+    "head": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8"
+  },
+  "smoke": false,
+  "smoke_proof": "runs/guardian-smoke-01",
+  "started": 1798233175.7880135,
+  "jobs": [
+    {
+      "init": "transfer",
+      "status": "stopped",
+      "log": "transfer.log",
+      "started": 1798233175.7888856,
+      "returncode": -15,
+      "finished": 1798234119.79552
+    },
+    {
+      "init": "scratch",
+      "status": "cancelled",
+      "log": "scratch.log"
+    }
+  ],
+  "finished": 1798234119.7955244,
+  "reason": "User requested pause for RAG evaluation"
+}

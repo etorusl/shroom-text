@@ -1,0 +1,33 @@
+{
+  "norms": {
+    "lora": 3.771929979324341,
+    "mix": 0.08229784667491913,
+    "project": 2.7565150260925293,
+    "char_pos": 0.007310771849006414,
+    "refine": 1.4894320964813232,
+    "gru": 0.5604346394538879,
+    "p": 2.886085271835327,
+    "q": 0.0011827240232378244,
+    "bio": 4.253081321716309,
+    "gate": 0.3211672008037567
+  },
+  "datasets": [
+    "ragognize",
+    "ragtruth",
+    "cuad",
+    "techqa",
+    "techqa",
+    "ragtruth",
+    "cuad",
+    "ragognize",
+    "trivia",
+    "ragognize",
+    "trivia",
+    "trivia",
+    "ragognize",
+    "trivia",
+    "ragtruth",
+    "ragognize"
+  ],
+  "untyped": 10
+}

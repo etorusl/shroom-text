@@ -1,0 +1,47 @@
+{
+  "auc_all": {
+    "pairs": 50160,
+    "auc": 0.5705940988835726
+  },
+  "auc_same_kind": {
+    "pairs": 25904,
+    "auc": 0.5492201976528721
+  },
+  "auc_same_origin": {
+    "pairs": 11427,
+    "auc": 0.6077710685219218
+  },
+  "auc_same_kind_origin": {
+    "pairs": 7005,
+    "auc": 0.6875089221984297
+  },
+  "auc_same_kind_origin_domain": {
+    "pairs": 4813,
+    "auc": 0.7301059630168294
+  },
+  "median_error": 0.20882345736026764,
+  "median_negative": 0.1783798187971115,
+  "scores_within_006": 0,
+  "tokens": 3983927,
+  "median": 8367.0,
+  "min_tokens": 247,
+  "max_tokens": 28066,
+  "over_8192": 260,
+  "label_sha256": "24f4b659063514e3e55174181d219b24de6662db76488225471f62f10c04e687",
+  "lengths_sha256": "aea21833dc2a1a07fcb07739ab54c184d23bdb6dafec751e150c694c37389b19",
+  "complete": {
+    "weights": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+    "inputs": "96aea7621f7b4e6b1a24e137ba78a0c5e48337c6faa34b1d5ce0ac4e1eb4b758",
+    "n": 512,
+    "mode": "cuda",
+    "threshold": 0.5,
+    "model": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "echo": true,
+    "torch": "2.11.0a0+eb65b36914.nv26.02",
+    "seed": 13,
+    "control_max_error": 0.005846381187438965,
+    "predictions": "11e0729bdd3a4719f6482020dac5388407461d020a48ef11d87ba2deb6f79fdf",
+    "seconds_this_run": 371.396095007658
+  }
+}

@@ -1,5 +1,7 @@
 # RAGTruth QA · чувствительность к подмене документов
 
+[Все таблицы по контексту](../cf100/TABLES.md) · [Контроль со сменой одного факта](../cf100/RESULTS.md)
+
 **Модель изменила решение для 207 из 295 ответов.** Во всех 207 случаях появились выделенные ошибки. Во всех 50 группах вопросов средняя оценка Gate выросла.
 
 ## Протокол
@@ -46,7 +48,7 @@ python scripts/restore_ragtruth_examples.py
 python scripts/report_rag_context.py
 ```
 
-Для новой оценки на H100 после собственного [обучения](../../RAG_EXPERIMENT.md) укажи его каталог. Скрипт создаёт `$RUN_DIR/dev-context-13` и отказывается перезаписывать его.
+Для новой оценки на H100 после собственного [обучения](PROTOCOL.md) укажи его каталог. Скрипт создаёт `$RUN_DIR/dev-context-13` и отказывается перезаписывать его.
 
 ```bash
 export RUN_DIR=runs/my-training
@@ -54,4 +56,4 @@ bash scripts/rag_context.sh
 .venv-h100/bin/python scripts/report_rag_context.py --run "$RUN_DIR"
 ```
 
-[Сводные данные](comparison.json) · [Попарные результаты](pairs.jsonl)
+[Сводные данные](../../output/ragtruth/comparison.json) · [Попарные результаты](../../output/ragtruth/pairs.jsonl)

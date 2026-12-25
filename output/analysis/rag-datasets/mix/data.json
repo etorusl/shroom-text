@@ -1,0 +1,177 @@
+{
+  "sources": {
+    "ragtruth/test": {
+      "test.jsonl": "7c4ef27c1dd036332d531b884fba9b1cc476e4f151ceeb4edc10315b5f358e61"
+    },
+    "ragognize/test": {
+      "test.jsonl": "5e712c848df2e08dea6e26a0a38ee4d5eeb899abaa214196eeeeced81c75e190"
+    },
+    "techqa/test": {
+      "techqa.parquet": "426f360d12b5d3589b66293c3417d3686a9d69eba3e82938e93d3e1545681264"
+    },
+    "cuad/test": {
+      "cuad.parquet": "37c52fd2b9282b572289c2d42f66fd2fce2b7cf187fe8b3c22f2e90c4b866545"
+    },
+    "trivia/test": {
+      "triviaplus_dataset.parquet": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d"
+    },
+    "rushallu/test": {
+      "sberquad-rag.csv": "f1e9043bb092eeef2c765e52652d40839aeab84268ed3badb0d417fb987d8f6f",
+      "ruscibench-rag.csv": "f44f10e574ce547f832f2215189e40e158d06be3dbeec712926f1c59df60375e"
+    },
+    "ragtruth/dev": {
+      "dev.jsonl": "041fc3db0390391fa47adf8ba1237b77e26b2a7f1c2f2d3b922ee2ad298e2c94"
+    },
+    "ragognize/dev": {
+      "dev.jsonl": "2f6e4751dd9e5c01e0d3fa2a87004a58df11d663e61438672af0434bb28cef8d"
+    },
+    "techqa/dev": {
+      "techqa-validation.parquet": "0a0fe4de7152af123ff482035bd6e495e690cfff0a4843230e082127262599a6"
+    },
+    "cuad/dev": {
+      "cuad-validation.parquet": "04c253f75337e3a93968f576af898997aa53a1597ce7b93a090f68220b941c89"
+    },
+    "trivia/dev": {
+      "triviaplus_dataset.parquet": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d"
+    },
+    "ragtruth/train": {
+      "train.jsonl": "2f082978bd4a97972c7c62ae0f01c98aa7a0460683a65509516b10bc879a8092"
+    },
+    "ragognize/train": {
+      "train.jsonl": "7f0a3a8bb07138d77b38d42b074b93fb65407d10a375a964b0945fdc11681fa1"
+    },
+    "techqa/train": {
+      "techqa-train.parquet": "4a729452c82aabbe14ea8658c43bd23afd6cb8db66f26f00f3aa780b93e12a66"
+    },
+    "cuad/train": {
+      "cuad-train.parquet": "f31b9d0e2ac8e4c92aeaf6e40a68fd53468eedf714341176c710f3c09205026a"
+    },
+    "trivia/train": {
+      "triviaplus_dataset.parquet": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d"
+    }
+  },
+  "held_out_test": {
+    "ragtruth": 875,
+    "ragognize": 11124,
+    "techqa": 314,
+    "cuad": 510,
+    "trivia": 645,
+    "rushallu": 816
+  },
+  "splits": {
+    "dev": {
+      "ragtruth": {
+        "raw": 295,
+        "raw_positive": 99,
+        "n": 295,
+        "positive": 99,
+        "spans": 152,
+        "untyped": 0,
+        "repeated_inputs": 0
+      },
+      "ragognize": {
+        "raw": 712,
+        "raw_positive": 209,
+        "n": 712,
+        "positive": 209,
+        "spans": 288,
+        "untyped": 288,
+        "repeated_inputs": 4
+      },
+      "techqa": {
+        "raw": 304,
+        "raw_positive": 136,
+        "n": 302,
+        "positive": 136,
+        "spans": 904,
+        "untyped": 904,
+        "excluded_test": 2,
+        "repeated_inputs": 0
+      },
+      "cuad": {
+        "raw": 510,
+        "raw_positive": 48,
+        "n": 510,
+        "positive": 48,
+        "spans": 120,
+        "untyped": 120,
+        "repeated_inputs": 0
+      },
+      "trivia": {
+        "raw": 316,
+        "raw_positive": 122,
+        "n": 310,
+        "positive": 121,
+        "spans": 124,
+        "untyped": 0,
+        "excluded_test": 6,
+        "repeated_inputs": 6
+      }
+    },
+    "train": {
+      "ragtruth": {
+        "raw": 4597,
+        "raw_positive": 1447,
+        "n": 4597,
+        "positive": 1447,
+        "spans": 2488,
+        "untyped": 0,
+        "repeated_inputs": 36
+      },
+      "ragognize": {
+        "raw": 6656,
+        "raw_positive": 1896,
+        "n": 6656,
+        "positive": 1896,
+        "spans": 2502,
+        "untyped": 2502,
+        "repeated_inputs": 85
+      },
+      "techqa": {
+        "raw": 1192,
+        "raw_positive": 446,
+        "n": 1148,
+        "positive": 432,
+        "spans": 2796,
+        "untyped": 2796,
+        "excluded_test": 18,
+        "excluded_dev": 26,
+        "repeated_inputs": 0
+      },
+      "cuad": {
+        "raw": 1530,
+        "raw_positive": 128,
+        "n": 1525,
+        "positive": 128,
+        "spans": 350,
+        "untyped": 350,
+        "excluded_test": 5,
+        "repeated_inputs": 0
+      },
+      "trivia": {
+        "raw": 2263,
+        "raw_positive": 777,
+        "n": 2215,
+        "positive": 752,
+        "spans": 787,
+        "untyped": 0,
+        "excluded_dev": 17,
+        "excluded_test": 24,
+        "repeated_inputs": 53,
+        "excluded_conflicting": 7
+      }
+    }
+  },
+  "outputs": {
+    "dev": {
+      "sha256": "9c5c25828fe18a4252f4c2e64547bfdfb0510bf4b8b5455097bec653790c8c41",
+      "n": 2129,
+      "positive": 613
+    },
+    "train": {
+      "sha256": "df5f727b7e5feab37e6da0b03cbb6ba4c024519ca21ae1375db62d932a15ad8d",
+      "n": 16141,
+      "positive": 4655
+    }
+  }
+}

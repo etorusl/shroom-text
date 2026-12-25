@@ -1,0 +1,50 @@
+{
+  "smoke": true,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "tokens": "8dbf0689b42b61f460a5c5853f32d9428f91e9d1f796fe82953a3c7f3137a568",
+  "seed": 13,
+  "model": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "taps": [
+    24,
+    32,
+    40,
+    47
+  ],
+  "echo": true,
+  "thresholds": {
+    "g_thr": 0.5,
+    "tau": 0.5
+  },
+  "lr_head": 0.0001,
+  "lr_lora": 3e-05,
+  "accum": 2,
+  "epochs": 1,
+  "n": 13,
+  "n_dev": 13,
+  "train_tokens": 143453,
+  "offload_above": 49152,
+  "offloads": 1,
+  "longest_train": 81892,
+  "longest_dev": 62942,
+  "sources": {
+    "techqa": 3,
+    "cuad": 4,
+    "trivia": 2,
+    "ragtruth": 2,
+    "ragognize": 2
+  },
+  "type_loss": false,
+  "source": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+  "selection": "macro_localization_f1",
+  "order": "764c81f1511a2cd486123b526569d44ae774e87913235adea3989ba8bf56a9c7",
+  "changed": true,
+  "type_mlp_unchanged": true,
+  "steps": 7,
+  "best_step": 7,
+  "best_dev_macro_f1": 0.6074074074074074,
+  "best_sha256": "89e4ce3105d381cdd3c5384274b8f7998caad09a6439bd23580dec536ea6cf4a",
+  "retries": 0,
+  "peak_reserved_gib": 56.14,
+  "seconds_this_session": 139.3593155844137
+}

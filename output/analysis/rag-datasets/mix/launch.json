@@ -1,0 +1,36 @@
+{
+  "started": 1798235336.2575555,
+  "spec": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "after": "runs/rag-transfer-01/status.json",
+    "source": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+    "tokens": "8dbf0689b42b61f460a5c5853f32d9428f91e9d1f796fe82953a3c7f3137a568",
+    "trainer": "40a8b78b4253870d859a54796fe4af605a326d011db295d2ccbcb1f6f450555a",
+    "runner": "6709e8f306767f703cf7cc131857c9a8d8224f7e4010b0ce61c50b6b3e372f81"
+  },
+  "jobs": {
+    "smoke": {
+      "status": "complete",
+      "log": "smoke.log",
+      "started": 1798235451.4338214,
+      "returncode": 0,
+      "finished": 1798235596.1067028,
+      "steps": 7,
+      "n": 13,
+      "peak_reserved_gib": 56.14,
+      "retries": 0,
+      "seconds": 144.67
+    },
+    "train": {
+      "status": "running",
+      "log": "train.log",
+      "started": 1798235596.2119532
+    }
+  },
+  "current": "train",
+  "status": "running",
+  "updated": 1798235596.211956,
+  "elapsed": 259.95,
+  "transfer_finished": 1798235451.2700455,
+  "free_mib": 75866
+}

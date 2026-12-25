@@ -1,0 +1,123 @@
+{
+  "shared": {
+    "hidden_size": 32,
+    "layers": 4,
+    "lora_rank": 2,
+    "locator_dim": 32,
+    "accum": 2
+  },
+  "real_images": {
+    "images": 4,
+    "train": 16,
+    "tune": 8,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.1967294216156006,
+        "tune_iou": 0.2504863813229572,
+        "tune_iou_post": 0.25,
+        "tune_hits": 0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.064467430114746,
+        "tune_iou": 0.25,
+        "tune_iou_post": 0.25,
+        "tune_hits": 0
+      }
+    ],
+    "tune_final": {
+      "n": 8,
+      "n_clean": 2,
+      "n_dirty": 6,
+      "iou": 0.25,
+      "cor": 0.25,
+      "cor_lbl": 0.25,
+      "floor": 0.25,
+      "dirty_iou": 0.0,
+      "clean_ok": 1.0,
+      "false_alarms": 0,
+      "dirty_hits": 0,
+      "empty_rate": 1.0
+    }
+  },
+  "synthetic_dots": {
+    "train": 12,
+    "tune": 4,
+    "heldout": 4,
+    "lr_locator": 0.005,
+    "lr_lora": 0.001,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.774061679840088,
+        "tune_iou": 0.5,
+        "tune_iou_post": 0.5,
+        "tune_hits": 0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.1563618183135986,
+        "tune_iou": 0.78125,
+        "tune_iou_post": 0.75,
+        "tune_hits": 1
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.7196838061014811,
+        "tune_iou": 0.75,
+        "tune_iou_post": 0.75,
+        "tune_hits": 1
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.3964345057805379,
+        "tune_iou": 1.0,
+        "tune_iou_post": 1.0,
+        "tune_hits": 2
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2317663033803304,
+        "tune_iou": 0.95,
+        "tune_iou_post": 0.95,
+        "tune_hits": 2
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3976147174835205,
+        "tune_iou": 1.0,
+        "tune_iou_post": 1.0,
+        "tune_hits": 2
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.3808714946111043,
+        "tune_iou": 1.0,
+        "tune_iou_post": 1.0,
+        "tune_hits": 2
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.1693732738494873,
+        "tune_iou": 0.95,
+        "tune_iou_post": 1.0,
+        "tune_hits": 2
+      }
+    ],
+    "heldout_best": {
+      "n": 4,
+      "n_clean": 2,
+      "n_dirty": 2,
+      "iou": 0.9375,
+      "cor": 0.9607318076058812,
+      "cor_lbl": 0.75,
+      "floor": 0.5,
+      "dirty_iou": 0.875,
+      "clean_ok": 1.0,
+      "false_alarms": 0,
+      "dirty_hits": 2,
+      "empty_rate": 0.5
+    }
+  }
+}

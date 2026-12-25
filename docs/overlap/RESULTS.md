@@ -2,6 +2,8 @@
 
 На отложенных ответах RAGTruth QA и RAGognize измеряем, помогает ли подсветка найти проблемное место в тексте. Использованы итоговые интервалы детектора после обоих порогов и обработки границ. Веса и пороги сохранены. Тип ошибки не учитывается.
 
+[Полные таблицы по всем группам](TABLES.md)
+
 ## Правила попадания
 
 - **Пересечение** требует хотя бы одного общего символа.
@@ -55,8 +57,8 @@
 
 ## Пересчёт
 
-Из корня проекта запустите `python3 scripts/report_overlap.py --offline`. Нужен только Python 3.12. Файл [offsets.jsonl.gz](offsets.jsonl.gz) содержит ID, выборку, генератор, признак достаточности документов при наличии и координаты обеих сторон без исходных текстов.
+Из корня проекта запустите `python3 scripts/report_overlap.py --offline`. Нужен только Python 3.12. Файл [offsets.jsonl.gz](../../output/overlap/offsets.jsonl.gz) содержит ID, выборку, генератор, признак достаточности документов при наличии и координаты обеих сторон без исходных текстов.
 
-Чтобы заново собрать интервалы из первичных данных, подготовьте [обе тестовые выборки](../../RAG_DATA.md) и выполните `python3 scripts/report_overlap.py`. Скрипт сопоставляет строки по ID с файлами `runs/ragtruth-echo/test/predictions.jsonl` и `runs/ragtruth-echo/ragognize-test/predictions.jsonl`. Все группы, включая сочетания генератора и достаточности документов, доступны в [CSV](summary.csv) и [JSON](metrics.json).
+Чтобы заново собрать интервалы из первичных данных, подготовьте [обе тестовые выборки](../RAG_DATA.md) и выполните `python3 scripts/report_overlap.py`. Скрипт сопоставляет строки по ID с файлами `runs/ragtruth-echo/test/predictions.jsonl` и `runs/ragtruth-echo/ragognize-test/predictions.jsonl`. Все группы, включая сочетания генератора и достаточности документов, доступны в [CSV](../../output/overlap/summary.csv) и [JSON](../../output/overlap/metrics.json).
 
-Источники разметки и условия использования приведены в [описании данных](../../RAG_DATA.md). Часть RAGognize в файле интервалов преобразована из данных Fabian Ridder, Laurin Lessel и Malte Schilling и распространяется по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Источники разметки и условия использования приведены в [описании данных](../RAG_DATA.md). Часть RAGognize в файле интервалов преобразована из данных Fabian Ridder, Laurin Lessel и Malte Schilling и распространяется по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

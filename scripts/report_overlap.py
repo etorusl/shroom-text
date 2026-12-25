@@ -4,11 +4,13 @@ from collections import Counter, defaultdict
 import csv
 import gzip
 import json
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / "runs/ragtruth-echo"
 OUT = ROOT / "output/overlap"
+DOC = ROOT / "docs/overlap/RESULTS.md"
 DATASETS = {
     "RAGTruth QA": ("ragtruth-qa", "test", 875),
     "RAGognize": ("ragognize", "ragognize-test", 11124),
@@ -102,13 +104,15 @@ def grouped(rows):
                        **measurements(groups[dataset, group, value], gap))
 
 
-def markdown(results):
+def markdown(results, report=DOC, output=OUT, offsets=OUT / "offsets.jsonl.gz"):
     def pct(x):
         return "—" if x is None else f"{100 * x:.2f}%".replace(".", ",")
 
     lines = ["""# Насколько близко подсветка попадает к ошибке
 
 На отложенных ответах RAGTruth QA и RAGognize измеряем, помогает ли подсветка найти проблемное место в тексте. Использованы итоговые интервалы детектора после обоих порогов и обработки границ. Веса и пороги сохранены. Тип ошибки не учитывается.
+
+[Полные таблицы по всем группам](TABLES.md)
 
 ## Правила попадания
 
@@ -174,7 +178,20 @@ def markdown(results):
 
 Источники разметки и условия использования приведены в [описании данных](../../RAG_DATA.md). Часть RAGognize в файле интервалов преобразована из данных Fabian Ridder, Laurin Lessel и Malte Schilling и распространяется по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 """)
-    return "\n".join(lines)
+    links = {
+        "TABLES.md": DOC.with_name("TABLES.md"),
+        "../ragtruth/RESULTS.md": ROOT / "docs/ragtruth/RESULTS.md",
+        "../ragognize/RESULTS.md": ROOT / "docs/ragognize/RESULTS.md",
+        "../../RAG_DATA.md": ROOT / "docs/RAG_DATA.md",
+        "offsets.jsonl.gz": offsets,
+        "summary.csv": output / "summary.csv",
+        "metrics.json": output / "metrics.json",
+    }
+    text = "\n".join(lines)
+    for label, path in links.items():
+        target = Path(os.path.relpath(path, report.parent)).as_posix()
+        text = text.replace(f"]({label})", f"]({target})")
+    return text
 
 
 def main():
@@ -203,7 +220,10 @@ def main():
         writer.writeheader()
         writer.writerows(results)
     (args.out / "metrics.json").write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    (args.out / "RESULTS.md").write_text(markdown(results), encoding="utf-8")
+    report = DOC if args.out.resolve() == OUT.resolve() else args.out / "RESULTS.md"
+    report.parent.mkdir(parents=True, exist_ok=True)
+    offsets = (OUT if args.offline else args.out) / "offsets.jsonl.gz"
+    report.write_text(markdown(results, report, args.out, offsets), encoding="utf-8")
     print(f"{len(rows)} responses, {len(results)} group/rule combinations")
 
 
