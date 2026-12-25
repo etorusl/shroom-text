@@ -1,0 +1,41 @@
+{
+  "revision": "eb4f4b9d1b68eb7092d3e1a61c0cd82d9808737b",
+  "splits": {
+    "train": {
+      "all": {
+        "answers": 15090,
+        "with_spans": 6721,
+        "both_types": 1613,
+        "spans": 12756,
+        "contradiction": 4890,
+        "unsupported": 7866
+      },
+      "qa_good": {
+        "answers": 4892,
+        "with_spans": 1546,
+        "both_types": 128,
+        "spans": 2640,
+        "unsupported": 2210,
+        "contradiction": 430
+      }
+    },
+    "test": {
+      "all": {
+        "answers": 2700,
+        "with_spans": 943,
+        "both_types": 164,
+        "spans": 1533,
+        "contradiction": 635,
+        "unsupported": 898
+      },
+      "qa_good": {
+        "answers": 875,
+        "with_spans": 160,
+        "both_types": 4,
+        "spans": 235,
+        "unsupported": 205,
+        "contradiction": 30
+      }
+    }
+  }
+}

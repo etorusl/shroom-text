@@ -1,0 +1,173 @@
+{
+  "condition": "shuffled",
+  "n": 295,
+  "thresholds": {
+    "tau": 0.5,
+    "g_thr": 0.5
+  },
+  "postprocessing": {
+    "min_len": 3,
+    "merge_gap": 2
+  },
+  "types": "mlp",
+  "final": {
+    "n": 295,
+    "n_clean": 196,
+    "n_dirty": 99,
+    "iou": 0.08047136144249875,
+    "cor": 0.04972964916134927,
+    "cor_lbl": 0.02732651060193655,
+    "floor": 0.6644067796610169,
+    "dirty_iou": 0.1892833497529003,
+    "clean_ok": 0.025510204081632654,
+    "false_alarms": 191,
+    "dirty_hits": 97,
+    "empty_rate": 0.01694915254237288
+  },
+  "rag": {
+    "n": 295,
+    "response": {
+      "tp": 99,
+      "fp": 191,
+      "fn": 0,
+      "support": 99,
+      "precision": 0.3413793103448276,
+      "recall": 1.0,
+      "f1": 0.5089974293059126,
+      "tn": 5
+    },
+    "char": {
+      "tp": 14613,
+      "fp": 186064,
+      "fn": 434,
+      "support": 15047,
+      "precision": 0.07281850934586424,
+      "recall": 0.9711570412706851,
+      "f1": 0.13547866718584858
+    },
+    "typed_char": {
+      "micro": {
+        "tp": 11837,
+        "fp": 188840,
+        "fn": 3210,
+        "support": 15047,
+        "precision": 0.05898533464223603,
+        "recall": 0.7866684388914734,
+        "f1": 0.10974207784020322
+      },
+      "per_class": {
+        "contradiction": {
+          "tp": 156,
+          "fp": 18597,
+          "fn": 1532,
+          "support": 1688,
+          "precision": 0.008318669012957927,
+          "recall": 0.0924170616113744,
+          "f1": 0.015263441123232718
+        },
+        "unsupported": {
+          "tp": 11681,
+          "fp": 170243,
+          "fn": 1678,
+          "support": 13359,
+          "precision": 0.06420813086783492,
+          "recall": 0.8743917957930983,
+          "f1": 0.11963150914314098
+        }
+      },
+      "macro_f1": 0.06744747513318686
+    },
+    "exact_span": {
+      "tp": 0,
+      "fp": 703,
+      "fn": 149,
+      "support": 149,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "exact_typed_span": {
+      "tp": 0,
+      "fp": 703,
+      "fn": 149,
+      "support": 149,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "types_on_gold_spans": {
+    "n": 152,
+    "accuracy": 0.8355263157894737,
+    "confusion": {
+      "contradiction": {
+        "contradiction": 12,
+        "unsupported": 14
+      },
+      "unsupported": {
+        "contradiction": 11,
+        "unsupported": 115
+      }
+    },
+    "per_class": {
+      "contradiction": {
+        "tp": 12,
+        "fp": 11,
+        "fn": 14,
+        "support": 26,
+        "precision": 0.5217391304347826,
+        "recall": 0.46153846153846156,
+        "f1": 0.4897959183673469
+      },
+      "unsupported": {
+        "tp": 115,
+        "fp": 14,
+        "fn": 11,
+        "support": 126,
+        "precision": 0.8914728682170543,
+        "recall": 0.9126984126984127,
+        "f1": 0.9019607843137255
+      }
+    },
+    "macro_f1": 0.6958783513405362
+  },
+  "before_cleanup": {
+    "n": 295,
+    "n_clean": 196,
+    "n_dirty": 99,
+    "iou": 0.08058016599119956,
+    "cor": 0.043182655360070446,
+    "floor": 0.6644067796610169,
+    "dirty_iou": 0.1896075653273118,
+    "clean_ok": 0.025510204081632654,
+    "false_alarms": 191,
+    "dirty_hits": 97,
+    "empty_rate": 0.01694915254237288
+  },
+  "without_gates": {
+    "n": 295,
+    "n_clean": 196,
+    "n_dirty": 99,
+    "iou": 0.08047136144249875,
+    "cor": 0.04972964916134927,
+    "floor": 0.6644067796610169,
+    "dirty_iou": 0.1892833497529003,
+    "clean_ok": 0.025510204081632654,
+    "false_alarms": 191,
+    "dirty_hits": 97,
+    "empty_rate": 0.01694915254237288
+  },
+  "without_gates_or_cleanup": {
+    "n": 295,
+    "n_clean": 196,
+    "n_dirty": 99,
+    "iou": 0.08058016599119956,
+    "cor": 0.043182655360070446,
+    "floor": 0.6644067796610169,
+    "dirty_iou": 0.1896075653273118,
+    "clean_ok": 0.025510204081632654,
+    "false_alarms": 191,
+    "dirty_hits": 97,
+    "empty_rate": 0.01694915254237288
+  }
+}

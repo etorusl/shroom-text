@@ -1,0 +1,123 @@
+test_image_overlap_is_detected (tests.test_data.DataTests.test_image_overlap_is_detected) ... ok
+test_incomplete_download_can_resume_and_be_reused (tests.test_data.DataTests.test_incomplete_download_can_resume_and_be_reused) ... Downloading shroom-visions-data.zip (0 / 6 bytes). Rerun to resume.
+Downloading shroom-visions-data.zip (2 / 6 bytes). Rerun to resume.
+ok
+test_invalid_tar_members_are_rejected (tests.test_data.DataTests.test_invalid_tar_members_are_rejected) ... ok
+test_only_requested_images_are_extracted (tests.test_data.DataTests.test_only_requested_images_are_extracted) ... ok
+test_original_offsets_and_unlabeled_test (tests.test_data.DataTests.test_original_offsets_and_unlabeled_test) ... ok
+test_published_protocol (tests.test_data.DataTests.test_published_protocol) ... ok
+test_invalid_inputs (tests.test_locator.LocatorTests.test_invalid_inputs) ... ok
+test_real_answer_shapes_and_gradient_to_backbone (tests.test_locator.LocatorTests.test_real_answer_shapes_and_gradient_to_backbone) ... ok
+test_uncovered_positions_and_repeated_unicode_offsets (tests.test_locator.LocatorTests.test_uncovered_positions_and_repeated_unicode_offsets) ... ok
+test_clean_and_all_positive_have_no_ranking_pairs (tests.test_locator.ObjectiveTests.test_clean_and_all_positive_have_no_ranking_pairs) ... ok
+test_gaps_do_not_dilute_loss (tests.test_locator.ObjectiveTests.test_gaps_do_not_dilute_loss) ... ok
+test_overlapping_and_adjacent_annotations (tests.test_locator.ObjectiveTests.test_overlapping_and_adjacent_annotations) ... ok
+test_six_terms_and_character_mean_bio (tests.test_locator.ObjectiveTests.test_six_terms_and_character_mean_bio) ... ok
+test_top_five_percent_minimum_three_and_short_fallback (tests.test_locator.ObjectiveTests.test_top_five_percent_minimum_three_and_short_fallback) ... ok
+test_alignment_and_gradients (tests.test_pipeline.PipelineTest.test_alignment_and_gradients) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 435.50it/s]
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 8739.22it/s]
+ok
+test_bad_subset (tests.test_pipeline.PipelineTest.test_bad_subset) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 430.36it/s]
+ok
+test_exact_resume (tests.test_pipeline.PipelineTest.test_exact_resume) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 575.19it/s]
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10037.45it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+train=12 tune=4 seed=13 single=False
+epoch=1 train=12/12 lora=False loss=1.7741 elapsed=0.2s
+type classifier: {'epoch': 1, 'balanced_accuracy': 1.0, 'train_spans': 5, 'validation_spans': 1}
+{"epoch": 1, "train_loss": {"total": 1.774061679840088, "bce": 0.4108627637227376, "tversky": 0.7223745187123617, "ranking": 0.08277128636837006, "gate": 0.7272550264994303, "bio": 0.8527905146280924, "consistency": 0.09197453657786052}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.20914862677454948}
+epoch=2 train=12/12 lora=True loss=1.3215 elapsed=0.2s
+{"epoch": 2, "train_loss": {"total": 1.3215436140696208, "bce": 0.2967159152030945, "tversky": 0.38490978876749676, "ranking": 0.14716381827990213, "gate": 1.0739315350850422, "bio": 0.6977978547414144, "consistency": 0.008835735420385996}, "thresholds": {"tau": 0.15, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.70625, "cor": 0.7829985699244115, "floor": 0.5, "dirty_iou": 0.4125, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.75, "cor": 0.75, "floor": 0.5, "dirty_iou": 0.5, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 1, "empty_rate": 0.75}, "seconds": 0.2655635438859463}
+Best tune IoU before cleanup: 0.706250 -> /tmp/tmp8cyyt5bu/resumed/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10028.13it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+train=12 tune=4 seed=13 single=False
+epoch=3 train=12/12 lora=True loss=0.9893 elapsed=0.2s
+{"epoch": 3, "train_loss": {"total": 0.9892518520355225, "bce": 0.2020133932431539, "tversky": 0.27861181894938153, "ranking": 0.05292674402395884, "gate": 1.022277037302653, "bio": 0.5222642024358114, "consistency": 0.055252283811569214}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.2621693070977926}
+Best tune IoU before cleanup: 0.706250 -> /tmp/tmp8cyyt5bu/resumed/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10164.52it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+train=12 tune=4 seed=13 single=False
+epoch=1 train=12/12 lora=False loss=1.7741 elapsed=0.3s
+type classifier: {'epoch': 1, 'balanced_accuracy': 1.0, 'train_spans': 5, 'validation_spans': 1}
+{"epoch": 1, "train_loss": {"total": 1.774061679840088, "bce": 0.4108627637227376, "tversky": 0.7223745187123617, "ranking": 0.08277128636837006, "gate": 0.7272550264994303, "bio": 0.8527905146280924, "consistency": 0.09197453657786052}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.29493405018001795}
+epoch=2 train=12/12 lora=True loss=1.3215 elapsed=0.2s
+{"epoch": 2, "train_loss": {"total": 1.3215436140696208, "bce": 0.2967159152030945, "tversky": 0.38490978876749676, "ranking": 0.14716381827990213, "gate": 1.0739315350850422, "bio": 0.6977978547414144, "consistency": 0.008835735420385996}, "thresholds": {"tau": 0.15, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.70625, "cor": 0.7829985699244115, "floor": 0.5, "dirty_iou": 0.4125, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.75, "cor": 0.75, "floor": 0.5, "dirty_iou": 0.5, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 1, "empty_rate": 0.75}, "seconds": 0.26843676064163446}
+epoch=3 train=12/12 lora=True loss=0.9893 elapsed=0.2s
+{"epoch": 3, "train_loss": {"total": 0.9892518520355225, "bce": 0.2020133932431539, "tversky": 0.27861181894938153, "ranking": 0.05292674402395884, "gate": 1.022277037302653, "bio": 0.5222642024358114, "consistency": 0.055252283811569214}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.26109670009464025}
+Best tune IoU before cleanup: 0.706250 -> /tmp/tmp8cyyt5bu/uninterrupted/best.pt
+ok
+test_pipeline (tests.test_pipeline.PipelineTest.test_pipeline) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 855.28it/s]
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10343.35it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+train=12 tune=4 seed=13 single=False
+epoch=1 train=12/12 lora=False loss=1.7741 elapsed=0.2s
+type classifier: {'epoch': 1, 'balanced_accuracy': 1.0, 'train_spans': 5, 'validation_spans': 1}
+{"epoch": 1, "train_loss": {"total": 1.774061679840088, "bce": 0.4108627637227376, "tversky": 0.7223745187123617, "ranking": 0.08277128636837006, "gate": 0.7272550264994303, "bio": 0.8527905146280924, "consistency": 0.09197453657786052}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.19559932313859463}
+Best tune IoU before cleanup: 0.500000 -> /tmp/tmpebd8t_jl/run/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10481.46it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+train=12 tune=4 seed=13 single=False
+epoch=2 train=12/12 lora=True loss=1.3215 elapsed=0.2s
+{"epoch": 2, "train_loss": {"total": 1.3215436140696208, "bce": 0.2967159152030945, "tversky": 0.38490978876749676, "ranking": 0.14716381827990213, "gate": 1.0739315350850422, "bio": 0.6977978547414144, "consistency": 0.008835735420385996}, "thresholds": {"tau": 0.15, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.70625, "cor": 0.7829985699244115, "floor": 0.5, "dirty_iou": 0.4125, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.75, "cor": 0.75, "floor": 0.5, "dirty_iou": 0.5, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 1, "empty_rate": 0.75}, "seconds": 0.2640045750886202}
+epoch=3 train=12/12 lora=True loss=0.9893 elapsed=0.2s
+{"epoch": 3, "train_loss": {"total": 0.9892518520355225, "bce": 0.2020133932431539, "tversky": 0.27861181894938153, "ranking": 0.05292674402395884, "gate": 1.022277037302653, "bio": 0.5222642024358114, "consistency": 0.055252283811569214}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.5, "cor": 0.5, "floor": 0.5, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.26194397639483213}
+epoch=4 train=12/12 lora=True loss=0.6939 elapsed=0.2s
+{"epoch": 4, "train_loss": {"total": 0.6939091682434082, "bce": 0.11876773834228516, "tversky": 0.25053171316782635, "ranking": 0.00036829356880237657, "gate": 0.7980484167734782, "bio": 0.3068332076072693, "consistency": 0.037997834384441376}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.9375, "cor": 0.958587876926094, "floor": 0.5, "dirty_iou": 0.875, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.7, "cor": 0.7169304578186562, "floor": 0.5, "dirty_iou": 0.4, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 1, "empty_rate": 0.75}, "seconds": 0.2675473252311349}
+epoch=5 train=12/12 lora=True loss=0.4328 elapsed=0.2s
+{"epoch": 5, "train_loss": {"total": 0.43276699384053546, "bce": 0.08389919996261597, "tversky": 0.11107681194941203, "ranking": 0.0021796642492214837, "gate": 0.5190558433532715, "bio": 0.22844926516215006, "consistency": 0.06221784154574076}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 0.95, "cor": 0.9788688541085317, "floor": 0.5, "dirty_iou": 0.9, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "tune_post": {"n": 4, "n_clean": 2, "n_dirty": 2, "iou": 1.0, "cor": 1.0, "floor": 0.5, "dirty_iou": 1.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 2, "empty_rate": 0.5}, "seconds": 0.26220901869237423}
+Best tune IoU before cleanup: 0.950000 -> /tmp/tmpebd8t_jl/run/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 9831.66it/s]
+device=cpu hidden=32 heads=23,695 lora=1,696 in 15 projections
+ok
+test_bounds_refer_to_original_codepoints (tests.test_rag_data.RagDataTests.test_bounds_refer_to_original_codepoints) ... ok
+test_labeled_rows_and_clean_response (tests.test_rag_data.RagDataTests.test_labeled_rows_and_clean_response) ... ok
+test_leakage_by_source_even_with_different_response_ids (tests.test_rag_data.RagDataTests.test_leakage_by_source_even_with_different_response_ids) ... ok
+test_nested_and_repeated_gold_are_preserved (tests.test_rag_data.RagDataTests.test_nested_and_repeated_gold_are_preserved) ... ok
+test_predict_requires_only_input_fields (tests.test_rag_data.RagDataTests.test_predict_requires_only_input_fields) ... ok
+test_round_trip_all_labeled_splits (tests.test_rag_data.RagDataTests.test_round_trip_all_labeled_splits) ... ok
+test_annotations_without_type_do_not_enter_mlp (tests.test_rag_heads.RagHeadTests.test_annotations_without_type_do_not_enter_mlp) ... ok
+test_custom_label_order_and_source_split (tests.test_rag_heads.RagHeadTests.test_custom_label_order_and_source_split) ... ok
+test_no_split_with_single_source (tests.test_rag_heads.RagHeadTests.test_no_split_with_single_source) ... ok
+test_rag_locator_gradient_and_type_shape (tests.test_rag_heads.RagHeadTests.test_rag_locator_gradient_and_type_shape) ... ok
+test_vision_defaults_keep_five_categories (tests.test_rag_heads.RagHeadTests.test_vision_defaults_keep_five_categories) ... ok
+test_empty_masks_and_invalid_inputs (tests.test_rag_metrics.RagScoresTest.test_empty_masks_and_invalid_inputs) ... ok
+test_mlp_gold_boundaries (tests.test_rag_metrics.RagScoresTest.test_mlp_gold_boundaries) ... ok
+test_overlapping_gold_is_unioned_per_type (tests.test_rag_metrics.RagScoresTest.test_overlapping_gold_is_unioned_per_type) ... ok
+test_response_hits_do_not_require_overlap (tests.test_rag_metrics.RagScoresTest.test_response_hits_do_not_require_overlap) ... ok
+test_two_class_decode_live_and_offline (tests.test_rag_metrics.RagScoresTest.test_two_class_decode_live_and_offline) ... ok
+test_type_error_with_exact_boundaries_and_micro_pooling (tests.test_rag_metrics.RagScoresTest.test_type_error_with_exact_boundaries_and_micro_pooling) ... ok
+test_text_pipeline (tests.test_rag_pipeline.RagPipelineTests.test_text_pipeline) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 853.02it/s]
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 9924.02it/s]
+device=cpu hidden=32 heads=23,596 lora=1,696 in 15 projections
+train=12 tune=6 seed=13 single=False
+epoch=1 train=12/12 lora=False loss=2.1491 elapsed=0.1s
+type classifier: {'epoch': 1, 'balanced_accuracy': 1.0, 'train_spans': 7, 'validation_spans': 1}
+{"epoch": 1, "train_loss": {"total": 2.149057070414225, "bce": 0.6403238773345947, "tversky": 0.7199010054270426, "ranking": 0.04581978420416514, "gate": 0.69960618019104, "bio": 1.2517406145731609, "consistency": 0.0004364131794621547}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 6, "n_clean": 2, "n_dirty": 4, "iou": 0.3333333333333333, "cor": 0.3333333333333333, "floor": 0.3333333333333333, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 6, "n_clean": 2, "n_dirty": 4, "iou": 0.3333333333333333, "cor": 0.3333333333333333, "floor": 0.3333333333333333, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.16068332362920046}
+Best tune IoU before cleanup: 0.333333 -> /tmp/tmphwj_39_1/run/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10100.94it/s]
+device=cpu hidden=32 heads=23,596 lora=1,696 in 15 projections
+train=12 tune=6 seed=13 single=False
+epoch=2 train=12/12 lora=True loss=2.0713 elapsed=0.2s
+{"epoch": 2, "train_loss": {"total": 2.071335951487223, "bce": 0.5991019010543823, "tversky": 0.7173089981079102, "ranking": 0.028835564851760864, "gate": 0.7026460965474447, "bio": 1.19942307472229, "consistency": 0.0008885991604377826}, "thresholds": {"tau": 0.0, "g_thr": 0.0}, "tune": {"n": 6, "n_clean": 2, "n_dirty": 4, "iou": 0.3333333333333333, "cor": 0.3333333333333333, "floor": 0.3333333333333333, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "tune_post": {"n": 6, "n_clean": 2, "n_dirty": 4, "iou": 0.3333333333333333, "cor": 0.3333333333333333, "floor": 0.3333333333333333, "dirty_iou": 0.0, "clean_ok": 1.0, "false_alarms": 0, "dirty_hits": 0, "empty_rate": 1.0}, "seconds": 0.21421203203499317}
+Best tune IoU before cleanup: 0.333333 -> /tmp/tmphwj_39_1/run/best.pt
+Loading weights:   0%|          | 0/67 [00:00<?, ?it/s]Loading weights: 100%|██████████| 67/67 [00:00<00:00, 10162.68it/s]
+device=cpu hidden=32 heads=23,596 lora=1,696 in 15 projections
+ok
+test_gate_equality_and_topk (tests.test_scoring.DecodeTests.test_gate_equality_and_topk) ... ok
+test_live_and_dump_provisional_types (tests.test_scoring.DecodeTests.test_live_and_dump_provisional_types) ... ok
+test_orphan_i_consecutive_b_and_minimum_length (tests.test_scoring.DecodeTests.test_orphan_i_consecutive_b_and_minimum_length) ... ok
+test_published_restaurant_example (tests.test_scoring.DecodeTests.test_published_restaurant_example) ... ok
+test_trim_then_merge_by_type_weighted_by_trimmed_lengths (tests.test_scoring.DecodeTests.test_trim_then_merge_by_type_weighted_by_trimmed_lengths) ... ok
+test_unicode_and_short_answer (tests.test_scoring.DecodeTests.test_unicode_and_short_answer) ... ok
+test_cor_lbl_averages_union_of_present_types (tests.test_scoring.MetricTests.test_cor_lbl_averages_union_of_present_types) ... ok
+test_empty_masks_and_constant_vectors (tests.test_scoring.MetricTests.test_empty_masks_and_constant_vectors) ... ok
+test_invalid_pairs_and_boundaries (tests.test_scoring.MetricTests.test_invalid_pairs_and_boundaries) ... ok
+test_macro_per_answer_and_reordered_ids (tests.test_scoring.MetricTests.test_macro_per_answer_and_reordered_ids) ... ok
+test_spearman_overlap_sum_for_gold_overwrite_for_predictions (tests.test_scoring.MetricTests.test_spearman_overlap_sum_for_gold_overwrite_for_predictions) ... ok
+test_tuning_before_postprocess_and_first_tie (tests.test_scoring.MetricTests.test_tuning_before_postprocess_and_first_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 4.532s
+
+OK

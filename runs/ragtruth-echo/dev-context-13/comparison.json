@@ -1,0 +1,176 @@
+{
+  "split": "dev",
+  "seed": 13,
+  "epoch": 4,
+  "thresholds": {
+    "tau": 0.5,
+    "g_thr": 0.5
+  },
+  "original_gate_max_abs_diff_vs_training": 0.0,
+  "note": "All metrics against original labels. After shuffling they measure agreement with the old labels, not accuracy on the new inputs.",
+  "bootstrap": "Paired by source_id; 5000 draws conditional on the fixed permutation; seed 13.",
+  "original_labels": {
+    "correct": {
+      "iou": 0.7592920145372413,
+      "dirty_iou": 0.383748932206931,
+      "response_f1": 0.8021978021978022,
+      "char_f1": 0.5732339791356185,
+      "typed_char_f1": 0.5108792846497765,
+      "ranking": {
+        "auroc": 0.9225932797361369,
+        "average_precision": 0.8419839622007433,
+        "positive_rate": 0.33559322033898303
+      }
+    },
+    "shuffled": {
+      "iou": 0.08047136144249875,
+      "dirty_iou": 0.1892833497529003,
+      "response_f1": 0.5089974293059126,
+      "char_f1": 0.13547866718584858,
+      "typed_char_f1": 0.10974207784020322,
+      "ranking": {
+        "auroc": 0.5154864976293547,
+        "average_precision": 0.34246697344263666,
+        "positive_rate": 0.33559322033898303
+      }
+    }
+  },
+  "all": {
+    "n": 295,
+    "sources": 50,
+    "gate_mean": [
+      0.3247771036448115,
+      0.9832734688516643
+    ],
+    "gate_median": [
+      0.061682626605033875,
+      0.9999977350234985
+    ],
+    "gate_increased": 292,
+    "gate_decreased": 3,
+    "mean_gate_shift": 0.6584963652068528,
+    "mean_abs_gate_shift": 0.6585863645014874,
+    "sources_with_mean_gate_increase": 50,
+    "gate_pass": [
+      90,
+      290
+    ],
+    "flagged": [
+      83,
+      290
+    ],
+    "flips_0_to_1": 207,
+    "flips_1_to_0": 0,
+    "changed_mask": 290,
+    "mean_char_coverage": [
+      0.06715366913971464,
+      0.9139940317577696
+    ],
+    "paired_delta_interval95": {
+      "gate": [
+        0.6030532714211674,
+        0.7110534243180037
+      ],
+      "flagged_rate": [
+        0.6344681472822911,
+        0.7635135135135135
+      ],
+      "coverage": [
+        0.8113514854350868,
+        0.8779832256671706
+      ]
+    }
+  },
+  "originally_clean": {
+    "n": 196,
+    "sources": 49,
+    "gate_mean": [
+      0.11851408336387605,
+      0.9748398860279774
+    ],
+    "gate_median": [
+      0.04332130774855614,
+      0.9999977946281433
+    ],
+    "gate_increased": 194,
+    "gate_decreased": 2,
+    "mean_gate_shift": 0.8563258026641014,
+    "mean_abs_gate_shift": 0.8564611306290465,
+    "sources_with_mean_gate_increase": 49,
+    "gate_pass": [
+      12,
+      191
+    ],
+    "flagged": [
+      10,
+      191
+    ],
+    "flips_0_to_1": 181,
+    "flips_1_to_0": 0,
+    "changed_mask": 191,
+    "mean_char_coverage": [
+      0.01200982055187317,
+      0.9111148538381193
+    ],
+    "paired_delta_interval95": {
+      "gate": [
+        0.8100890763131946,
+        0.8961418513346722
+      ],
+      "flagged_rate": [
+        0.8769230769230769,
+        0.9631578947368421
+      ],
+      "coverage": [
+        0.8598096329442212,
+        0.9297789444082777
+      ]
+    }
+  },
+  "originally_positive": {
+    "n": 99,
+    "sources": 45,
+    "gate_mean": [
+      0.7331362145040372,
+      0.9999702590884585
+    ],
+    "gate_median": [
+      0.9079165458679199,
+      0.9999977350234985
+    ],
+    "gate_increased": 98,
+    "gate_decreased": 1,
+    "mean_gate_shift": 0.26683404458442117,
+    "mean_abs_gate_shift": 0.2668343022691481,
+    "sources_with_mean_gate_increase": 45,
+    "gate_pass": [
+      78,
+      99
+    ],
+    "flagged": [
+      73,
+      99
+    ],
+    "flips_0_to_1": 26,
+    "flips_1_to_0": 0,
+    "changed_mask": 99,
+    "mean_char_coverage": [
+      0.17632734917220888,
+      0.9196942223865724
+    ],
+    "paired_delta_interval95": {
+      "gate": [
+        0.20628692550019267,
+        0.3299106408188597
+      ],
+      "flagged_rate": [
+        0.1717171717171717,
+        0.3626373626373626
+      ],
+      "coverage": [
+        0.6976786612764928,
+        0.7857638260695002
+      ]
+    }
+  }
+}

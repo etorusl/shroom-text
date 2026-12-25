@@ -1,0 +1,18 @@
+{
+  "checkpoint": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+  "inputs": "97b0c8f1994074c09b844c625f7b8cd113fb6556c96f2f43e7cc8160ca736a58",
+  "epoch": 4,
+  "model": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "thresholds": {
+    "g_thr": 0.5,
+    "tau": 0.5
+  },
+  "postprocessing": {
+    "min_len": 3,
+    "merge_gap": 2
+  },
+  "mlp": false,
+  "n": 11124,
+  "step": 256
+}

@@ -1,0 +1,421 @@
+Thu Dec 24 10:03:47 UTC 2026
+PID 1364
+GPU: NVIDIA H100 80GB HBM3; torch 2.11.0+cu128
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:51, 12.99it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:09, 70.90it/s]Loading weights:   5%|▌         | 36/677 [00:00<00:06, 96.27it/s]Loading weights:   9%|▉         | 63/677 [00:00<00:04, 145.03it/s]Loading weights:  12%|█▏        | 80/677 [00:00<00:03, 150.94it/s]Loading weights:  14%|█▍        | 97/677 [00:00<00:04, 139.89it/s]Loading weights:  17%|█▋        | 112/677 [00:00<00:04, 141.08it/s]Loading weights:  19%|█▉        | 127/677 [00:01<00:04, 129.24it/s]Loading weights:  21%|██        | 141/677 [00:01<00:04, 121.77it/s]Loading weights:  23%|██▎       | 154/677 [00:01<00:04, 117.05it/s]Loading weights:  25%|██▍       | 166/677 [00:01<00:04, 106.02it/s]Loading weights:  26%|██▌       | 177/677 [00:01<00:04, 101.25it/s]Loading weights:  28%|██▊       | 188/677 [00:01<00:05, 96.00it/s] Loading weights:  30%|██▉       | 202/677 [00:01<00:04, 99.60it/s]Loading weights:  32%|███▏      | 216/677 [00:01<00:04, 101.60it/s]Loading weights:  34%|███▍      | 230/677 [00:02<00:04, 102.45it/s]Loading weights:  36%|███▌      | 243/677 [00:02<00:03, 109.09it/s]Loading weights:  38%|███▊      | 255/677 [00:02<00:03, 109.39it/s]Loading weights:  40%|███▉      | 269/677 [00:02<00:03, 108.57it/s]Loading weights:  42%|████▏     | 283/677 [00:02<00:03, 107.82it/s]Loading weights:  44%|████▍     | 297/677 [00:02<00:03, 107.06it/s]Loading weights:  45%|████▌     | 308/677 [00:02<00:03, 105.55it/s]Loading weights:  47%|████▋     | 319/677 [00:02<00:03, 101.20it/s]Loading weights:  49%|████▊     | 330/677 [00:03<00:03, 98.93it/s] Loading weights:  51%|█████     | 345/677 [00:03<00:03, 110.48it/s]Loading weights:  53%|█████▎    | 362/677 [00:03<00:02, 124.19it/s]Loading weights:  56%|█████▌    | 380/677 [00:03<00:02, 133.10it/s]Loading weights:  58%|█████▊    | 394/677 [00:03<00:02, 124.18it/s]Loading weights:  60%|██████    | 408/677 [00:03<00:02, 119.27it/s]Loading weights:  62%|██████▏   | 421/677 [00:03<00:02, 118.80it/s]Loading weights:  64%|██████▍   | 436/677 [00:03<00:01, 126.78it/s]Loading weights:  67%|██████▋   | 451/677 [00:03<00:01, 125.94it/s]Loading weights:  69%|██████▊   | 465/677 [00:04<00:01, 126.06it/s]Loading weights:  72%|███████▏  | 488/677 [00:04<00:01, 153.79it/s]Loading weights:  74%|███████▍  | 504/677 [00:04<00:01, 149.75it/s]Loading weights:  77%|███████▋  | 520/677 [00:04<00:01, 130.80it/s]Loading weights:  79%|███████▉  | 534/677 [00:04<00:01, 130.72it/s]Loading weights:  81%|████████  | 548/677 [00:04<00:00, 131.82it/s]Loading weights:  83%|████████▎ | 562/677 [00:04<00:00, 128.18it/s]Loading weights:  85%|████████▌ | 576/677 [00:04<00:00, 127.30it/s]Loading weights:  87%|████████▋ | 589/677 [00:05<00:00, 113.33it/s]Loading weights:  89%|████████▉ | 603/677 [00:05<00:00, 110.84it/s]Loading weights:  91%|█████████ | 616/677 [00:05<00:00, 113.25it/s]Loading weights:  93%|█████████▎| 630/677 [00:05<00:00, 109.95it/s]Loading weights:  95%|█████████▍| 643/677 [00:05<00:00, 114.81it/s]Loading weights:  97%|█████████▋| 655/677 [00:05<00:00, 112.99it/s]Loading weights:  99%|█████████▊| 667/677 [00:05<00:00, 101.41it/s]Loading weights: 100%|██████████| 677/677 [00:05<00:00, 116.42it/s]
+device=cuda:0 hidden=3840 heads=11,639,564 lora=10,665,984 in 92 projections
+train=4597 tune=295 seed=13 single=False
+epoch=1 train=100/4597 lora=False loss=1.9255 elapsed=13.0s
+epoch=1 train=200/4597 lora=False loss=1.7565 elapsed=25.4s
+epoch=1 train=300/4597 lora=False loss=1.6597 elapsed=38.4s
+epoch=1 train=400/4597 lora=False loss=1.6181 elapsed=51.3s
+epoch=1 train=500/4597 lora=False loss=1.5976 elapsed=64.7s
+epoch=1 train=600/4597 lora=False loss=1.6021 elapsed=77.1s
+epoch=1 train=700/4597 lora=False loss=1.5947 elapsed=90.0s
+epoch=1 train=800/4597 lora=False loss=1.5904 elapsed=102.9s
+epoch=1 train=900/4597 lora=False loss=1.5727 elapsed=116.0s
+epoch=1 train=1000/4597 lora=False loss=1.5489 elapsed=128.8s
+epoch=1 train=1100/4597 lora=False loss=1.5350 elapsed=141.8s
+epoch=1 train=1200/4597 lora=False loss=1.5468 elapsed=155.1s
+epoch=1 train=1300/4597 lora=False loss=1.5345 elapsed=168.4s
+epoch=1 train=1400/4597 lora=False loss=1.4951 elapsed=181.5s
+epoch=1 train=1500/4597 lora=False loss=1.4595 elapsed=195.0s
+epoch=1 train=1600/4597 lora=False loss=1.4246 elapsed=207.2s
+epoch=1 train=1700/4597 lora=False loss=1.3881 elapsed=220.5s
+epoch=1 train=1800/4597 lora=False loss=1.3581 elapsed=232.5s
+epoch=1 train=1900/4597 lora=False loss=1.3239 elapsed=244.9s
+epoch=1 train=2000/4597 lora=False loss=1.2971 elapsed=256.7s
+epoch=1 train=2100/4597 lora=False loss=1.2742 elapsed=269.9s
+epoch=1 train=2200/4597 lora=False loss=1.2555 elapsed=283.0s
+epoch=1 train=2300/4597 lora=False loss=1.2372 elapsed=296.6s
+epoch=1 train=2400/4597 lora=False loss=1.2170 elapsed=309.3s
+epoch=1 train=2500/4597 lora=False loss=1.1989 elapsed=322.2s
+epoch=1 train=2600/4597 lora=False loss=1.1792 elapsed=335.1s
+epoch=1 train=2700/4597 lora=False loss=1.1642 elapsed=347.4s
+epoch=1 train=2800/4597 lora=False loss=1.1496 elapsed=359.6s
+epoch=1 train=2900/4597 lora=False loss=1.1437 elapsed=372.6s
+epoch=1 train=3000/4597 lora=False loss=1.1362 elapsed=386.5s
+epoch=1 train=3100/4597 lora=False loss=1.1226 elapsed=398.5s
+epoch=1 train=3200/4597 lora=False loss=1.1086 elapsed=408.9s
+epoch=1 train=3300/4597 lora=False loss=1.0971 elapsed=420.5s
+epoch=1 train=3400/4597 lora=False loss=1.0885 elapsed=433.5s
+epoch=1 train=3500/4597 lora=False loss=1.0776 elapsed=445.7s
+epoch=1 train=3600/4597 lora=False loss=1.0724 elapsed=457.8s
+epoch=1 train=3700/4597 lora=False loss=1.0620 elapsed=470.7s
+epoch=1 train=3800/4597 lora=False loss=1.0528 elapsed=483.5s
+epoch=1 train=3900/4597 lora=False loss=1.0443 elapsed=496.2s
+epoch=1 train=4000/4597 lora=False loss=1.0363 elapsed=509.1s
+epoch=1 train=4100/4597 lora=False loss=1.0286 elapsed=521.2s
+epoch=1 train=4200/4597 lora=False loss=1.0251 elapsed=533.7s
+epoch=1 train=4300/4597 lora=False loss=1.0145 elapsed=546.4s
+epoch=1 train=4400/4597 lora=False loss=1.0079 elapsed=559.6s
+epoch=1 train=4500/4597 lora=False loss=0.9992 elapsed=572.3s
+epoch=1 train=4597/4597 lora=False loss=0.9955 elapsed=585.2s
+type classifier: {'epoch': 9, 'balanced_accuracy': 0.8116987347602844, 'train_spans': 2244, 'validation_spans': 244}
+{"epoch": 1, "train_loss": {"total": 0.9954609069093975, "bce": 0.20670647711398057, "tversky": 0.47475563631852297, "ranking": 0.04049154185771631, "gate": 0.5395622527259626, "bio": 0.35810610074335164, "consistency": 0.022623894861373586}, "thresholds": {"tau": 0.4, "g_thr": 0.0}, "tune": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.736900647745837, "cor": 0.745442571168969, "floor": 0.6644067796610169, "dirty_iou": 0.2867241523739589, "clean_ok": 0.9642857142857143, "false_alarms": 7, "dirty_hits": 58, "empty_rate": 0.7694915254237288}, "tune_post": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7363001440461628, "cor": 0.7453071811750586, "floor": 0.6644067796610169, "dirty_iou": 0.28493477266280876, "clean_ok": 0.9642857142857143, "false_alarms": 7, "dirty_hits": 58, "empty_rate": 0.7694915254237288}, "seconds": 608.8313928861171, "peak_allocated_gib": 23.22386932373047}
+epoch=2 train=100/4597 lora=True loss=0.6863 elapsed=19.5s
+epoch=2 train=200/4597 lora=True loss=0.7505 elapsed=38.7s
+epoch=2 train=300/4597 lora=True loss=0.7589 elapsed=57.6s
+epoch=2 train=400/4597 lora=True loss=0.7811 elapsed=76.3s
+epoch=2 train=500/4597 lora=True loss=0.7381 elapsed=94.7s
+epoch=2 train=600/4597 lora=True loss=0.7253 elapsed=112.7s
+epoch=2 train=700/4597 lora=True loss=0.7249 elapsed=131.0s
+epoch=2 train=800/4597 lora=True loss=0.7363 elapsed=149.4s
+epoch=2 train=900/4597 lora=True loss=0.7201 elapsed=168.2s
+epoch=2 train=1000/4597 lora=True loss=0.7165 elapsed=186.1s
+epoch=2 train=1100/4597 lora=True loss=0.7128 elapsed=203.9s
+epoch=2 train=1200/4597 lora=True loss=0.7215 elapsed=222.2s
+epoch=2 train=1300/4597 lora=True loss=0.7117 elapsed=240.4s
+epoch=2 train=1400/4597 lora=True loss=0.7004 elapsed=257.9s
+epoch=2 train=1500/4597 lora=True loss=0.6976 elapsed=276.4s
+epoch=2 train=1600/4597 lora=True loss=0.6891 elapsed=294.2s
+epoch=2 train=1700/4597 lora=True loss=0.6833 elapsed=311.5s
+epoch=2 train=1800/4597 lora=True loss=0.6832 elapsed=328.9s
+epoch=2 train=1900/4597 lora=True loss=0.6804 elapsed=347.2s
+epoch=2 train=2000/4597 lora=True loss=0.6781 elapsed=364.1s
+epoch=2 train=2100/4597 lora=True loss=0.6808 elapsed=382.3s
+epoch=2 train=2200/4597 lora=True loss=0.6791 elapsed=400.2s
+epoch=2 train=2300/4597 lora=True loss=0.6757 elapsed=419.2s
+epoch=2 train=2400/4597 lora=True loss=0.6775 elapsed=437.7s
+epoch=2 train=2500/4597 lora=True loss=0.6779 elapsed=455.6s
+epoch=2 train=2600/4597 lora=True loss=0.6787 elapsed=474.3s
+epoch=2 train=2700/4597 lora=True loss=0.6738 elapsed=492.0s
+epoch=2 train=2800/4597 lora=True loss=0.6752 elapsed=509.4s
+epoch=2 train=2900/4597 lora=True loss=0.6722 elapsed=526.9s
+epoch=2 train=3000/4597 lora=True loss=0.6648 elapsed=544.0s
+epoch=2 train=3100/4597 lora=True loss=0.6675 elapsed=562.1s
+epoch=2 train=3200/4597 lora=True loss=0.6704 elapsed=580.4s
+epoch=2 train=3300/4597 lora=True loss=0.6685 elapsed=598.6s
+epoch=2 train=3400/4597 lora=True loss=0.6663 elapsed=617.3s
+epoch=2 train=3500/4597 lora=True loss=0.6621 elapsed=636.2s
+epoch=2 train=3600/4597 lora=True loss=0.6698 elapsed=654.1s
+epoch=2 train=3700/4597 lora=True loss=0.6677 elapsed=672.5s
+epoch=2 train=3800/4597 lora=True loss=0.6678 elapsed=690.9s
+epoch=2 train=3900/4597 lora=True loss=0.6690 elapsed=708.6s
+epoch=2 train=4000/4597 lora=True loss=0.6696 elapsed=726.0s
+epoch=2 train=4100/4597 lora=True loss=0.6700 elapsed=743.7s
+epoch=2 train=4200/4597 lora=True loss=0.6694 elapsed=761.5s
+epoch=2 train=4300/4597 lora=True loss=0.6696 elapsed=778.8s
+epoch=2 train=4400/4597 lora=True loss=0.6725 elapsed=796.7s
+epoch=2 train=4500/4597 lora=True loss=0.6703 elapsed=814.8s
+epoch=2 train=4597/4597 lora=True loss=0.6659 elapsed=832.2s
+{"epoch": 2, "train_loss": {"total": 0.6659364399506471, "bce": 0.14719368131984853, "tversky": 0.2989172679277926, "ranking": 0.03045043215068081, "gate": 0.39559334403721175, "bio": 0.24338183466289157, "consistency": 0.012631106589290146}, "thresholds": {"tau": 0.5, "g_thr": 0.0}, "tune": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7444636385286534, "cor": 0.7601507028551092, "floor": 0.6644067796610169, "dirty_iou": 0.27895730672679553, "clean_ok": 0.9795918367346939, "false_alarms": 4, "dirty_hits": 54, "empty_rate": 0.7898305084745763}, "tune_post": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7433276853844581, "cor": 0.7592351578609019, "floor": 0.6644067796610169, "dirty_iou": 0.2755723958425772, "clean_ok": 0.9795918367346939, "false_alarms": 4, "dirty_hits": 54, "empty_rate": 0.7898305084745763}, "seconds": 855.8990634046495, "peak_allocated_gib": 32.97981023788452}
+epoch=3 train=100/4597 lora=True loss=0.7343 elapsed=17.6s
+epoch=3 train=200/4597 lora=True loss=0.6826 elapsed=37.1s
+epoch=3 train=300/4597 lora=True loss=0.6527 elapsed=55.1s
+epoch=3 train=400/4597 lora=True loss=0.6386 elapsed=73.0s
+epoch=3 train=500/4597 lora=True loss=0.6489 elapsed=90.3s
+epoch=3 train=600/4597 lora=True loss=0.6325 elapsed=107.1s
+epoch=3 train=700/4597 lora=True loss=0.6597 elapsed=123.0s
+epoch=3 train=800/4597 lora=True loss=0.6570 elapsed=139.6s
+epoch=3 train=900/4597 lora=True loss=0.6509 elapsed=156.9s
+epoch=3 train=1000/4597 lora=True loss=0.6580 elapsed=175.3s
+epoch=3 train=1100/4597 lora=True loss=0.6521 elapsed=192.7s
+epoch=3 train=1200/4597 lora=True loss=0.6528 elapsed=210.5s
+epoch=3 train=1300/4597 lora=True loss=0.6541 elapsed=228.2s
+epoch=3 train=1400/4597 lora=True loss=0.6489 elapsed=245.5s
+epoch=3 train=1500/4597 lora=True loss=0.6433 elapsed=263.3s
+epoch=3 train=1600/4597 lora=True loss=0.6436 elapsed=281.2s
+epoch=3 train=1700/4597 lora=True loss=0.6333 elapsed=299.0s
+epoch=3 train=1800/4597 lora=True loss=0.6332 elapsed=316.7s
+epoch=3 train=1900/4597 lora=True loss=0.6270 elapsed=333.0s
+epoch=3 train=2000/4597 lora=True loss=0.6239 elapsed=349.3s
+epoch=3 train=2100/4597 lora=True loss=0.6269 elapsed=365.7s
+epoch=3 train=2200/4597 lora=True loss=0.6229 elapsed=383.3s
+epoch=3 train=2300/4597 lora=True loss=0.6226 elapsed=401.3s
+epoch=3 train=2400/4597 lora=True loss=0.6154 elapsed=419.0s
+epoch=3 train=2500/4597 lora=True loss=0.6211 elapsed=436.4s
+epoch=3 train=2600/4597 lora=True loss=0.6153 elapsed=453.4s
+epoch=3 train=2700/4597 lora=True loss=0.6191 elapsed=470.8s
+epoch=3 train=2800/4597 lora=True loss=0.6213 elapsed=488.1s
+epoch=3 train=2900/4597 lora=True loss=0.6229 elapsed=505.4s
+epoch=3 train=3000/4597 lora=True loss=0.6295 elapsed=524.0s
+epoch=3 train=3100/4597 lora=True loss=0.6251 elapsed=542.2s
+epoch=3 train=3200/4597 lora=True loss=0.6206 elapsed=560.4s
+epoch=3 train=3300/4597 lora=True loss=0.6149 elapsed=577.6s
+epoch=3 train=3400/4597 lora=True loss=0.6155 elapsed=595.0s
+epoch=3 train=3500/4597 lora=True loss=0.6148 elapsed=613.0s
+epoch=3 train=3600/4597 lora=True loss=0.6167 elapsed=631.3s
+epoch=3 train=3700/4597 lora=True loss=0.6212 elapsed=650.1s
+epoch=3 train=3800/4597 lora=True loss=0.6211 elapsed=666.7s
+epoch=3 train=3900/4597 lora=True loss=0.6201 elapsed=684.6s
+epoch=3 train=4000/4597 lora=True loss=0.6161 elapsed=701.9s
+epoch=3 train=4100/4597 lora=True loss=0.6143 elapsed=719.9s
+epoch=3 train=4200/4597 lora=True loss=0.6119 elapsed=737.6s
+epoch=3 train=4300/4597 lora=True loss=0.6121 elapsed=756.0s
+epoch=3 train=4400/4597 lora=True loss=0.6107 elapsed=774.1s
+epoch=3 train=4500/4597 lora=True loss=0.6123 elapsed=791.2s
+epoch=3 train=4597/4597 lora=True loss=0.6122 elapsed=807.9s
+{"epoch": 3, "train_loss": {"total": 0.6122032499116271, "bce": 0.1249342780022977, "tversky": 0.29888176477186207, "ranking": 0.02638567596096979, "gate": 0.3484136064026131, "bio": 0.2040507242112723, "consistency": 0.011615739066833669}, "thresholds": {"tau": 0.4, "g_thr": 0.0}, "tune": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7473640408929364, "cor": 0.7601885188304778, "floor": 0.6644067796610169, "dirty_iou": 0.31790295013551745, "clean_ok": 0.9642857142857143, "false_alarms": 7, "dirty_hits": 59, "empty_rate": 0.7627118644067796}, "tune_post": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7461464953244816, "cor": 0.7588448915377778, "floor": 0.6644067796610169, "dirty_iou": 0.314274910310324, "clean_ok": 0.9642857142857143, "false_alarms": 7, "dirty_hits": 59, "empty_rate": 0.7627118644067796}, "seconds": 831.5077346125618, "peak_allocated_gib": 32.98943901062012}
+epoch=4 train=100/4597 lora=True loss=0.5196 elapsed=18.2s
+epoch=4 train=200/4597 lora=True loss=0.4665 elapsed=36.1s
+epoch=4 train=300/4597 lora=True loss=0.5305 elapsed=54.3s
+epoch=4 train=400/4597 lora=True loss=0.5254 elapsed=71.8s
+epoch=4 train=500/4597 lora=True loss=0.5274 elapsed=89.6s
+epoch=4 train=600/4597 lora=True loss=0.5156 elapsed=106.6s
+epoch=4 train=700/4597 lora=True loss=0.5474 elapsed=125.2s
+epoch=4 train=800/4597 lora=True loss=0.5474 elapsed=142.8s
+epoch=4 train=900/4597 lora=True loss=0.5629 elapsed=160.6s
+epoch=4 train=1000/4597 lora=True loss=0.5556 elapsed=178.6s
+epoch=4 train=1100/4597 lora=True loss=0.5622 elapsed=196.4s
+epoch=4 train=1200/4597 lora=True loss=0.5682 elapsed=214.5s
+epoch=4 train=1300/4597 lora=True loss=0.5665 elapsed=231.6s
+epoch=4 train=1400/4597 lora=True loss=0.5628 elapsed=249.4s
+epoch=4 train=1500/4597 lora=True loss=0.5563 elapsed=266.5s
+epoch=4 train=1600/4597 lora=True loss=0.5529 elapsed=284.2s
+epoch=4 train=1700/4597 lora=True loss=0.5477 elapsed=301.8s
+epoch=4 train=1800/4597 lora=True loss=0.5517 elapsed=320.3s
+epoch=4 train=1900/4597 lora=True loss=0.5520 elapsed=339.2s
+epoch=4 train=2000/4597 lora=True loss=0.5535 elapsed=355.1s
+epoch=4 train=2100/4597 lora=True loss=0.5586 elapsed=373.1s
+epoch=4 train=2200/4597 lora=True loss=0.5624 elapsed=391.0s
+epoch=4 train=2300/4597 lora=True loss=0.5604 elapsed=409.6s
+epoch=4 train=2400/4597 lora=True loss=0.5586 elapsed=427.6s
+epoch=4 train=2500/4597 lora=True loss=0.5633 elapsed=445.5s
+epoch=4 train=2600/4597 lora=True loss=0.5642 elapsed=463.7s
+epoch=4 train=2700/4597 lora=True loss=0.5636 elapsed=481.6s
+epoch=4 train=2800/4597 lora=True loss=0.5564 elapsed=499.6s
+epoch=4 train=2900/4597 lora=True loss=0.5528 elapsed=517.4s
+epoch=4 train=3000/4597 lora=True loss=0.5541 elapsed=536.3s
+epoch=4 train=3100/4597 lora=True loss=0.5591 elapsed=554.5s
+epoch=4 train=3200/4597 lora=True loss=0.5568 elapsed=572.1s
+epoch=4 train=3300/4597 lora=True loss=0.5553 elapsed=589.9s
+epoch=4 train=3400/4597 lora=True loss=0.5548 elapsed=608.4s
+epoch=4 train=3500/4597 lora=True loss=0.5569 elapsed=626.5s
+epoch=4 train=3600/4597 lora=True loss=0.5585 elapsed=644.3s
+epoch=4 train=3700/4597 lora=True loss=0.5601 elapsed=662.2s
+epoch=4 train=3800/4597 lora=True loss=0.5563 elapsed=680.5s
+epoch=4 train=3900/4597 lora=True loss=0.5545 elapsed=698.0s
+epoch=4 train=4000/4597 lora=True loss=0.5590 elapsed=716.9s
+epoch=4 train=4100/4597 lora=True loss=0.5627 elapsed=735.1s
+epoch=4 train=4200/4597 lora=True loss=0.5623 elapsed=753.1s
+epoch=4 train=4300/4597 lora=True loss=0.5632 elapsed=771.1s
+epoch=4 train=4400/4597 lora=True loss=0.5623 elapsed=789.7s
+epoch=4 train=4500/4597 lora=True loss=0.5615 elapsed=808.1s
+epoch=4 train=4597/4597 lora=True loss=0.5642 elapsed=825.2s
+{"epoch": 4, "train_loss": {"total": 0.5641937421824016, "bce": 0.10514687817589936, "tversky": 0.2988578658636067, "ranking": 0.020477557146007245, "gate": 0.31026083162252555, "bio": 0.170901690406957, "consistency": 0.008151772386850884}, "thresholds": {"tau": 0.5, "g_thr": 0.5}, "tune": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7601583308463239, "cor": 0.7758171558697294, "floor": 0.6644067796610169, "dirty_iou": 0.38633037979460144, "clean_ok": 0.9489795918367347, "false_alarms": 10, "dirty_hits": 68, "empty_rate": 0.7186440677966102}, "tune_post": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7592920145372413, "cor": 0.7738665997924468, "floor": 0.6644067796610169, "dirty_iou": 0.383748932206931, "clean_ok": 0.9489795918367347, "false_alarms": 10, "dirty_hits": 68, "empty_rate": 0.7186440677966102}, "seconds": 848.526453461498, "peak_allocated_gib": 32.9879355430603}
+epoch=5 train=100/4597 lora=True loss=0.4480 elapsed=17.7s
+epoch=5 train=200/4597 lora=True loss=0.4607 elapsed=35.8s
+epoch=5 train=300/4597 lora=True loss=0.5132 elapsed=53.5s
+epoch=5 train=400/4597 lora=True loss=0.5430 elapsed=70.6s
+epoch=5 train=500/4597 lora=True loss=0.5588 elapsed=88.3s
+epoch=5 train=600/4597 lora=True loss=0.5325 elapsed=104.6s
+epoch=5 train=700/4597 lora=True loss=0.5214 elapsed=122.9s
+epoch=5 train=800/4597 lora=True loss=0.5111 elapsed=141.3s
+epoch=5 train=900/4597 lora=True loss=0.4911 elapsed=159.6s
+epoch=5 train=1000/4597 lora=True loss=0.4918 elapsed=176.6s
+epoch=5 train=1100/4597 lora=True loss=0.4895 elapsed=193.2s
+epoch=5 train=1200/4597 lora=True loss=0.4954 elapsed=209.8s
+epoch=5 train=1300/4597 lora=True loss=0.4889 elapsed=225.6s
+epoch=5 train=1400/4597 lora=True loss=0.4857 elapsed=242.6s
+epoch=5 train=1500/4597 lora=True loss=0.4826 elapsed=260.1s
+epoch=5 train=1600/4597 lora=True loss=0.4882 elapsed=276.6s
+epoch=5 train=1700/4597 lora=True loss=0.4900 elapsed=294.5s
+epoch=5 train=1800/4597 lora=True loss=0.4973 elapsed=312.9s
+epoch=5 train=1900/4597 lora=True loss=0.5105 elapsed=331.5s
+epoch=5 train=2000/4597 lora=True loss=0.5100 elapsed=348.9s
+epoch=5 train=2100/4597 lora=True loss=0.5106 elapsed=366.5s
+epoch=5 train=2200/4597 lora=True loss=0.5089 elapsed=384.5s
+epoch=5 train=2300/4597 lora=True loss=0.5084 elapsed=402.3s
+epoch=5 train=2400/4597 lora=True loss=0.5114 elapsed=419.4s
+epoch=5 train=2500/4597 lora=True loss=0.5121 elapsed=435.8s
+epoch=5 train=2600/4597 lora=True loss=0.5125 elapsed=452.0s
+epoch=5 train=2700/4597 lora=True loss=0.5122 elapsed=468.4s
+epoch=5 train=2800/4597 lora=True loss=0.5112 elapsed=484.5s
+epoch=5 train=2900/4597 lora=True loss=0.5104 elapsed=500.2s
+epoch=5 train=3000/4597 lora=True loss=0.5079 elapsed=517.0s
+epoch=5 train=3100/4597 lora=True loss=0.5031 elapsed=532.4s
+epoch=5 train=3200/4597 lora=True loss=0.5005 elapsed=549.2s
+epoch=5 train=3300/4597 lora=True loss=0.5007 elapsed=565.8s
+epoch=5 train=3400/4597 lora=True loss=0.5040 elapsed=582.3s
+epoch=5 train=3500/4597 lora=True loss=0.5014 elapsed=598.2s
+epoch=5 train=3600/4597 lora=True loss=0.5017 elapsed=616.1s
+epoch=5 train=3700/4597 lora=True loss=0.5010 elapsed=634.1s
+epoch=5 train=3800/4597 lora=True loss=0.5018 elapsed=652.3s
+epoch=5 train=3900/4597 lora=True loss=0.5009 elapsed=669.0s
+epoch=5 train=4000/4597 lora=True loss=0.5031 elapsed=686.9s
+epoch=5 train=4100/4597 lora=True loss=0.5028 elapsed=704.2s
+epoch=5 train=4200/4597 lora=True loss=0.5011 elapsed=722.1s
+epoch=5 train=4300/4597 lora=True loss=0.5016 elapsed=740.1s
+epoch=5 train=4400/4597 lora=True loss=0.5036 elapsed=758.4s
+epoch=5 train=4500/4597 lora=True loss=0.5049 elapsed=776.4s
+epoch=5 train=4597/4597 lora=True loss=0.5063 elapsed=793.2s
+{"epoch": 5, "train_loss": {"total": 0.5063158972563628, "bce": 0.08451784510235956, "tversky": 0.2988446152466962, "ranking": 0.015754739538545007, "gate": 0.2306516563111812, "bio": 0.13387233691809877, "consistency": 0.0066924170875175895}, "thresholds": {"tau": 0.0, "g_thr": 0.5}, "tune": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7473889484727905, "cor": 0.7606987958178976, "floor": 0.6644067796610169, "dirty_iou": 0.32807817979265835, "clean_ok": 0.9591836734693877, "false_alarms": 8, "dirty_hits": 59, "empty_rate": 0.7491525423728813}, "tune_post": {"n": 295, "n_clean": 196, "n_dirty": 99, "iou": 0.7459354727251363, "cor": 0.7589552369763016, "floor": 0.6644067796610169, "dirty_iou": 0.323747115696113, "clean_ok": 0.9591836734693877, "false_alarms": 8, "dirty_hits": 57, "empty_rate": 0.752542372881356}, "seconds": 816.7349630119279, "peak_allocated_gib": 32.98394727706909}
+Best tune IoU before cleanup: 0.760158 -> runs/ragtruth-echo/best.pt
+GPU: NVIDIA H100 80GB HBM3; torch 2.11.0+cu128
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:52, 12.92it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:10, 62.93it/s]Loading weights:   5%|▌         | 36/677 [00:00<00:07, 86.01it/s]Loading weights:   7%|▋         | 50/677 [00:00<00:06, 94.11it/s]Loading weights:   9%|▉         | 63/677 [00:00<00:06, 95.21it/s]Loading weights:  11%|█▏        | 77/677 [00:00<00:06, 96.38it/s]Loading weights:  13%|█▎        | 90/677 [00:01<00:05, 101.59it/s]Loading weights:  15%|█▌        | 104/677 [00:01<00:05, 102.99it/s]Loading weights:  17%|█▋        | 117/677 [00:01<00:05, 108.75it/s]Loading weights:  19%|█▉        | 131/677 [00:01<00:05, 107.62it/s]Loading weights:  21%|██        | 142/677 [00:01<00:04, 107.79it/s]Loading weights:  23%|██▎       | 153/677 [00:01<00:05, 102.00it/s]Loading weights:  24%|██▍       | 164/677 [00:01<00:05, 97.79it/s] Loading weights:  26%|██▌       | 174/677 [00:01<00:05, 87.56it/s]Loading weights:  28%|██▊       | 187/677 [00:01<00:05, 97.94it/s]Loading weights:  30%|██▉       | 201/677 [00:02<00:04, 105.35it/s]Loading weights:  32%|███▏      | 216/677 [00:02<00:04, 109.93it/s]Loading weights:  34%|███▍      | 230/677 [00:02<00:04, 110.93it/s]Loading weights:  36%|███▌      | 244/677 [00:02<00:03, 117.33it/s]Loading weights:  38%|███▊      | 257/677 [00:02<00:03, 110.70it/s]Loading weights:  40%|███▉      | 270/677 [00:02<00:03, 110.29it/s]Loading weights:  42%|████▏     | 284/677 [00:02<00:03, 117.84it/s]Loading weights:  44%|████▍     | 297/677 [00:02<00:03, 118.58it/s]Loading weights:  46%|████▌     | 312/677 [00:03<00:03, 119.02it/s]Loading weights:  48%|████▊     | 326/677 [00:03<00:03, 115.81it/s]Loading weights:  50%|████▉     | 338/677 [00:03<00:03, 112.78it/s]Loading weights:  52%|█████▏    | 350/677 [00:03<00:02, 113.64it/s]Loading weights:  53%|█████▎    | 362/677 [00:03<00:02, 105.92it/s]Loading weights:  55%|█████▌    | 373/677 [00:03<00:02, 101.84it/s]Loading weights:  57%|█████▋    | 384/677 [00:03<00:03, 95.85it/s] Loading weights:  58%|█████▊    | 395/677 [00:03<00:02, 98.83it/s]Loading weights:  60%|██████    | 407/677 [00:03<00:02, 104.48it/s]Loading weights:  62%|██████▏   | 418/677 [00:04<00:02, 100.78it/s]Loading weights:  63%|██████▎   | 429/677 [00:04<00:02, 95.68it/s] Loading weights:  65%|██████▍   | 439/677 [00:04<00:02, 92.31it/s]Loading weights:  66%|██████▋   | 450/677 [00:04<00:02, 88.44it/s]Loading weights:  69%|██████▊   | 465/677 [00:04<00:02, 95.68it/s]Loading weights:  71%|███████   | 479/677 [00:04<00:01, 101.51it/s]Loading weights:  73%|███████▎  | 493/677 [00:04<00:01, 102.73it/s]Loading weights:  75%|███████▍  | 505/677 [00:05<00:01, 96.01it/s] Loading weights:  77%|███████▋  | 520/677 [00:05<00:01, 101.06it/s]Loading weights:  79%|███████▊  | 533/677 [00:05<00:01, 107.89it/s]Loading weights:  81%|████████  | 547/677 [00:05<00:01, 107.02it/s]Loading weights:  83%|████████▎ | 560/677 [00:05<00:01, 112.66it/s]Loading weights:  85%|████████▍ | 574/677 [00:05<00:00, 109.81it/s]Loading weights:  87%|████████▋ | 586/677 [00:05<00:00, 108.59it/s]Loading weights:  88%|████████▊ | 597/677 [00:05<00:00, 101.24it/s]Loading weights:  90%|████████▉ | 608/677 [00:05<00:00, 102.66it/s]Loading weights:  91%|█████████▏| 619/677 [00:06<00:00, 102.45it/s]Loading weights:  93%|█████████▎| 631/677 [00:06<00:00, 98.20it/s] Loading weights:  95%|█████████▌| 645/677 [00:06<00:00, 100.47it/s]Loading weights:  97%|█████████▋| 659/677 [00:06<00:00, 102.17it/s]Loading weights: 100%|██████████| 677/677 [00:06<00:00, 103.71it/s]
+device=cuda:0 hidden=3840 heads=11,639,564 lora=10,665,984 in 92 projections
+{
+  "condition": "correct",
+  "n": 875,
+  "thresholds": {
+    "tau": 0.5,
+    "g_thr": 0.5
+  },
+  "postprocessing": {
+    "min_len": 3,
+    "merge_gap": 2
+  },
+  "types": "mlp",
+  "final": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8554085155510719,
+    "cor": 0.8633951277624476,
+    "cor_lbl": 0.8380417180628078,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.546765319419924,
+    "clean_ok": 0.9244755244755245,
+    "false_alarms": 54,
+    "dirty_hits": 127,
+    "empty_rate": 0.7874285714285715
+  },
+  "rag": {
+    "n": 875,
+    "response": {
+      "tp": 132,
+      "fp": 54,
+      "fn": 28,
+      "support": 160,
+      "precision": 0.7096774193548387,
+      "recall": 0.825,
+      "f1": 0.7630057803468208,
+      "tn": 661
+    },
+    "char": {
+      "tp": 22978,
+      "fp": 17034,
+      "fn": 8357,
+      "support": 31335,
+      "precision": 0.5742777166849945,
+      "recall": 0.7333014201372268,
+      "f1": 0.6441195845655738
+    },
+    "typed_char": {
+      "micro": {
+        "tp": 21058,
+        "fp": 18954,
+        "fn": 10277,
+        "support": 31335,
+        "precision": 0.5262921123662901,
+        "recall": 0.6720280836125738,
+        "f1": 0.590298120453558
+      },
+      "per_class": {
+        "contradiction": {
+          "tp": 735,
+          "fp": 6326,
+          "fn": 1614,
+          "support": 2349,
+          "precision": 0.10409290468772128,
+          "recall": 0.3128991060025543,
+          "f1": 0.15621679064824653
+        },
+        "unsupported": {
+          "tp": 20323,
+          "fp": 12628,
+          "fn": 8663,
+          "support": 28986,
+          "precision": 0.616764286364602,
+          "recall": 0.701131580763127,
+          "f1": 0.6562474772752959
+        }
+      },
+      "macro_f1": 0.4062321339617712
+    },
+    "exact_span": {
+      "tp": 1,
+      "fp": 419,
+      "fn": 231,
+      "support": 232,
+      "precision": 0.002380952380952381,
+      "recall": 0.004310344827586207,
+      "f1": 0.003067484662576687
+    },
+    "exact_typed_span": {
+      "tp": 1,
+      "fp": 419,
+      "fn": 231,
+      "support": 232,
+      "precision": 0.002380952380952381,
+      "recall": 0.004310344827586207,
+      "f1": 0.003067484662576687
+    }
+  },
+  "types_on_gold_spans": {
+    "n": 235,
+    "accuracy": 0.8340425531914893,
+    "confusion": {
+      "contradiction": {
+        "contradiction": 21,
+        "unsupported": 9
+      },
+      "unsupported": {
+        "contradiction": 30,
+        "unsupported": 175
+      }
+    },
+    "per_class": {
+      "contradiction": {
+        "tp": 21,
+        "fp": 30,
+        "fn": 9,
+        "support": 30,
+        "precision": 0.4117647058823529,
+        "recall": 0.7,
+        "f1": 0.5185185185185185
+      },
+      "unsupported": {
+        "tp": 175,
+        "fp": 9,
+        "fn": 30,
+        "support": 205,
+        "precision": 0.9510869565217391,
+        "recall": 0.8536585365853658,
+        "f1": 0.8997429305912596
+      }
+    },
+    "macro_f1": 0.709130724554889
+  },
+  "before_cleanup": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8559200709757157,
+    "cor": 0.8636803713325849,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5495628881484452,
+    "clean_ok": 0.9244755244755245,
+    "false_alarms": 54,
+    "dirty_hits": 127,
+    "empty_rate": 0.7874285714285715
+  },
+  "without_gates": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.809204091441868,
+    "cor": 0.81860579405229,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5690848750727158,
+    "clean_ok": 0.862937062937063,
+    "false_alarms": 98,
+    "dirty_hits": 135,
+    "empty_rate": 0.728
+  },
+  "without_gates_or_cleanup": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8030158601034642,
+    "cor": 0.8121519677963208,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5727429849408193,
+    "clean_ok": 0.8545454545454545,
+    "false_alarms": 104,
+    "dirty_hits": 135,
+    "empty_rate": 0.7211428571428572
+  }
+}
+Thu Dec 24 11:11:40 UTC 2026
+Completed. Metrics in runs/ragtruth-echo/test/metrics.json

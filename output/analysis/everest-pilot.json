@@ -1,0 +1,2026 @@
+{
+  "model": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "seed": 13,
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "torch": "2.11.0+cu128",
+  "language": "en",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": {
+        "total": 1.843811273574829,
+        "bce": 0.32347339391708374,
+        "tversky": 0.781292736530304,
+        "ranking": 0.11036679148674011,
+        "gate": 0.69017094373703,
+        "bio": 1.0235371589660645,
+        "consistency": 0.1135270819067955
+      },
+      "thresholds": {
+        "tau": 0.5,
+        "g_thr": 0.0
+      },
+      "tune": {
+        "n": 64,
+        "n_clean": 13,
+        "n_dirty": 51,
+        "iou": 0.2755921836058791,
+        "cor": 0.29217180445980206,
+        "floor": 0.203125,
+        "dirty_iou": 0.09093921079953457,
+        "clean_ok": 1.0,
+        "false_alarms": 0,
+        "dirty_hits": 11,
+        "empty_rate": 0.828125
+      },
+      "tune_post": {
+        "n": 64,
+        "n_clean": 13,
+        "n_dirty": 51,
+        "iou": 0.28341451249103367,
+        "cor": 0.30277481305577525,
+        "floor": 0.203125,
+        "dirty_iou": 0.1007554666554148,
+        "clean_ok": 1.0,
+        "false_alarms": 0,
+        "dirty_hits": 11,
+        "empty_rate": 0.828125
+      },
+      "seconds": 72.01436852570623,
+      "peak_allocated_gib": 23.192595958709717
+    },
+    {
+      "epoch": 2,
+      "train_loss": {
+        "total": 1.5959551334381104,
+        "bce": 0.25577792525291443,
+        "tversky": 0.7775541543960571,
+        "ranking": 0.0792376697063446,
+        "gate": 0.6261111497879028,
+        "bio": 0.7523965239524841,
+        "consistency": 0.07194634526968002
+      },
+      "thresholds": {
+        "tau": 0.3,
+        "g_thr": 0.0
+      },
+      "tune": {
+        "n": 64,
+        "n_clean": 13,
+        "n_dirty": 51,
+        "iou": 0.3515506727156059,
+        "cor": 0.3956151756144414,
+        "floor": 0.203125,
+        "dirty_iou": 0.20586751085879965,
+        "clean_ok": 0.9230769230769231,
+        "false_alarms": 1,
+        "dirty_hits": 30,
+        "empty_rate": 0.5
+      },
+      "tune_post": {
+        "n": 64,
+        "n_clean": 13,
+        "n_dirty": 51,
+        "iou": 0.35746137218159224,
+        "cor": 0.40372508489462167,
+        "floor": 0.203125,
+        "dirty_iou": 0.2132848592082726,
+        "clean_ok": 0.9230769230769231,
+        "false_alarms": 1,
+        "dirty_hits": 30,
+        "empty_rate": 0.5
+      },
+      "seconds": 95.6327338386327,
+      "peak_allocated_gib": 32.42526292800903
+    }
+  ],
+  "metrics": {
+    "condition": "correct",
+    "n": 64,
+    "thresholds": {
+      "tau": 0.3,
+      "g_thr": 0.0
+    },
+    "postprocessing": {
+      "min_len": 3,
+      "merge_gap": 2
+    },
+    "types": "mlp",
+    "final": {
+      "n": 64,
+      "n_clean": 13,
+      "n_dirty": 51,
+      "iou": 0.35746137218159224,
+      "cor": 0.40372508489462167,
+      "cor_lbl": 0.2928012584690364,
+      "floor": 0.203125,
+      "dirty_iou": 0.2132848592082726,
+      "clean_ok": 0.9230769230769231,
+      "false_alarms": 1,
+      "dirty_hits": 30,
+      "empty_rate": 0.5
+    },
+    "before_cleanup": {
+      "n": 64,
+      "n_clean": 13,
+      "n_dirty": 51,
+      "iou": 0.3515506727156059,
+      "cor": 0.3956151756144414,
+      "floor": 0.203125,
+      "dirty_iou": 0.20586751085879965,
+      "clean_ok": 0.9230769230769231,
+      "false_alarms": 1,
+      "dirty_hits": 30,
+      "empty_rate": 0.5
+    },
+    "without_gates": {
+      "n": 64,
+      "n_clean": 13,
+      "n_dirty": 51,
+      "iou": 0.3608819089646603,
+      "cor": 0.422640647873316,
+      "floor": 0.203125,
+      "dirty_iou": 0.23718514066153445,
+      "clean_ok": 0.8461538461538461,
+      "false_alarms": 2,
+      "dirty_hits": 38,
+      "empty_rate": 0.28125
+    },
+    "without_gates_or_cleanup": {
+      "n": 64,
+      "n_clean": 13,
+      "n_dirty": 51,
+      "iou": 0.32498175918523475,
+      "cor": 0.3869188408148245,
+      "floor": 0.203125,
+      "dirty_iou": 0.2313496585853926,
+      "clean_ok": 0.6923076923076923,
+      "false_alarms": 4,
+      "dirty_hits": 39,
+      "empty_rate": 0.234375
+    }
+  },
+  "train_ids": [
+    "train-en-1882",
+    "train-en-2070",
+    "train-en-11188",
+    "train-en-11183",
+    "train-en-11770",
+    "train-en-1444",
+    "train-en-11009",
+    "train-en-1721",
+    "train-en-11089",
+    "train-en-1218",
+    "train-en-1679",
+    "train-en-10950",
+    "train-en-11439",
+    "train-en-1448",
+    "train-en-1145",
+    "train-en-848",
+    "train-en-10361",
+    "train-en-1595",
+    "train-en-11488",
+    "train-en-2081",
+    "train-en-586",
+    "train-en-9761",
+    "train-en-1128",
+    "train-en-11185",
+    "train-en-10772",
+    "train-en-492",
+    "train-en-1996",
+    "train-en-1217",
+    "train-en-926",
+    "train-en-11720",
+    "train-en-11825",
+    "train-en-11791",
+    "train-en-1911",
+    "train-en-9861",
+    "train-en-11858",
+    "train-en-9792",
+    "train-en-1179",
+    "train-en-11717",
+    "train-en-1870",
+    "train-en-2429",
+    "train-en-1746",
+    "train-en-10080",
+    "train-en-11528",
+    "train-en-10465",
+    "train-en-10549",
+    "train-en-9755",
+    "train-en-11112",
+    "train-en-2478",
+    "train-en-9756",
+    "train-en-10935",
+    "train-en-2181",
+    "train-en-11029",
+    "train-en-1083",
+    "train-en-2380",
+    "train-en-10696",
+    "train-en-11743",
+    "train-en-10914",
+    "train-en-1915",
+    "train-en-11212",
+    "train-en-9854",
+    "train-en-10490",
+    "train-en-10785",
+    "train-en-11498",
+    "train-en-1159",
+    "train-en-9812",
+    "train-en-11151",
+    "train-en-11416",
+    "train-en-9826",
+    "train-en-10383",
+    "train-en-1396",
+    "train-en-2077",
+    "train-en-1529",
+    "train-en-1405",
+    "train-en-10309",
+    "train-en-2433",
+    "train-en-1846",
+    "train-en-2533",
+    "train-en-9912",
+    "train-en-1910",
+    "train-en-10763",
+    "train-en-2016",
+    "train-en-2663",
+    "train-en-1146",
+    "train-en-10602",
+    "train-en-10100",
+    "train-en-10468",
+    "train-en-1750",
+    "train-en-10551",
+    "train-en-11676",
+    "train-en-1483",
+    "train-en-11275",
+    "train-en-2493",
+    "train-en-1147",
+    "train-en-857",
+    "train-en-9759",
+    "train-en-11003",
+    "train-en-10885",
+    "train-en-9936",
+    "train-en-2622",
+    "train-en-421",
+    "train-en-11361",
+    "train-en-9732",
+    "train-en-693",
+    "train-en-1678",
+    "train-en-1188",
+    "train-en-10153",
+    "train-en-11253",
+    "train-en-9834",
+    "train-en-10937",
+    "train-en-1847",
+    "train-en-1307",
+    "train-en-11434",
+    "train-en-9679",
+    "train-en-11447",
+    "train-en-1835",
+    "train-en-11547",
+    "train-en-2407",
+    "train-en-1531",
+    "train-en-11288",
+    "train-en-10891",
+    "train-en-2546",
+    "train-en-10293",
+    "train-en-11346",
+    "train-en-11039",
+    "train-en-1168",
+    "train-en-11283",
+    "train-en-10751",
+    "train-en-1764",
+    "train-en-11377",
+    "train-en-10139",
+    "train-en-1572",
+    "train-en-10814",
+    "train-en-691",
+    "train-en-10617",
+    "train-en-11277",
+    "train-en-10678",
+    "train-en-667",
+    "train-en-2451",
+    "train-en-10634",
+    "train-en-11396",
+    "train-en-10565",
+    "train-en-2359",
+    "train-en-1420",
+    "train-en-2082",
+    "train-en-1478",
+    "train-en-1323",
+    "train-en-11892",
+    "train-en-10496",
+    "train-en-1055",
+    "train-en-11873",
+    "train-en-1340",
+    "train-en-829",
+    "train-en-9752",
+    "train-en-10961",
+    "train-en-10701",
+    "train-en-10503",
+    "train-en-10417",
+    "train-en-11229",
+    "train-en-11546",
+    "train-en-9811",
+    "train-en-2364",
+    "train-en-10972",
+    "train-en-963",
+    "train-en-10325",
+    "train-en-432",
+    "train-en-1132",
+    "train-en-2163",
+    "train-en-1099",
+    "train-en-9637",
+    "train-en-2106",
+    "train-en-1954",
+    "train-en-11674",
+    "train-en-10717",
+    "train-en-11259",
+    "train-en-876",
+    "train-en-9965",
+    "train-en-10307",
+    "train-en-11666",
+    "train-en-631",
+    "train-en-446",
+    "train-en-2236",
+    "train-en-2318",
+    "train-en-1259",
+    "train-en-11563",
+    "train-en-10526",
+    "train-en-10370",
+    "train-en-10273",
+    "train-en-9998",
+    "train-en-1661",
+    "train-en-11105",
+    "train-en-1550",
+    "train-en-2088",
+    "train-en-604",
+    "train-en-2553",
+    "train-en-10177",
+    "train-en-11337",
+    "train-en-1279",
+    "train-en-1215",
+    "train-en-1878",
+    "train-en-9736",
+    "train-en-11527",
+    "train-en-1601",
+    "train-en-11422",
+    "train-en-9734",
+    "train-en-10665",
+    "train-en-11672",
+    "train-en-11797",
+    "train-en-1799",
+    "train-en-10684",
+    "train-en-2049",
+    "train-en-9747",
+    "train-en-1533",
+    "train-en-11872",
+    "train-en-11593",
+    "train-en-11800",
+    "train-en-657",
+    "train-en-2215",
+    "train-en-2678",
+    "train-en-9923",
+    "train-en-933",
+    "train-en-828",
+    "train-en-702",
+    "train-en-10734",
+    "train-en-440",
+    "train-en-11019",
+    "train-en-2134",
+    "train-en-1462",
+    "train-en-9857",
+    "train-en-10035",
+    "train-en-11734",
+    "train-en-11647",
+    "train-en-2304",
+    "train-en-792",
+    "train-en-2060",
+    "train-en-10337",
+    "train-en-9774",
+    "train-en-11574",
+    "train-en-1222",
+    "train-en-738",
+    "train-en-11525",
+    "train-en-2502",
+    "train-en-1272",
+    "train-en-1632",
+    "train-en-2144",
+    "train-en-2114",
+    "train-en-11572",
+    "train-en-2617",
+    "train-en-11905",
+    "train-en-608",
+    "train-en-2386",
+    "train-en-1137",
+    "train-en-1004",
+    "train-en-2456",
+    "train-en-11679",
+    "train-en-9819",
+    "train-en-10647",
+    "train-en-11542",
+    "train-en-9770",
+    "train-en-694",
+    "train-en-11374",
+    "train-en-10377",
+    "train-en-2083",
+    "train-en-1143",
+    "train-en-714",
+    "train-en-2248",
+    "train-en-1339",
+    "train-en-10438",
+    "train-en-1123",
+    "train-en-442",
+    "train-en-1821",
+    "train-en-11168",
+    "train-en-1233",
+    "train-en-953",
+    "train-en-10027",
+    "train-en-2535",
+    "train-en-842",
+    "train-en-2375",
+    "train-en-1925",
+    "train-en-1588",
+    "train-en-709",
+    "train-en-1770",
+    "train-en-11092",
+    "train-en-1772",
+    "train-en-10292",
+    "train-en-9813",
+    "train-en-1484",
+    "train-en-10583",
+    "train-en-2643",
+    "train-en-10837",
+    "train-en-750",
+    "train-en-10450",
+    "train-en-732",
+    "train-en-1072",
+    "train-en-10796",
+    "train-en-11314",
+    "train-en-10374",
+    "train-en-2528",
+    "train-en-10371",
+    "train-en-2669",
+    "train-en-2098",
+    "train-en-1231",
+    "train-en-10441",
+    "train-en-2093",
+    "train-en-1902",
+    "train-en-11640",
+    "train-en-2541",
+    "train-en-11404",
+    "train-en-590",
+    "train-en-11522",
+    "train-en-504",
+    "train-en-1035",
+    "train-en-10317",
+    "train-en-1964",
+    "train-en-959",
+    "train-en-2311",
+    "train-en-10872",
+    "train-en-9733",
+    "train-en-1308",
+    "train-en-10850",
+    "train-en-2068",
+    "train-en-682",
+    "train-en-1043",
+    "train-en-975",
+    "train-en-2148",
+    "train-en-9631",
+    "train-en-2614",
+    "train-en-9973",
+    "train-en-11335",
+    "train-en-1943",
+    "train-en-1235",
+    "train-en-11225",
+    "train-en-9858",
+    "train-en-2105",
+    "train-en-437",
+    "train-en-10323",
+    "train-en-580",
+    "train-en-10363",
+    "train-en-11910",
+    "train-en-2002",
+    "train-en-2300",
+    "train-en-1686",
+    "train-en-1814",
+    "train-en-11582",
+    "train-en-9695",
+    "train-en-11303",
+    "train-en-10056",
+    "train-en-9649",
+    "train-en-1906",
+    "train-en-11452",
+    "train-en-9924",
+    "train-en-10605",
+    "train-en-10387",
+    "train-en-9933",
+    "train-en-1481",
+    "train-en-2550",
+    "train-en-10011",
+    "train-en-1464",
+    "train-en-11073",
+    "train-en-10582",
+    "train-en-617",
+    "train-en-10045",
+    "train-en-10168",
+    "train-en-1403",
+    "train-en-1121",
+    "train-en-1020",
+    "train-en-11455",
+    "train-en-10670",
+    "train-en-1153",
+    "train-en-2142",
+    "train-en-897",
+    "train-en-10143",
+    "train-en-10570",
+    "train-en-10301",
+    "train-en-757",
+    "train-en-11860",
+    "train-en-9748",
+    "train-en-571",
+    "train-en-11865",
+    "train-en-539",
+    "train-en-1199",
+    "train-en-11154",
+    "train-en-10832",
+    "train-en-1249",
+    "train-en-743",
+    "train-en-10998",
+    "train-en-11383",
+    "train-en-1872",
+    "train-en-1685",
+    "train-en-11832",
+    "train-en-538",
+    "train-en-10771",
+    "train-en-972",
+    "train-en-1794",
+    "train-en-2213",
+    "train-en-10356",
+    "train-en-10191",
+    "train-en-467",
+    "train-en-10571",
+    "train-en-11342",
+    "train-en-2350",
+    "train-en-1643",
+    "train-en-10919",
+    "train-en-726",
+    "train-en-10319",
+    "train-en-9745",
+    "train-en-11391",
+    "train-en-10231",
+    "train-en-485",
+    "train-en-1009",
+    "train-en-2506",
+    "train-en-11311",
+    "train-en-9949",
+    "train-en-2411",
+    "train-en-1154",
+    "train-en-11741",
+    "train-en-1687",
+    "train-en-2034",
+    "train-en-10675",
+    "train-en-966",
+    "train-en-1871",
+    "train-en-10857",
+    "train-en-10992",
+    "train-en-1402",
+    "train-en-10712",
+    "train-en-1024",
+    "train-en-762",
+    "train-en-10448",
+    "train-en-11628",
+    "train-en-10777",
+    "train-en-10240",
+    "train-en-569",
+    "train-en-9930",
+    "train-en-11695",
+    "train-en-2565",
+    "train-en-10604",
+    "train-en-10967",
+    "train-en-10159",
+    "train-en-10572",
+    "train-en-10252",
+    "train-en-9684",
+    "train-en-824",
+    "train-en-9831",
+    "train-en-10329",
+    "train-en-2017",
+    "train-en-2331",
+    "train-en-2562",
+    "train-en-1115",
+    "train-en-1545",
+    "train-en-2285",
+    "train-en-2547",
+    "train-en-10615",
+    "train-en-877",
+    "train-en-10024",
+    "train-en-9685",
+    "train-en-2102",
+    "train-en-10809",
+    "train-en-9851",
+    "train-en-2621",
+    "train-en-9659",
+    "train-en-10044",
+    "train-en-11779",
+    "train-en-790",
+    "train-en-890",
+    "train-en-1830",
+    "train-en-1608",
+    "train-en-11491",
+    "train-en-1214",
+    "train-en-10365",
+    "train-en-2265",
+    "train-en-10759",
+    "train-en-10359",
+    "train-en-1551",
+    "train-en-11854",
+    "train-en-10533",
+    "train-en-11857",
+    "train-en-480",
+    "train-en-11568",
+    "train-en-950",
+    "train-en-1061",
+    "train-en-1138",
+    "train-en-821",
+    "train-en-11425",
+    "train-en-2605",
+    "train-en-1577",
+    "train-en-2180",
+    "train-en-1305",
+    "train-en-507",
+    "train-en-11611",
+    "train-en-1437",
+    "train-en-11246",
+    "train-en-10963",
+    "train-en-1722",
+    "train-en-9795",
+    "train-en-10552",
+    "train-en-1400",
+    "train-en-11577",
+    "train-en-10973",
+    "train-en-10081",
+    "train-en-10787",
+    "train-en-11033",
+    "train-en-1053",
+    "train-en-745",
+    "train-en-2397",
+    "train-en-11150",
+    "train-en-10289",
+    "train-en-10296",
+    "train-en-1382",
+    "train-en-961",
+    "train-en-9738",
+    "train-en-2119",
+    "train-en-9724",
+    "train-en-2090"
+  ],
+  "tune_ids": [
+    "train-en-2339",
+    "train-en-2496",
+    "train-en-2674",
+    "train-en-11771",
+    "train-en-10427",
+    "train-en-11815",
+    "train-en-2572",
+    "train-en-2138",
+    "train-en-1512",
+    "train-en-1266",
+    "train-en-1820",
+    "train-en-727",
+    "train-en-10491",
+    "train-en-819",
+    "train-en-9966",
+    "train-en-1709",
+    "train-en-1232",
+    "train-en-10057",
+    "train-en-1579",
+    "train-en-9643",
+    "train-en-1816",
+    "train-en-761",
+    "train-en-10217",
+    "train-en-11908",
+    "train-en-2149",
+    "train-en-2707",
+    "train-en-10613",
+    "train-en-715",
+    "train-en-9848",
+    "train-en-11618",
+    "train-en-2540",
+    "train-en-2019",
+    "train-en-909",
+    "train-en-2301",
+    "train-en-10541",
+    "train-en-9697",
+    "train-en-1841",
+    "train-en-1886",
+    "train-en-11082",
+    "train-en-566",
+    "train-en-10036",
+    "train-en-752",
+    "train-en-9946",
+    "train-en-1897",
+    "train-en-1968",
+    "train-en-11427",
+    "train-en-9742",
+    "train-en-9721",
+    "train-en-11159",
+    "train-en-9763",
+    "train-en-1514",
+    "train-en-742",
+    "train-en-10947",
+    "train-en-11248",
+    "train-en-10868",
+    "train-en-1855",
+    "train-en-11592",
+    "train-en-1488",
+    "train-en-1766",
+    "train-en-11887",
+    "train-en-2157",
+    "train-en-2675",
+    "train-en-2378",
+    "train-en-11735"
+  ],
+  "tune_cases": [
+    {
+      "id": "train-en-2339",
+      "iou": 0.0,
+      "gold": 8,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2496",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2674",
+      "iou": 0.0,
+      "gold": 2,
+      "pred": 0
+    },
+    {
+      "id": "train-en-11771",
+      "iou": 0.3380281690140845,
+      "gold": 9,
+      "pred": 3
+    },
+    {
+      "id": "train-en-10427",
+      "iou": 0.375,
+      "gold": 2,
+      "pred": 3
+    },
+    {
+      "id": "train-en-11815",
+      "iou": 0.20297029702970298,
+      "gold": 2,
+      "pred": 6
+    },
+    {
+      "id": "train-en-2572",
+      "iou": 0.0,
+      "gold": 3,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2138",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1512",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1266",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1820",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-727",
+      "iou": 0.42857142857142855,
+      "gold": 8,
+      "pred": 2
+    },
+    {
+      "id": "train-en-10491",
+      "iou": 0.13793103448275862,
+      "gold": 1,
+      "pred": 3
+    },
+    {
+      "id": "train-en-819",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-9966",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1709",
+      "iou": 0.38095238095238093,
+      "gold": 3,
+      "pred": 3
+    },
+    {
+      "id": "train-en-1232",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-10057",
+      "iou": 0.23893805309734514,
+      "gold": 6,
+      "pred": 2
+    },
+    {
+      "id": "train-en-1579",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-9643",
+      "iou": 0.36363636363636365,
+      "gold": 5,
+      "pred": 4
+    },
+    {
+      "id": "train-en-1816",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-761",
+      "iou": 0.4,
+      "gold": 4,
+      "pred": 4
+    },
+    {
+      "id": "train-en-10217",
+      "iou": 0.15555555555555556,
+      "gold": 3,
+      "pred": 2
+    },
+    {
+      "id": "train-en-11908",
+      "iou": 0.0,
+      "gold": 6,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2149",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2707",
+      "iou": 0.22388059701492538,
+      "gold": 10,
+      "pred": 5
+    },
+    {
+      "id": "train-en-10613",
+      "iou": 0.0851063829787234,
+      "gold": 1,
+      "pred": 2
+    },
+    {
+      "id": "train-en-715",
+      "iou": 0.0,
+      "gold": 5,
+      "pred": 0
+    },
+    {
+      "id": "train-en-9848",
+      "iou": 0.3333333333333333,
+      "gold": 3,
+      "pred": 3
+    },
+    {
+      "id": "train-en-11618",
+      "iou": 0.56,
+      "gold": 4,
+      "pred": 3
+    },
+    {
+      "id": "train-en-2540",
+      "iou": 0.0,
+      "gold": 2,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2019",
+      "iou": 0.45652173913043476,
+      "gold": 4,
+      "pred": 4
+    },
+    {
+      "id": "train-en-909",
+      "iou": 0.1111111111111111,
+      "gold": 3,
+      "pred": 1
+    },
+    {
+      "id": "train-en-2301",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-10541",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-9697",
+      "iou": 0.6666666666666666,
+      "gold": 4,
+      "pred": 3
+    },
+    {
+      "id": "train-en-1841",
+      "iou": 0.0,
+      "gold": 3,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1886",
+      "iou": 0.3515151515151515,
+      "gold": 4,
+      "pred": 4
+    },
+    {
+      "id": "train-en-11082",
+      "iou": 0.0,
+      "gold": 5,
+      "pred": 0
+    },
+    {
+      "id": "train-en-566",
+      "iou": 0.0,
+      "gold": 7,
+      "pred": 0
+    },
+    {
+      "id": "train-en-10036",
+      "iou": 0.5882352941176471,
+      "gold": 6,
+      "pred": 4
+    },
+    {
+      "id": "train-en-752",
+      "iou": 0.0,
+      "gold": 0,
+      "pred": 2
+    },
+    {
+      "id": "train-en-9946",
+      "iou": 0.2682926829268293,
+      "gold": 5,
+      "pred": 4
+    },
+    {
+      "id": "train-en-1897",
+      "iou": 0.0,
+      "gold": 2,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1968",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-11427",
+      "iou": 0.0,
+      "gold": 3,
+      "pred": 0
+    },
+    {
+      "id": "train-en-9742",
+      "iou": 0.625,
+      "gold": 1,
+      "pred": 2
+    },
+    {
+      "id": "train-en-9721",
+      "iou": 0.8095238095238095,
+      "gold": 2,
+      "pred": 2
+    },
+    {
+      "id": "train-en-11159",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 4
+    },
+    {
+      "id": "train-en-9763",
+      "iou": 0.8125,
+      "gold": 6,
+      "pred": 3
+    },
+    {
+      "id": "train-en-1514",
+      "iou": 0.3333333333333333,
+      "gold": 2,
+      "pred": 2
+    },
+    {
+      "id": "train-en-742",
+      "iou": 0.0,
+      "gold": 4,
+      "pred": 0
+    },
+    {
+      "id": "train-en-10947",
+      "iou": 0.0,
+      "gold": 2,
+      "pred": 0
+    },
+    {
+      "id": "train-en-11248",
+      "iou": 0.1810344827586207,
+      "gold": 2,
+      "pred": 3
+    },
+    {
+      "id": "train-en-10868",
+      "iou": 0.1953125,
+      "gold": 4,
+      "pred": 8
+    },
+    {
+      "id": "train-en-1855",
+      "iou": 0.1111111111111111,
+      "gold": 3,
+      "pred": 1
+    },
+    {
+      "id": "train-en-11592",
+      "iou": 0.3673469387755102,
+      "gold": 4,
+      "pred": 2
+    },
+    {
+      "id": "train-en-1488",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-1766",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-11887",
+      "iou": 0.27611940298507465,
+      "gold": 6,
+      "pred": 3
+    },
+    {
+      "id": "train-en-2157",
+      "iou": 1.0,
+      "gold": 0,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2675",
+      "iou": 0.0,
+      "gold": 1,
+      "pred": 0
+    },
+    {
+      "id": "train-en-2378",
+      "iou": 0.5,
+      "gold": 4,
+      "pred": 4
+    },
+    {
+      "id": "train-en-11735",
+      "iou": 0.0,
+      "gold": 5,
+      "pred": 0
+    }
+  ],
+  "predictions": [
+    {
+      "id": "train-en-2339",
+      "labels": []
+    },
+    {
+      "id": "train-en-2496",
+      "labels": []
+    },
+    {
+      "id": "train-en-2674",
+      "labels": []
+    },
+    {
+      "id": "train-en-11771",
+      "labels": [
+        {
+          "start": 201,
+          "end": 208,
+          "prob": 0.2714875340461731,
+          "label": "invention"
+        },
+        {
+          "start": 211,
+          "end": 222,
+          "prob": 0.41324928402900696,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 231,
+          "end": 237,
+          "prob": 0.21713848412036896,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-10427",
+      "labels": [
+        {
+          "start": 18,
+          "end": 22,
+          "prob": 0.3779381215572357,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 110,
+          "end": 120,
+          "prob": 0.3442901372909546,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 128,
+          "end": 138,
+          "prob": 0.3766997456550598,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11815",
+      "labels": [
+        {
+          "start": 28,
+          "end": 34,
+          "prob": 0.3219745457172394,
+          "label": "miscounting"
+        },
+        {
+          "start": 138,
+          "end": 144,
+          "prob": 0.31740161776542664,
+          "label": "invention"
+        },
+        {
+          "start": 153,
+          "end": 166,
+          "prob": 0.37590262293815613,
+          "label": "miscounting"
+        },
+        {
+          "start": 173,
+          "end": 179,
+          "prob": 0.3374834954738617,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 224,
+          "end": 233,
+          "prob": 0.3383934199810028,
+          "label": "miscounting"
+        },
+        {
+          "start": 264,
+          "end": 280,
+          "prob": 0.3165917694568634,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-2572",
+      "labels": []
+    },
+    {
+      "id": "train-en-2138",
+      "labels": []
+    },
+    {
+      "id": "train-en-1512",
+      "labels": []
+    },
+    {
+      "id": "train-en-1266",
+      "labels": []
+    },
+    {
+      "id": "train-en-1820",
+      "labels": []
+    },
+    {
+      "id": "train-en-727",
+      "labels": [
+        {
+          "start": 51,
+          "end": 63,
+          "prob": 0.6432225108146667,
+          "label": "OCR"
+        },
+        {
+          "start": 94,
+          "end": 106,
+          "prob": 0.38343411684036255,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-10491",
+      "labels": [
+        {
+          "start": 16,
+          "end": 20,
+          "prob": 0.3962918221950531,
+          "label": "invention"
+        },
+        {
+          "start": 97,
+          "end": 103,
+          "prob": 0.3472128212451935,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 115,
+          "end": 126,
+          "prob": 0.2420288622379303,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-819",
+      "labels": []
+    },
+    {
+      "id": "train-en-9966",
+      "labels": []
+    },
+    {
+      "id": "train-en-1709",
+      "labels": [
+        {
+          "start": 41,
+          "end": 49,
+          "prob": 0.3944547176361084,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 56,
+          "end": 61,
+          "prob": 0.21047928929328918,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 110,
+          "end": 117,
+          "prob": 0.2936365008354187,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1232",
+      "labels": []
+    },
+    {
+      "id": "train-en-10057",
+      "labels": [
+        {
+          "start": 32,
+          "end": 49,
+          "prob": 0.4054162800312042,
+          "label": "miscounting"
+        },
+        {
+          "start": 69,
+          "end": 79,
+          "prob": 0.284170925617218,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1579",
+      "labels": []
+    },
+    {
+      "id": "train-en-9643",
+      "labels": [
+        {
+          "start": 6,
+          "end": 13,
+          "prob": 0.17975227534770966,
+          "label": "invention"
+        },
+        {
+          "start": 30,
+          "end": 38,
+          "prob": 0.6734986901283264,
+          "label": "OCR"
+        },
+        {
+          "start": 111,
+          "end": 136,
+          "prob": 0.3259628713130951,
+          "label": "invention"
+        },
+        {
+          "start": 158,
+          "end": 162,
+          "prob": 0.22278805077075958,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1816",
+      "labels": []
+    },
+    {
+      "id": "train-en-761",
+      "labels": [
+        {
+          "start": 36,
+          "end": 49,
+          "prob": 0.20007167756557465,
+          "label": "invention"
+        },
+        {
+          "start": 56,
+          "end": 65,
+          "prob": 0.6114286780357361,
+          "label": "OCR"
+        },
+        {
+          "start": 77,
+          "end": 97,
+          "prob": 0.2717030942440033,
+          "label": "invention"
+        },
+        {
+          "start": 124,
+          "end": 128,
+          "prob": 0.22848959267139435,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-10217",
+      "labels": [
+        {
+          "start": 16,
+          "end": 20,
+          "prob": 0.33512991666793823,
+          "label": "invention"
+        },
+        {
+          "start": 77,
+          "end": 94,
+          "prob": 0.2859715521335602,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11908",
+      "labels": []
+    },
+    {
+      "id": "train-en-2149",
+      "labels": []
+    },
+    {
+      "id": "train-en-2707",
+      "labels": [
+        {
+          "start": 182,
+          "end": 186,
+          "prob": 0.32203710079193115,
+          "label": "invention"
+        },
+        {
+          "start": 215,
+          "end": 248,
+          "prob": 0.39213070273399353,
+          "label": "OCR"
+        },
+        {
+          "start": 300,
+          "end": 332,
+          "prob": 0.296316921710968,
+          "label": "invention"
+        },
+        {
+          "start": 337,
+          "end": 341,
+          "prob": 0.27938610315322876,
+          "label": "invention"
+        },
+        {
+          "start": 356,
+          "end": 367,
+          "prob": 0.209089994430542,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-10613",
+      "labels": [
+        {
+          "start": 16,
+          "end": 20,
+          "prob": 0.3807302713394165,
+          "label": "invention"
+        },
+        {
+          "start": 67,
+          "end": 89,
+          "prob": 0.294296532869339,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-715",
+      "labels": []
+    },
+    {
+      "id": "train-en-9848",
+      "labels": [
+        {
+          "start": 7,
+          "end": 14,
+          "prob": 0.19354267418384552,
+          "label": "invention"
+        },
+        {
+          "start": 19,
+          "end": 28,
+          "prob": 0.6525769233703613,
+          "label": "OCR"
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "prob": 0.18614555895328522,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11618",
+      "labels": [
+        {
+          "start": 56,
+          "end": 64,
+          "prob": 0.39987245202064514,
+          "label": "miscounting"
+        },
+        {
+          "start": 315,
+          "end": 323,
+          "prob": 0.24633991718292236,
+          "label": "miscounting"
+        },
+        {
+          "start": 617,
+          "end": 624,
+          "prob": 0.3592602610588074,
+          "label": "miscounting"
+        }
+      ]
+    },
+    {
+      "id": "train-en-2540",
+      "labels": []
+    },
+    {
+      "id": "train-en-2019",
+      "labels": [
+        {
+          "start": 4,
+          "end": 19,
+          "prob": 0.2937592566013336,
+          "label": "invention"
+        },
+        {
+          "start": 24,
+          "end": 33,
+          "prob": 0.7333353161811829,
+          "label": "OCR"
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "prob": 0.21994727849960327,
+          "label": "invention"
+        },
+        {
+          "start": 63,
+          "end": 69,
+          "prob": 0.21940504014492035,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-909",
+      "labels": [
+        {
+          "start": 74,
+          "end": 78,
+          "prob": 0.3607850968837738,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-2301",
+      "labels": []
+    },
+    {
+      "id": "train-en-10541",
+      "labels": []
+    },
+    {
+      "id": "train-en-9697",
+      "labels": [
+        {
+          "start": 6,
+          "end": 14,
+          "prob": 0.15838344395160675,
+          "label": "invention"
+        },
+        {
+          "start": 16,
+          "end": 28,
+          "prob": 0.45137014985084534,
+          "label": "invention"
+        },
+        {
+          "start": 123,
+          "end": 143,
+          "prob": 0.31223931908607483,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1841",
+      "labels": []
+    },
+    {
+      "id": "train-en-1886",
+      "labels": [
+        {
+          "start": 9,
+          "end": 25,
+          "prob": 0.442139208316803,
+          "label": "miscounting"
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "prob": 0.3645278811454773,
+          "label": "invention"
+        },
+        {
+          "start": 80,
+          "end": 110,
+          "prob": 0.4320182800292969,
+          "label": "invention"
+        },
+        {
+          "start": 159,
+          "end": 164,
+          "prob": 0.23778975009918213,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11082",
+      "labels": []
+    },
+    {
+      "id": "train-en-566",
+      "labels": []
+    },
+    {
+      "id": "train-en-10036",
+      "labels": [
+        {
+          "start": 32,
+          "end": 71,
+          "prob": 0.3112659156322479,
+          "label": "miscounting"
+        },
+        {
+          "start": 79,
+          "end": 89,
+          "prob": 0.317791610956192,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 96,
+          "end": 103,
+          "prob": 0.32193857431411743,
+          "label": "invention"
+        },
+        {
+          "start": 127,
+          "end": 133,
+          "prob": 0.2895565927028656,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-752",
+      "labels": [
+        {
+          "start": 64,
+          "end": 81,
+          "prob": 0.4569588601589203,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 112,
+          "end": 115,
+          "prob": 0.30000343918800354,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-9946",
+      "labels": [
+        {
+          "start": 10,
+          "end": 25,
+          "prob": 0.29059967398643494,
+          "label": "miscounting"
+        },
+        {
+          "start": 89,
+          "end": 98,
+          "prob": 0.36605924367904663,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 108,
+          "end": 114,
+          "prob": 0.30026566982269287,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 178,
+          "end": 184,
+          "prob": 0.3158932626247406,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1897",
+      "labels": []
+    },
+    {
+      "id": "train-en-1968",
+      "labels": []
+    },
+    {
+      "id": "train-en-11427",
+      "labels": []
+    },
+    {
+      "id": "train-en-9742",
+      "labels": [
+        {
+          "start": 4,
+          "end": 10,
+          "prob": 0.23214329779148102,
+          "label": "invention"
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "prob": 0.5540867447853088,
+          "label": "OCR"
+        }
+      ]
+    },
+    {
+      "id": "train-en-9721",
+      "labels": [
+        {
+          "start": 5,
+          "end": 9,
+          "prob": 0.21499571204185486,
+          "label": "invention"
+        },
+        {
+          "start": 19,
+          "end": 36,
+          "prob": 0.6432276368141174,
+          "label": "OCR"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11159",
+      "labels": [
+        {
+          "start": 158,
+          "end": 173,
+          "prob": 0.3450406789779663,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 192,
+          "end": 196,
+          "prob": 0.24507205188274384,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 212,
+          "end": 216,
+          "prob": 0.2789483070373535,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 255,
+          "end": 258,
+          "prob": 0.40108469128608704,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-9763",
+      "labels": [
+        {
+          "start": 52,
+          "end": 75,
+          "prob": 0.5806469917297363,
+          "label": "OCR"
+        },
+        {
+          "start": 168,
+          "end": 180,
+          "prob": 0.4479743242263794,
+          "label": "OCR"
+        },
+        {
+          "start": 192,
+          "end": 201,
+          "prob": 0.25462114810943604,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1514",
+      "labels": [
+        {
+          "start": 6,
+          "end": 14,
+          "prob": 0.1729612648487091,
+          "label": "invention"
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "prob": 0.6095357537269592,
+          "label": "OCR"
+        }
+      ]
+    },
+    {
+      "id": "train-en-742",
+      "labels": []
+    },
+    {
+      "id": "train-en-10947",
+      "labels": []
+    },
+    {
+      "id": "train-en-11248",
+      "labels": [
+        {
+          "start": 146,
+          "end": 150,
+          "prob": 0.45249882340431213,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 321,
+          "end": 338,
+          "prob": 0.36343562602996826,
+          "label": "OCR"
+        },
+        {
+          "start": 541,
+          "end": 550,
+          "prob": 0.2705335319042206,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-10868",
+      "labels": [
+        {
+          "start": 24,
+          "end": 29,
+          "prob": 0.41956132650375366,
+          "label": "invention"
+        },
+        {
+          "start": 91,
+          "end": 106,
+          "prob": 0.4017184376716614,
+          "label": "invention"
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "prob": 0.2622121572494507,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 122,
+          "end": 130,
+          "prob": 0.2738291025161743,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 290,
+          "end": 294,
+          "prob": 0.23868677020072937,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 298,
+          "end": 313,
+          "prob": 0.26777970790863037,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 322,
+          "end": 328,
+          "prob": 0.3098147511482239,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 705,
+          "end": 725,
+          "prob": 0.2169434130191803,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1855",
+      "labels": [
+        {
+          "start": 259,
+          "end": 281,
+          "prob": 0.5578593611717224,
+          "label": "OCR"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11592",
+      "labels": [
+        {
+          "start": 42,
+          "end": 50,
+          "prob": 0.4816068112850189,
+          "label": "mischaracterization"
+        },
+        {
+          "start": 96,
+          "end": 111,
+          "prob": 0.46014267206192017,
+          "label": "mischaracterization"
+        }
+      ]
+    },
+    {
+      "id": "train-en-1488",
+      "labels": []
+    },
+    {
+      "id": "train-en-1766",
+      "labels": []
+    },
+    {
+      "id": "train-en-11887",
+      "labels": [
+        {
+          "start": 9,
+          "end": 25,
+          "prob": 0.36903440952301025,
+          "label": "miscounting"
+        },
+        {
+          "start": 62,
+          "end": 74,
+          "prob": 0.3517533242702484,
+          "label": "invention"
+        },
+        {
+          "start": 156,
+          "end": 165,
+          "prob": 0.23745380342006683,
+          "label": "invention"
+        }
+      ]
+    },
+    {
+      "id": "train-en-2157",
+      "labels": []
+    },
+    {
+      "id": "train-en-2675",
+      "labels": []
+    },
+    {
+      "id": "train-en-2378",
+      "labels": [
+        {
+          "start": 1,
+          "end": 4,
+          "prob": 0.459585040807724,
+          "label": "OCR"
+        },
+        {
+          "start": 81,
+          "end": 98,
+          "prob": 0.20653128623962402,
+          "label": "invention"
+        },
+        {
+          "start": 157,
+          "end": 160,
+          "prob": 0.15668275952339172,
+          "label": "invention"
+        },
+        {
+          "start": 166,
+          "end": 169,
+          "prob": 0.6208547353744507,
+          "label": "OCR"
+        }
+      ]
+    },
+    {
+      "id": "train-en-11735",
+      "labels": []
+    }
+  ]
+}

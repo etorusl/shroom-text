@@ -1,0 +1,147 @@
+{
+  "splits": {
+    "train": {
+      "responses": 6656,
+      "dirty": 1896,
+      "clean": 4760,
+      "spans": 2502,
+      "full_mask": 466,
+      "unanswerable_clean": 2169,
+      "answerable_dirty": 749,
+      "overlapping_intervals": 1,
+      "shorter_than_3": 2,
+      "questions": 849
+    },
+    "dev": {
+      "responses": 712,
+      "dirty": 209,
+      "clean": 503,
+      "spans": 288,
+      "full_mask": 44,
+      "unanswerable_clean": 233,
+      "answerable_dirty": 86,
+      "overlapping_intervals": 0,
+      "shorter_than_3": 0,
+      "questions": 94
+    },
+    "test": {
+      "responses": 11124,
+      "dirty": 3194,
+      "clean": 7930,
+      "spans": 4206,
+      "full_mask": 801,
+      "unanswerable_clean": 3583,
+      "answerable_dirty": 1217,
+      "overlapping_intervals": 10,
+      "shorter_than_3": 3,
+      "questions": 1416
+    }
+  },
+  "by_model": {
+    "train": {
+      "Llama-2-7b-chat-hf": {
+        "responses": 1664,
+        "dirty": 904
+      },
+      "Llama-3.1-8B-Instruct": {
+        "responses": 1664,
+        "dirty": 99
+      },
+      "Mistral-7B-Instruct-v0.1": {
+        "responses": 1664,
+        "dirty": 568
+      },
+      "Mistral-7B-Instruct-v0.3": {
+        "responses": 1664,
+        "dirty": 325
+      }
+    },
+    "dev": {
+      "Llama-2-7b-chat-hf": {
+        "responses": 178,
+        "dirty": 103
+      },
+      "Llama-3.1-8B-Instruct": {
+        "responses": 178,
+        "dirty": 13
+      },
+      "Mistral-7B-Instruct-v0.1": {
+        "responses": 178,
+        "dirty": 56
+      },
+      "Mistral-7B-Instruct-v0.3": {
+        "responses": 178,
+        "dirty": 37
+      }
+    },
+    "test": {
+      "Llama-2-7b-chat-hf": {
+        "responses": 2781,
+        "dirty": 1522
+      },
+      "Llama-3.1-8B-Instruct": {
+        "responses": 2781,
+        "dirty": 199
+      },
+      "Mistral-7B-Instruct-v0.1": {
+        "responses": 2781,
+        "dirty": 891
+      },
+      "Mistral-7B-Instruct-v0.3": {
+        "responses": 2781,
+        "dirty": 582
+      }
+    }
+  },
+  "shared": {
+    "train-dev": {
+      "questions": 0,
+      "prompts": 0,
+      "sources": 0,
+      "contexts": 0,
+      "passages": 176,
+      "titles": 268
+    },
+    "train-test": {
+      "questions": 0,
+      "prompts": 0,
+      "sources": 0,
+      "contexts": 0,
+      "passages": 0,
+      "titles": 1
+    },
+    "dev-test": {
+      "questions": 0,
+      "prompts": 0,
+      "sources": 0,
+      "contexts": 0,
+      "passages": 0,
+      "titles": 0
+    }
+  },
+  "seed": 13,
+  "source": "https://huggingface.co/datasets/F4biian/RAGognize/tree/aab54518c2a7c0d25fff8bffbf5337d0321de142",
+  "license": "CC-BY-SA-4.0",
+  "types_available": false,
+  "same_answer_opposite_gate": {
+    "train": 18,
+    "dev": 1,
+    "test": 32
+  },
+  "with_samples_test": {
+    "test": {
+      "test_rows": 2781,
+      "extra_outputs": 55620,
+      "samples_per_response": {
+        "5": 11124
+      }
+    },
+    "train": {
+      "test_rows": 2781,
+      "extra_outputs": 55620,
+      "samples_per_response": {
+        "5": 11124
+      }
+    }
+  }
+}

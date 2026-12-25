@@ -1,0 +1,875 @@
+{"id": "11904", "labels": []}
+{"id": "11905", "labels": []}
+{"id": "11907", "labels": []}
+{"id": "11908", "labels": [{"start": 254, "end": 332, "prob": 0.8213559985160828, "label": "contradiction"}]}
+{"id": "11909", "labels": []}
+{"id": "12012", "labels": []}
+{"id": "12013", "labels": []}
+{"id": "12014", "labels": []}
+{"id": "12015", "labels": []}
+{"id": "12016", "labels": []}
+{"id": "12017", "labels": []}
+{"id": "12018", "labels": []}
+{"id": "12019", "labels": []}
+{"id": "12020", "labels": []}
+{"id": "12021", "labels": []}
+{"id": "12022", "labels": []}
+{"id": "12023", "labels": []}
+{"id": "12042", "labels": []}
+{"id": "12044", "labels": [{"start": 358, "end": 779, "prob": 0.8877584909849037, "label": "unsupported"}]}
+{"id": "12045", "labels": [{"start": 338, "end": 373, "prob": 0.7929149866104126, "label": "unsupported"}, {"start": 395, "end": 697, "prob": 0.8027654727010264, "label": "unsupported"}]}
+{"id": "12046", "labels": [{"start": 489, "end": 560, "prob": 0.8113725781440735, "label": "unsupported"}]}
+{"id": "12047", "labels": []}
+{"id": "12066", "labels": []}
+{"id": "12067", "labels": []}
+{"id": "12068", "labels": []}
+{"id": "12069", "labels": []}
+{"id": "12070", "labels": []}
+{"id": "12071", "labels": []}
+{"id": "12102", "labels": []}
+{"id": "12103", "labels": []}
+{"id": "12104", "labels": []}
+{"id": "12105", "labels": []}
+{"id": "12106", "labels": []}
+{"id": "12107", "labels": []}
+{"id": "12132", "labels": []}
+{"id": "12133", "labels": []}
+{"id": "12134", "labels": []}
+{"id": "12135", "labels": []}
+{"id": "12136", "labels": []}
+{"id": "12137", "labels": [{"start": 151, "end": 230, "prob": 0.8381742238998413, "label": "unsupported"}, {"start": 367, "end": 378, "prob": 0.473890483379364, "label": "unsupported"}]}
+{"id": "12180", "labels": []}
+{"id": "12181", "labels": []}
+{"id": "12182", "labels": []}
+{"id": "12183", "labels": []}
+{"id": "12184", "labels": []}
+{"id": "12185", "labels": []}
+{"id": "12216", "labels": []}
+{"id": "12218", "labels": []}
+{"id": "12219", "labels": [{"start": 323, "end": 366, "prob": 0.5522474646568298, "label": "unsupported"}, {"start": 535, "end": 843, "prob": 0.7864024043083191, "label": "contradiction"}, {"start": 920, "end": 972, "prob": 0.598538875579834, "label": "contradiction"}, {"start": 1143, "end": 1199, "prob": 0.5549662709236145, "label": "contradiction"}]}
+{"id": "12220", "labels": []}
+{"id": "12221", "labels": []}
+{"id": "12228", "labels": []}
+{"id": "12229", "labels": []}
+{"id": "12230", "labels": []}
+{"id": "12231", "labels": []}
+{"id": "12232", "labels": []}
+{"id": "12233", "labels": [{"start": 227, "end": 337, "prob": 0.6807030439376831, "label": "contradiction"}]}
+{"id": "12240", "labels": []}
+{"id": "12241", "labels": []}
+{"id": "12242", "labels": []}
+{"id": "12243", "labels": []}
+{"id": "12244", "labels": []}
+{"id": "12245", "labels": []}
+{"id": "12258", "labels": []}
+{"id": "12260", "labels": [{"start": 298, "end": 467, "prob": 0.8691002560222031, "label": "unsupported"}]}
+{"id": "12261", "labels": [{"start": 105, "end": 177, "prob": 0.5921431183815002, "label": "contradiction"}, {"start": 180, "end": 315, "prob": 0.8738437460558842, "label": "unsupported"}, {"start": 771, "end": 789, "prob": 0.5384421348571777, "label": "unsupported"}, {"start": 790, "end": 793, "prob": 0.5794781446456909, "label": "unsupported"}, {"start": 1140, "end": 1255, "prob": 0.8086113455285013, "label": "unsupported"}]}
+{"id": "12262", "labels": [{"start": 729, "end": 848, "prob": 0.8485153098391671, "label": "unsupported"}]}
+{"id": "12263", "labels": []}
+{"id": "12294", "labels": []}
+{"id": "12295", "labels": []}
+{"id": "12296", "labels": []}
+{"id": "12297", "labels": [{"start": 263, "end": 482, "prob": 0.7713823318481445, "label": "unsupported"}]}
+{"id": "12298", "labels": []}
+{"id": "12299", "labels": []}
+{"id": "12330", "labels": []}
+{"id": "12331", "labels": []}
+{"id": "12333", "labels": []}
+{"id": "12334", "labels": []}
+{"id": "12335", "labels": []}
+{"id": "12342", "labels": []}
+{"id": "12343", "labels": []}
+{"id": "12344", "labels": []}
+{"id": "12345", "labels": [{"start": 469, "end": 475, "prob": 0.631081759929657, "label": "contradiction"}, {"start": 938, "end": 1043, "prob": 0.7390262484550476, "label": "contradiction"}, {"start": 1047, "end": 1154, "prob": 0.585509181022644, "label": "unsupported"}]}
+{"id": "12346", "labels": []}
+{"id": "12347", "labels": []}
+{"id": "12432", "labels": []}
+{"id": "12433", "labels": []}
+{"id": "12434", "labels": []}
+{"id": "12435", "labels": [{"start": 93, "end": 145, "prob": 0.7176530361175537, "label": "contradiction"}]}
+{"id": "12436", "labels": []}
+{"id": "12437", "labels": []}
+{"id": "12438", "labels": []}
+{"id": "12439", "labels": []}
+{"id": "12440", "labels": []}
+{"id": "12441", "labels": []}
+{"id": "12442", "labels": []}
+{"id": "12443", "labels": []}
+{"id": "12444", "labels": []}
+{"id": "12445", "labels": []}
+{"id": "12446", "labels": []}
+{"id": "12447", "labels": []}
+{"id": "12448", "labels": []}
+{"id": "12449", "labels": [{"start": 281, "end": 447, "prob": 0.7257711291313171, "label": "unsupported"}, {"start": 477, "end": 515, "prob": 0.5160850882530212, "label": "unsupported"}, {"start": 681, "end": 708, "prob": 0.39581827640533446, "label": "unsupported"}]}
+{"id": "12456", "labels": []}
+{"id": "12457", "labels": []}
+{"id": "12458", "labels": [{"start": 197, "end": 239, "prob": 0.7983400225639343, "label": "contradiction"}]}
+{"id": "12459", "labels": [{"start": 164, "end": 199, "prob": 0.6138705611228943, "label": "contradiction"}, {"start": 230, "end": 288, "prob": 0.8359217047691345, "label": "contradiction"}, {"start": 354, "end": 386, "prob": 0.495688134431839, "label": "unsupported"}]}
+{"id": "12460", "labels": [{"start": 135, "end": 145, "prob": 0.3808758854866028, "label": "unsupported"}, {"start": 151, "end": 642, "prob": 0.8879221936188836, "label": "unsupported"}, {"start": 771, "end": 828, "prob": 0.7988684773445129, "label": "unsupported"}, {"start": 831, "end": 834, "prob": 0.46434012055397034, "label": "unsupported"}, {"start": 871, "end": 927, "prob": 0.8313695788383484, "label": "unsupported"}, {"start": 930, "end": 985, "prob": 0.7797257900238037, "label": "unsupported"}, {"start": 1454, "end": 1532, "prob": 0.6143005300651897, "label": "contradiction"}]}
+{"id": "12461", "labels": [{"start": 266, "end": 303, "prob": 0.8221249580383301, "label": "contradiction"}, {"start": 392, "end": 395, "prob": 0.46501103043556213, "label": "contradiction"}, {"start": 402, "end": 454, "prob": 0.8155720829963684, "label": "contradiction"}, {"start": 461, "end": 482, "prob": 0.4825061559677124, "label": "contradiction"}]}
+{"id": "12468", "labels": []}
+{"id": "12469", "labels": []}
+{"id": "12470", "labels": []}
+{"id": "12471", "labels": []}
+{"id": "12472", "labels": [{"start": 943, "end": 973, "prob": 0.5511681437492371, "label": "contradiction"}, {"start": 986, "end": 1069, "prob": 0.6583750247955322, "label": "unsupported"}, {"start": 1185, "end": 1220, "prob": 0.4641818404197693, "label": "unsupported"}]}
+{"id": "12473", "labels": []}
+{"id": "12516", "labels": []}
+{"id": "12517", "labels": []}
+{"id": "12518", "labels": [{"start": 136, "end": 534, "prob": 0.801796019077301, "label": "unsupported"}]}
+{"id": "12519", "labels": [{"start": 750, "end": 1040, "prob": 0.8701783418655396, "label": "unsupported"}, {"start": 1044, "end": 1609, "prob": 0.8930836915969849, "label": "unsupported"}]}
+{"id": "12520", "labels": [{"start": 450, "end": 542, "prob": 0.8452510833740234, "label": "unsupported"}]}
+{"id": "12521", "labels": [{"start": 566, "end": 1041, "prob": 0.9006279110908508, "label": "unsupported"}]}
+{"id": "12522", "labels": []}
+{"id": "12523", "labels": []}
+{"id": "12524", "labels": []}
+{"id": "12525", "labels": []}
+{"id": "12526", "labels": []}
+{"id": "12527", "labels": []}
+{"id": "12552", "labels": []}
+{"id": "12553", "labels": []}
+{"id": "12554", "labels": []}
+{"id": "12555", "labels": []}
+{"id": "12556", "labels": []}
+{"id": "12557", "labels": []}
+{"id": "12600", "labels": []}
+{"id": "12601", "labels": []}
+{"id": "12602", "labels": [{"start": 347, "end": 426, "prob": 0.8018947839736938, "label": "contradiction"}]}
+{"id": "12603", "labels": [{"start": 130, "end": 190, "prob": 0.8315544724464417, "label": "contradiction"}]}
+{"id": "12604", "labels": [{"start": 97, "end": 121, "prob": 0.6101678013801575, "label": "contradiction"}]}
+{"id": "12605", "labels": []}
+{"id": "12618", "labels": []}
+{"id": "12619", "labels": []}
+{"id": "12620", "labels": []}
+{"id": "12621", "labels": []}
+{"id": "12622", "labels": []}
+{"id": "12623", "labels": []}
+{"id": "12690", "labels": []}
+{"id": "12691", "labels": []}
+{"id": "12692", "labels": [{"start": 496, "end": 609, "prob": 0.8206556439399719, "label": "contradiction"}]}
+{"id": "12693", "labels": [{"start": 516, "end": 543, "prob": 0.6098412871360779, "label": "contradiction"}, {"start": 597, "end": 657, "prob": 0.84388267993927, "label": "contradiction"}]}
+{"id": "12694", "labels": [{"start": 276, "end": 403, "prob": 0.6204007267951965, "label": "unsupported"}, {"start": 533, "end": 657, "prob": 0.7533934712409973, "label": "unsupported"}]}
+{"id": "12695", "labels": [{"start": 546, "end": 552, "prob": 0.4221265912055969, "label": "contradiction"}, {"start": 558, "end": 973, "prob": 0.8811660798915482, "label": "unsupported"}]}
+{"id": "12702", "labels": []}
+{"id": "12703", "labels": []}
+{"id": "12704", "labels": [{"start": 310, "end": 361, "prob": 0.7435969710350037, "label": "contradiction"}, {"start": 516, "end": 551, "prob": 0.7617361545562744, "label": "contradiction"}, {"start": 554, "end": 678, "prob": 0.6167476914945196, "label": "unsupported"}]}
+{"id": "12705", "labels": []}
+{"id": "12706", "labels": []}
+{"id": "12707", "labels": []}
+{"id": "12762", "labels": []}
+{"id": "12763", "labels": []}
+{"id": "12764", "labels": [{"start": 171, "end": 209, "prob": 0.7387419939041138, "label": "unsupported"}]}
+{"id": "12765", "labels": [{"start": 819, "end": 861, "prob": 0.8151178359985352, "label": "unsupported"}]}
+{"id": "12766", "labels": []}
+{"id": "12767", "labels": []}
+{"id": "12840", "labels": []}
+{"id": "12842", "labels": [{"start": 60, "end": 133, "prob": 0.5171672105789185, "label": "contradiction"}, {"start": 151, "end": 261, "prob": 0.4570874869823456, "label": "contradiction"}, {"start": 1442, "end": 1510, "prob": 0.8949710726737976, "label": "unsupported"}]}
+{"id": "12843", "labels": []}
+{"id": "12844", "labels": []}
+{"id": "12845", "labels": []}
+{"id": "12900", "labels": []}
+{"id": "12901", "labels": []}
+{"id": "12902", "labels": [{"start": 436, "end": 439, "prob": 0.40814152359962463, "label": "unsupported"}, {"start": 441, "end": 535, "prob": 0.6682055592536926, "label": "unsupported"}]}
+{"id": "12903", "labels": [{"start": 1242, "end": 1295, "prob": 0.5008431673049927, "label": "contradiction"}, {"start": 1298, "end": 1564, "prob": 0.8883371277566304, "label": "unsupported"}]}
+{"id": "12904", "labels": []}
+{"id": "12905", "labels": []}
+{"id": "12912", "labels": []}
+{"id": "12913", "labels": []}
+{"id": "12914", "labels": []}
+{"id": "12915", "labels": []}
+{"id": "12916", "labels": []}
+{"id": "12917", "labels": []}
+{"id": "13038", "labels": []}
+{"id": "13039", "labels": []}
+{"id": "13040", "labels": []}
+{"id": "13041", "labels": []}
+{"id": "13042", "labels": [{"start": 600, "end": 631, "prob": 0.7493199110031128, "label": "unsupported"}, {"start": 672, "end": 830, "prob": 0.6961403110852609, "label": "unsupported"}]}
+{"id": "13043", "labels": []}
+{"id": "13068", "labels": []}
+{"id": "13069", "labels": []}
+{"id": "13070", "labels": [{"start": 388, "end": 536, "prob": 0.8610901236534119, "label": "unsupported"}]}
+{"id": "13071", "labels": []}
+{"id": "13072", "labels": []}
+{"id": "13073", "labels": [{"start": 311, "end": 367, "prob": 0.5960090756416321, "label": "contradiction"}]}
+{"id": "13104", "labels": []}
+{"id": "13105", "labels": [{"start": 375, "end": 519, "prob": 0.8085825342527577, "label": "unsupported"}, {"start": 521, "end": 610, "prob": 0.5986261963844299, "label": "unsupported"}, {"start": 737, "end": 895, "prob": 0.867860611814719, "label": "unsupported"}, {"start": 898, "end": 1006, "prob": 0.7151549458503723, "label": "unsupported"}]}
+{"id": "13106", "labels": []}
+{"id": "13107", "labels": [{"start": 603, "end": 647, "prob": 0.653917133808136, "label": "unsupported"}, {"start": 1207, "end": 1250, "prob": 0.5415672659873962, "label": "unsupported"}, {"start": 1264, "end": 1270, "prob": 0.46438583731651306, "label": "unsupported"}, {"start": 1801, "end": 1812, "prob": 0.38131627440452576, "label": "unsupported"}]}
+{"id": "13108", "labels": [{"start": 1003, "end": 1343, "prob": 0.7426192614395003, "label": "unsupported"}]}
+{"id": "13109", "labels": [{"start": 291, "end": 325, "prob": 0.6738156676292419, "label": "unsupported"}, {"start": 327, "end": 461, "prob": 0.7499806880950928, "label": "unsupported"}, {"start": 1270, "end": 1318, "prob": 0.37334704399108887, "label": "unsupported"}]}
+{"id": "13128", "labels": []}
+{"id": "13129", "labels": []}
+{"id": "13130", "labels": []}
+{"id": "13131", "labels": []}
+{"id": "13132", "labels": []}
+{"id": "13133", "labels": []}
+{"id": "13134", "labels": []}
+{"id": "13135", "labels": []}
+{"id": "13136", "labels": [{"start": 380, "end": 481, "prob": 0.5926316380500793, "label": "unsupported"}, {"start": 484, "end": 554, "prob": 0.8053777813911438, "label": "unsupported"}]}
+{"id": "13137", "labels": [{"start": 746, "end": 807, "prob": 0.7972534894943237, "label": "unsupported"}, {"start": 811, "end": 1062, "prob": 0.8746688365936279, "label": "unsupported"}, {"start": 1185, "end": 1384, "prob": 0.7358744144439697, "label": "unsupported"}, {"start": 1675, "end": 1694, "prob": 0.6808887124061584, "label": "unsupported"}]}
+{"id": "13138", "labels": []}
+{"id": "13139", "labels": []}
+{"id": "13152", "labels": []}
+{"id": "13153", "labels": []}
+{"id": "13154", "labels": []}
+{"id": "13155", "labels": [{"start": 84, "end": 116, "prob": 0.5919440388679504, "label": "unsupported"}, {"start": 198, "end": 259, "prob": 0.7285139560699463, "label": "unsupported"}, {"start": 402, "end": 497, "prob": 0.6491977749986851, "label": "unsupported"}, {"start": 687, "end": 845, "prob": 0.8345581293106079, "label": "unsupported"}, {"start": 848, "end": 1011, "prob": 0.8600125312805176, "label": "unsupported"}]}
+{"id": "13156", "labels": [{"start": 80, "end": 222, "prob": 0.8466870069503785, "label": "unsupported"}, {"start": 225, "end": 376, "prob": 0.8212993144989014, "label": "unsupported"}, {"start": 382, "end": 570, "prob": 0.6735558599554082, "label": "contradiction"}, {"start": 780, "end": 827, "prob": 0.4968169331550598, "label": "unsupported"}]}
+{"id": "13157", "labels": []}
+{"id": "13158", "labels": []}
+{"id": "13159", "labels": []}
+{"id": "13160", "labels": [{"start": 366, "end": 450, "prob": 0.705131471157074, "label": "contradiction"}]}
+{"id": "13161", "labels": [{"start": 509, "end": 532, "prob": 0.6746776700019836, "label": "contradiction"}, {"start": 535, "end": 570, "prob": 0.48959505558013916, "label": "contradiction"}, {"start": 603, "end": 664, "prob": 0.6434928774833679, "label": "contradiction"}, {"start": 718, "end": 1236, "prob": 0.881367851443377, "label": "unsupported"}]}
+{"id": "13162", "labels": [{"start": 363, "end": 406, "prob": 0.5733066201210022, "label": "contradiction"}, {"start": 883, "end": 987, "prob": 0.5272203087806702, "label": "unsupported"}]}
+{"id": "13163", "labels": [{"start": 447, "end": 491, "prob": 0.5034928321838379, "label": "unsupported"}, {"start": 516, "end": 658, "prob": 0.8712599277496338, "label": "unsupported"}, {"start": 661, "end": 727, "prob": 0.8016242980957031, "label": "unsupported"}, {"start": 907, "end": 1070, "prob": 0.47307452117955245, "label": "unsupported"}]}
+{"id": "13206", "labels": []}
+{"id": "13207", "labels": []}
+{"id": "13208", "labels": []}
+{"id": "13209", "labels": []}
+{"id": "13210", "labels": []}
+{"id": "13211", "labels": []}
+{"id": "13230", "labels": []}
+{"id": "13231", "labels": []}
+{"id": "13232", "labels": []}
+{"id": "13233", "labels": [{"start": 600, "end": 815, "prob": 0.7166688442230225, "label": "contradiction"}]}
+{"id": "13234", "labels": []}
+{"id": "13235", "labels": []}
+{"id": "13260", "labels": []}
+{"id": "13261", "labels": []}
+{"id": "13262", "labels": [{"start": 335, "end": 445, "prob": 0.8364953994750977, "label": "unsupported"}]}
+{"id": "13263", "labels": []}
+{"id": "13264", "labels": []}
+{"id": "13265", "labels": []}
+{"id": "13290", "labels": []}
+{"id": "13291", "labels": []}
+{"id": "13292", "labels": []}
+{"id": "13293", "labels": [{"start": 144, "end": 251, "prob": 0.69389675060908, "label": "unsupported"}]}
+{"id": "13294", "labels": []}
+{"id": "13295", "labels": []}
+{"id": "13308", "labels": []}
+{"id": "13309", "labels": []}
+{"id": "13310", "labels": []}
+{"id": "13311", "labels": []}
+{"id": "13312", "labels": []}
+{"id": "13313", "labels": []}
+{"id": "13338", "labels": []}
+{"id": "13339", "labels": []}
+{"id": "13340", "labels": [{"start": 382, "end": 427, "prob": 0.8313736915588379, "label": "contradiction"}, {"start": 486, "end": 618, "prob": 0.7734470963478088, "label": "contradiction"}, {"start": 683, "end": 820, "prob": 0.8493286967277527, "label": "unsupported"}]}
+{"id": "13341", "labels": []}
+{"id": "13342", "labels": [{"start": 512, "end": 604, "prob": 0.6676856875419617, "label": "contradiction"}, {"start": 654, "end": 721, "prob": 0.739745557308197, "label": "unsupported"}, {"start": 835, "end": 936, "prob": 0.5287908911705017, "label": "unsupported"}]}
+{"id": "13343", "labels": [{"start": 196, "end": 225, "prob": 0.5500136017799377, "label": "unsupported"}, {"start": 238, "end": 293, "prob": 0.393276184797287, "label": "unsupported"}, {"start": 825, "end": 935, "prob": 0.6584239602088928, "label": "contradiction"}, {"start": 955, "end": 963, "prob": 0.4854814410209656, "label": "unsupported"}]}
+{"id": "13362", "labels": []}
+{"id": "13363", "labels": []}
+{"id": "13364", "labels": []}
+{"id": "13365", "labels": []}
+{"id": "13366", "labels": []}
+{"id": "13367", "labels": [{"start": 165, "end": 190, "prob": 0.5216904282569885, "label": "contradiction"}, {"start": 775, "end": 872, "prob": 0.8363357782363892, "label": "unsupported"}]}
+{"id": "13374", "labels": []}
+{"id": "13375", "labels": []}
+{"id": "13376", "labels": [{"start": 152, "end": 205, "prob": 0.5354800155529609, "label": "unsupported"}, {"start": 552, "end": 555, "prob": 0.42376741766929626, "label": "contradiction"}]}
+{"id": "13377", "labels": []}
+{"id": "13378", "labels": []}
+{"id": "13379", "labels": []}
+{"id": "13428", "labels": []}
+{"id": "13429", "labels": []}
+{"id": "13430", "labels": []}
+{"id": "13431", "labels": []}
+{"id": "13432", "labels": []}
+{"id": "13433", "labels": []}
+{"id": "13440", "labels": []}
+{"id": "13441", "labels": []}
+{"id": "13442", "labels": []}
+{"id": "13443", "labels": []}
+{"id": "13444", "labels": []}
+{"id": "13445", "labels": []}
+{"id": "13464", "labels": []}
+{"id": "13465", "labels": []}
+{"id": "13466", "labels": [{"start": 150, "end": 168, "prob": 0.7731592655181885, "label": "unsupported"}, {"start": 223, "end": 240, "prob": 0.7555531859397888, "label": "unsupported"}]}
+{"id": "13467", "labels": []}
+{"id": "13468", "labels": []}
+{"id": "13469", "labels": [{"start": 183, "end": 292, "prob": 0.8114098906517029, "label": "unsupported"}, {"start": 456, "end": 514, "prob": 0.8257035613059998, "label": "contradiction"}]}
+{"id": "13488", "labels": []}
+{"id": "13489", "labels": []}
+{"id": "13490", "labels": [{"start": 152, "end": 158, "prob": 0.5085271000862122, "label": "contradiction"}, {"start": 201, "end": 223, "prob": 0.5857423543930054, "label": "unsupported"}]}
+{"id": "13491", "labels": []}
+{"id": "13492", "labels": []}
+{"id": "13493", "labels": []}
+{"id": "13530", "labels": []}
+{"id": "13531", "labels": []}
+{"id": "13532", "labels": [{"start": 88, "end": 243, "prob": 0.8086015663894952, "label": "contradiction"}]}
+{"id": "13533", "labels": []}
+{"id": "13534", "labels": []}
+{"id": "13535", "labels": []}
+{"id": "13560", "labels": []}
+{"id": "13561", "labels": []}
+{"id": "13562", "labels": []}
+{"id": "13563", "labels": []}
+{"id": "13564", "labels": []}
+{"id": "13565", "labels": []}
+{"id": "13716", "labels": []}
+{"id": "13717", "labels": []}
+{"id": "13718", "labels": []}
+{"id": "13719", "labels": []}
+{"id": "13720", "labels": []}
+{"id": "13721", "labels": []}
+{"id": "13740", "labels": []}
+{"id": "13741", "labels": []}
+{"id": "13742", "labels": []}
+{"id": "13743", "labels": [{"start": 210, "end": 241, "prob": 0.6328799724578857, "label": "contradiction"}, {"start": 244, "end": 253, "prob": 0.6932411193847656, "label": "contradiction"}]}
+{"id": "13744", "labels": []}
+{"id": "13745", "labels": []}
+{"id": "13908", "labels": []}
+{"id": "13909", "labels": []}
+{"id": "13910", "labels": [{"start": 12, "end": 230, "prob": 0.8247263431549072, "label": "unsupported"}, {"start": 302, "end": 365, "prob": 0.7391892925637668, "label": "unsupported"}]}
+{"id": "13911", "labels": []}
+{"id": "13912", "labels": []}
+{"id": "13913", "labels": [{"start": 177, "end": 337, "prob": 0.7661314606666565, "label": "unsupported"}]}
+{"id": "13914", "labels": []}
+{"id": "13915", "labels": []}
+{"id": "13916", "labels": []}
+{"id": "13917", "labels": [{"start": 110, "end": 124, "prob": 0.6281396746635437, "label": "contradiction"}, {"start": 139, "end": 161, "prob": 0.7750216722488403, "label": "contradiction"}]}
+{"id": "13918", "labels": []}
+{"id": "13919", "labels": []}
+{"id": "13938", "labels": [{"start": 266, "end": 338, "prob": 0.43961073731032896, "label": "unsupported"}, {"start": 344, "end": 369, "prob": 0.47115558385849, "label": "unsupported"}]}
+{"id": "13939", "labels": []}
+{"id": "13940", "labels": []}
+{"id": "13941", "labels": []}
+{"id": "13942", "labels": []}
+{"id": "13943", "labels": []}
+{"id": "14004", "labels": []}
+{"id": "14005", "labels": []}
+{"id": "14006", "labels": []}
+{"id": "14007", "labels": [{"start": 544, "end": 562, "prob": 0.7513901591300964, "label": "unsupported"}, {"start": 612, "end": 621, "prob": 0.5965401530265808, "label": "contradiction"}]}
+{"id": "14008", "labels": [{"start": 681, "end": 721, "prob": 0.5966781973838806, "label": "unsupported"}, {"start": 724, "end": 737, "prob": 0.6107987761497498, "label": "contradiction"}, {"start": 742, "end": 784, "prob": 0.8047202825546265, "label": "unsupported"}, {"start": 787, "end": 813, "prob": 0.8076515793800354, "label": "unsupported"}, {"start": 818, "end": 891, "prob": 0.7634718418121338, "label": "unsupported"}, {"start": 896, "end": 900, "prob": 0.4828987717628479, "label": "unsupported"}, {"start": 916, "end": 1045, "prob": 0.8874577283859253, "label": "unsupported"}]}
+{"id": "14009", "labels": []}
+{"id": "14052", "labels": []}
+{"id": "14053", "labels": []}
+{"id": "14054", "labels": [{"start": 379, "end": 439, "prob": 0.7069803476333618, "label": "contradiction"}]}
+{"id": "14055", "labels": []}
+{"id": "14056", "labels": []}
+{"id": "14057", "labels": []}
+{"id": "14094", "labels": []}
+{"id": "14095", "labels": []}
+{"id": "14096", "labels": []}
+{"id": "14097", "labels": [{"start": 288, "end": 346, "prob": 0.8443236947059631, "label": "contradiction"}, {"start": 349, "end": 358, "prob": 0.5907130241394043, "label": "contradiction"}]}
+{"id": "14098", "labels": []}
+{"id": "14099", "labels": []}
+{"id": "14130", "labels": []}
+{"id": "14131", "labels": [{"start": 13, "end": 114, "prob": 0.7503702044487, "label": "unsupported"}]}
+{"id": "14132", "labels": [{"start": 178, "end": 220, "prob": 0.8157277703285217, "label": "contradiction"}]}
+{"id": "14133", "labels": [{"start": 141, "end": 231, "prob": 0.853756844997406, "label": "contradiction"}, {"start": 236, "end": 347, "prob": 0.8176712989807129, "label": "unsupported"}, {"start": 634, "end": 640, "prob": 0.4741800129413605, "label": "contradiction"}]}
+{"id": "14134", "labels": [{"start": 372, "end": 377, "prob": 0.39712265133857727, "label": "contradiction"}, {"start": 382, "end": 528, "prob": 0.8741070628166199, "label": "unsupported"}]}
+{"id": "14135", "labels": [{"start": 225, "end": 248, "prob": 0.4240741431713104, "label": "contradiction"}, {"start": 250, "end": 318, "prob": 0.8113613128662109, "label": "unsupported"}]}
+{"id": "14196", "labels": []}
+{"id": "14197", "labels": []}
+{"id": "14198", "labels": []}
+{"id": "14199", "labels": []}
+{"id": "14200", "labels": []}
+{"id": "14201", "labels": []}
+{"id": "14208", "labels": []}
+{"id": "14209", "labels": []}
+{"id": "14211", "labels": []}
+{"id": "14212", "labels": []}
+{"id": "14213", "labels": []}
+{"id": "14280", "labels": []}
+{"id": "14281", "labels": []}
+{"id": "14282", "labels": []}
+{"id": "14283", "labels": [{"start": 125, "end": 129, "prob": 0.5056931972503662, "label": "contradiction"}, {"start": 678, "end": 784, "prob": 0.6060281991958618, "label": "contradiction"}, {"start": 1062, "end": 1145, "prob": 0.4857344925403595, "label": "contradiction"}]}
+{"id": "14284", "labels": []}
+{"id": "14285", "labels": []}
+{"id": "14286", "labels": []}
+{"id": "14287", "labels": []}
+{"id": "14288", "labels": []}
+{"id": "14289", "labels": []}
+{"id": "14290", "labels": [{"start": 313, "end": 320, "prob": 0.5112108588218689, "label": "unsupported"}, {"start": 449, "end": 601, "prob": 0.6356138622760773, "label": "unsupported"}]}
+{"id": "14291", "labels": []}
+{"id": "14292", "labels": []}
+{"id": "14293", "labels": [{"start": 201, "end": 273, "prob": 0.8007822036743164, "label": "unsupported"}]}
+{"id": "14294", "labels": []}
+{"id": "14295", "labels": [{"start": 823, "end": 912, "prob": 0.8229928612709045, "label": "unsupported"}]}
+{"id": "14296", "labels": []}
+{"id": "14297", "labels": [{"start": 332, "end": 452, "prob": 0.8426927924156189, "label": "unsupported"}, {"start": 467, "end": 476, "prob": 0.43194133043289185, "label": "contradiction"}, {"start": 482, "end": 647, "prob": 0.7858594655990601, "label": "unsupported"}]}
+{"id": "14322", "labels": []}
+{"id": "14323", "labels": [{"start": 292, "end": 354, "prob": 0.5143029689788818, "label": "contradiction"}, {"start": 356, "end": 474, "prob": 0.694561779499054, "label": "contradiction"}]}
+{"id": "14324", "labels": [{"start": 542, "end": 547, "prob": 0.4652880132198334, "label": "unsupported"}, {"start": 549, "end": 653, "prob": 0.7553247809410095, "label": "unsupported"}]}
+{"id": "14325", "labels": []}
+{"id": "14326", "labels": []}
+{"id": "14327", "labels": []}
+{"id": "14352", "labels": []}
+{"id": "14353", "labels": []}
+{"id": "14354", "labels": []}
+{"id": "14355", "labels": [{"start": 775, "end": 820, "prob": 0.7673163414001465, "label": "contradiction"}]}
+{"id": "14356", "labels": []}
+{"id": "14357", "labels": [{"start": 470, "end": 514, "prob": 0.4988503158092499, "label": "unsupported"}, {"start": 534, "end": 549, "prob": 0.3967739939689636, "label": "contradiction"}, {"start": 563, "end": 585, "prob": 0.37537436485290526, "label": "contradiction"}]}
+{"id": "14364", "labels": []}
+{"id": "14365", "labels": []}
+{"id": "14367", "labels": []}
+{"id": "14368", "labels": [{"start": 171, "end": 174, "prob": 0.489229679107666, "label": "contradiction"}, {"start": 176, "end": 201, "prob": 0.8375452756881714, "label": "unsupported"}]}
+{"id": "14369", "labels": []}
+{"id": "14376", "labels": []}
+{"id": "14377", "labels": []}
+{"id": "14378", "labels": [{"start": 841, "end": 976, "prob": 0.8821896910667419, "label": "unsupported"}]}
+{"id": "14379", "labels": [{"start": 1061, "end": 1202, "prob": 0.8979862928390503, "label": "unsupported"}]}
+{"id": "14380", "labels": []}
+{"id": "14381", "labels": [{"start": 798, "end": 829, "prob": 0.8174386560916901, "label": "unsupported"}]}
+{"id": "14394", "labels": []}
+{"id": "14395", "labels": []}
+{"id": "14396", "labels": [{"start": 90, "end": 212, "prob": 0.8008742928504944, "label": "unsupported"}]}
+{"id": "14397", "labels": []}
+{"id": "14398", "labels": []}
+{"id": "14399", "labels": []}
+{"id": "14466", "labels": []}
+{"id": "14467", "labels": []}
+{"id": "14468", "labels": []}
+{"id": "14469", "labels": [{"start": 210, "end": 215, "prob": 0.3735348582267761, "label": "contradiction"}, {"start": 220, "end": 228, "prob": 0.4832345247268677, "label": "contradiction"}, {"start": 386, "end": 520, "prob": 0.8518818318843842, "label": "unsupported"}, {"start": 544, "end": 635, "prob": 0.8247096538543701, "label": "unsupported"}, {"start": 802, "end": 890, "prob": 0.742404043674469, "label": "unsupported"}]}
+{"id": "14470", "labels": []}
+{"id": "14471", "labels": [{"start": 273, "end": 390, "prob": 0.8695381879806519, "label": "unsupported"}, {"start": 656, "end": 719, "prob": 0.706021785736084, "label": "unsupported"}, {"start": 1232, "end": 1284, "prob": 0.5836702585220337, "label": "unsupported"}]}
+{"id": "14502", "labels": []}
+{"id": "14503", "labels": []}
+{"id": "14504", "labels": []}
+{"id": "14505", "labels": [{"start": 756, "end": 883, "prob": 0.7224085330963135, "label": "unsupported"}]}
+{"id": "14506", "labels": []}
+{"id": "14507", "labels": []}
+{"id": "14508", "labels": []}
+{"id": "14509", "labels": []}
+{"id": "14510", "labels": []}
+{"id": "14511", "labels": [{"start": 320, "end": 393, "prob": 0.6710718274116516, "label": "unsupported"}]}
+{"id": "14512", "labels": []}
+{"id": "14513", "labels": []}
+{"id": "14688", "labels": []}
+{"id": "14689", "labels": []}
+{"id": "14690", "labels": [{"start": 697, "end": 763, "prob": 0.5712813138961792, "label": "unsupported"}, {"start": 766, "end": 956, "prob": 0.7276777625083923, "label": "unsupported"}]}
+{"id": "14691", "labels": [{"start": 456, "end": 462, "prob": 0.3641177713871002, "label": "contradiction"}, {"start": 467, "end": 474, "prob": 0.3532293736934662, "label": "contradiction"}, {"start": 478, "end": 481, "prob": 0.5322726368904114, "label": "contradiction"}, {"start": 556, "end": 559, "prob": 0.45273032784461975, "label": "contradiction"}, {"start": 562, "end": 652, "prob": 0.5737981796264648, "label": "unsupported"}, {"start": 877, "end": 1097, "prob": 0.7496793866157532, "label": "unsupported"}]}
+{"id": "14692", "labels": [{"start": 484, "end": 490, "prob": 0.36890944838523865, "label": "unsupported"}, {"start": 565, "end": 811, "prob": 0.7439131408312207, "label": "unsupported"}]}
+{"id": "14693", "labels": []}
+{"id": "14700", "labels": []}
+{"id": "14701", "labels": []}
+{"id": "14702", "labels": [{"start": 145, "end": 278, "prob": 0.7551168203353882, "label": "unsupported"}, {"start": 307, "end": 388, "prob": 0.7179174906090845, "label": "unsupported"}]}
+{"id": "14703", "labels": [{"start": 383, "end": 386, "prob": 0.5598704814910889, "label": "unsupported"}, {"start": 530, "end": 597, "prob": 0.5789003968238831, "label": "contradiction"}]}
+{"id": "14704", "labels": [{"start": 267, "end": 358, "prob": 0.8562460541725159, "label": "unsupported"}, {"start": 429, "end": 476, "prob": 0.7600288391113281, "label": "contradiction"}, {"start": 479, "end": 550, "prob": 0.7468850612640381, "label": "contradiction"}, {"start": 843, "end": 904, "prob": 0.5137699246406555, "label": "contradiction"}]}
+{"id": "14705", "labels": []}
+{"id": "14712", "labels": []}
+{"id": "14713", "labels": []}
+{"id": "14714", "labels": []}
+{"id": "14715", "labels": [{"start": 114, "end": 119, "prob": 0.6360629796981812, "label": "contradiction"}, {"start": 123, "end": 166, "prob": 0.764153778553009, "label": "contradiction"}, {"start": 170, "end": 289, "prob": 0.8678588673599765, "label": "unsupported"}, {"start": 294, "end": 399, "prob": 0.790389814423126, "label": "contradiction"}, {"start": 403, "end": 431, "prob": 0.900098443031311, "label": "contradiction"}, {"start": 435, "end": 455, "prob": 0.5466703176498413, "label": "contradiction"}, {"start": 460, "end": 494, "prob": 0.8465649485588074, "label": "contradiction"}, {"start": 953, "end": 987, "prob": 0.404040664434433, "label": "unsupported"}, {"start": 1003, "end": 1016, "prob": 0.3947368860244751, "label": "unsupported"}]}
+{"id": "14716", "labels": []}
+{"id": "14717", "labels": [{"start": 542, "end": 622, "prob": 0.8316205143928528, "label": "unsupported"}]}
+{"id": "14742", "labels": []}
+{"id": "14743", "labels": []}
+{"id": "14744", "labels": []}
+{"id": "14745", "labels": []}
+{"id": "14746", "labels": []}
+{"id": "14747", "labels": []}
+{"id": "14748", "labels": []}
+{"id": "14749", "labels": []}
+{"id": "14750", "labels": []}
+{"id": "14751", "labels": []}
+{"id": "14752", "labels": []}
+{"id": "14753", "labels": []}
+{"id": "14760", "labels": []}
+{"id": "14761", "labels": []}
+{"id": "14762", "labels": []}
+{"id": "14763", "labels": [{"start": 309, "end": 449, "prob": 0.731809499471084, "label": "unsupported"}]}
+{"id": "14764", "labels": []}
+{"id": "14765", "labels": []}
+{"id": "14772", "labels": []}
+{"id": "14773", "labels": []}
+{"id": "14774", "labels": []}
+{"id": "14775", "labels": []}
+{"id": "14776", "labels": []}
+{"id": "14777", "labels": []}
+{"id": "14802", "labels": []}
+{"id": "14803", "labels": []}
+{"id": "14805", "labels": []}
+{"id": "14806", "labels": [{"start": 127, "end": 217, "prob": 0.698283314704895, "label": "contradiction"}, {"start": 221, "end": 314, "prob": 0.8643400073051453, "label": "unsupported"}, {"start": 319, "end": 380, "prob": 0.7667250633239746, "label": "contradiction"}]}
+{"id": "14807", "labels": []}
+{"id": "14814", "labels": []}
+{"id": "14815", "labels": []}
+{"id": "14816", "labels": []}
+{"id": "14817", "labels": []}
+{"id": "14818", "labels": []}
+{"id": "14819", "labels": []}
+{"id": "14844", "labels": []}
+{"id": "14845", "labels": []}
+{"id": "14846", "labels": [{"start": 717, "end": 857, "prob": 0.775904781576516, "label": "unsupported"}]}
+{"id": "14847", "labels": []}
+{"id": "14848", "labels": []}
+{"id": "14849", "labels": []}
+{"id": "14856", "labels": []}
+{"id": "14857", "labels": []}
+{"id": "14858", "labels": []}
+{"id": "14859", "labels": [{"start": 148, "end": 264, "prob": 0.8453475832939148, "label": "unsupported"}]}
+{"id": "14860", "labels": [{"start": 588, "end": 727, "prob": 0.6030808091163635, "label": "contradiction"}, {"start": 959, "end": 975, "prob": 0.3957900404930115, "label": "contradiction"}, {"start": 979, "end": 1158, "prob": 0.8715774416923523, "label": "unsupported"}]}
+{"id": "14861", "labels": []}
+{"id": "14886", "labels": []}
+{"id": "14889", "labels": []}
+{"id": "14890", "labels": []}
+{"id": "14891", "labels": []}
+{"id": "14994", "labels": []}
+{"id": "14995", "labels": []}
+{"id": "14996", "labels": []}
+{"id": "14997", "labels": []}
+{"id": "14998", "labels": []}
+{"id": "15006", "labels": []}
+{"id": "15007", "labels": []}
+{"id": "15008", "labels": [{"start": 519, "end": 544, "prob": 0.7958940267562866, "label": "unsupported"}]}
+{"id": "15009", "labels": []}
+{"id": "15010", "labels": []}
+{"id": "15011", "labels": []}
+{"id": "15102", "labels": []}
+{"id": "15103", "labels": []}
+{"id": "15104", "labels": [{"start": 759, "end": 785, "prob": 0.8219160437583923, "label": "contradiction"}]}
+{"id": "15105", "labels": []}
+{"id": "15106", "labels": [{"start": 873, "end": 1024, "prob": 0.70476719597042, "label": "unsupported"}, {"start": 1182, "end": 1191, "prob": 0.5825743675231934, "label": "contradiction"}]}
+{"id": "15107", "labels": []}
+{"id": "15126", "labels": []}
+{"id": "15127", "labels": []}
+{"id": "15128", "labels": []}
+{"id": "15129", "labels": [{"start": 105, "end": 112, "prob": 0.33603230118751526, "label": "contradiction"}, {"start": 121, "end": 124, "prob": 0.38834917545318604, "label": "contradiction"}, {"start": 132, "end": 136, "prob": 0.3533032536506653, "label": "unsupported"}, {"start": 167, "end": 183, "prob": 0.3657159149646759, "label": "contradiction"}, {"start": 192, "end": 337, "prob": 0.821982204914093, "label": "unsupported"}, {"start": 944, "end": 967, "prob": 0.39151531457901, "label": "unsupported"}]}
+{"id": "15130", "labels": []}
+{"id": "15131", "labels": []}
+{"id": "15174", "labels": []}
+{"id": "15175", "labels": []}
+{"id": "15177", "labels": []}
+{"id": "15178", "labels": [{"start": 100, "end": 190, "prob": 0.7055691480636597, "label": "contradiction"}]}
+{"id": "15179", "labels": []}
+{"id": "15192", "labels": []}
+{"id": "15195", "labels": [{"start": 794, "end": 869, "prob": 0.7099881172180176, "label": "unsupported"}, {"start": 1010, "end": 1083, "prob": 0.7489831447601318, "label": "unsupported"}]}
+{"id": "15196", "labels": []}
+{"id": "15197", "labels": []}
+{"id": "15198", "labels": []}
+{"id": "15199", "labels": []}
+{"id": "15200", "labels": []}
+{"id": "15201", "labels": [{"start": 479, "end": 497, "prob": 0.6449054479598999, "label": "contradiction"}, {"start": 533, "end": 630, "prob": 0.8639683127403259, "label": "unsupported"}, {"start": 747, "end": 755, "prob": 0.7373927235603333, "label": "unsupported"}]}
+{"id": "15202", "labels": []}
+{"id": "15203", "labels": []}
+{"id": "15204", "labels": []}
+{"id": "15205", "labels": []}
+{"id": "15207", "labels": [{"start": 473, "end": 747, "prob": 0.7523720860481262, "label": "unsupported"}, {"start": 867, "end": 969, "prob": 0.8234633803367615, "label": "unsupported"}]}
+{"id": "15208", "labels": [{"start": 211, "end": 278, "prob": 0.7505312561988831, "label": "unsupported"}, {"start": 425, "end": 428, "prob": 0.4314654767513275, "label": "contradiction"}, {"start": 433, "end": 648, "prob": 0.6556859016418457, "label": "unsupported"}]}
+{"id": "15209", "labels": [{"start": 729, "end": 843, "prob": 0.6791033148765564, "label": "unsupported"}, {"start": 1011, "end": 1058, "prob": 0.4350418003547339, "label": "unsupported"}]}
+{"id": "15270", "labels": []}
+{"id": "15271", "labels": []}
+{"id": "15272", "labels": []}
+{"id": "15273", "labels": [{"start": 171, "end": 190, "prob": 0.7519168994005989, "label": "contradiction"}, {"start": 259, "end": 317, "prob": 0.5593604637043816, "label": "contradiction"}, {"start": 461, "end": 470, "prob": 0.7370172142982483, "label": "contradiction"}, {"start": 623, "end": 738, "prob": 0.860542893409729, "label": "unsupported"}]}
+{"id": "15274", "labels": []}
+{"id": "15275", "labels": []}
+{"id": "15342", "labels": []}
+{"id": "15343", "labels": []}
+{"id": "15344", "labels": []}
+{"id": "15345", "labels": [{"start": 179, "end": 266, "prob": 0.593460738658905, "label": "unsupported"}, {"start": 269, "end": 277, "prob": 0.5954546332359314, "label": "contradiction"}]}
+{"id": "15346", "labels": []}
+{"id": "15347", "labels": []}
+{"id": "15456", "labels": []}
+{"id": "15457", "labels": []}
+{"id": "15458", "labels": []}
+{"id": "15459", "labels": []}
+{"id": "15460", "labels": []}
+{"id": "15461", "labels": []}
+{"id": "15462", "labels": []}
+{"id": "15463", "labels": []}
+{"id": "15464", "labels": []}
+{"id": "15465", "labels": [{"start": 205, "end": 212, "prob": 0.392665296792984, "label": "unsupported"}, {"start": 214, "end": 237, "prob": 0.7281711101531982, "label": "unsupported"}, {"start": 240, "end": 279, "prob": 0.5621940493583679, "label": "unsupported"}, {"start": 284, "end": 433, "prob": 0.6888576149940491, "label": "unsupported"}, {"start": 519, "end": 583, "prob": 0.5060828924179077, "label": "unsupported"}, {"start": 773, "end": 779, "prob": 0.44167613983154297, "label": "unsupported"}, {"start": 790, "end": 802, "prob": 0.4654465615749359, "label": "unsupported"}, {"start": 805, "end": 981, "prob": 0.7286692261695862, "label": "unsupported"}]}
+{"id": "15466", "labels": [{"start": 549, "end": 671, "prob": 0.8160319328308105, "label": "unsupported"}]}
+{"id": "15467", "labels": []}
+{"id": "15480", "labels": []}
+{"id": "15481", "labels": []}
+{"id": "15482", "labels": [{"start": 118, "end": 149, "prob": 0.6090759634971619, "label": "contradiction"}, {"start": 282, "end": 398, "prob": 0.5064317584037781, "label": "unsupported"}]}
+{"id": "15483", "labels": []}
+{"id": "15484", "labels": []}
+{"id": "15485", "labels": []}
+{"id": "15552", "labels": []}
+{"id": "15553", "labels": []}
+{"id": "15554", "labels": []}
+{"id": "15555", "labels": [{"start": 647, "end": 689, "prob": 0.4819004237651825, "label": "unsupported"}, {"start": 839, "end": 974, "prob": 0.8816739320755005, "label": "unsupported"}, {"start": 977, "end": 1102, "prob": 0.8528949618339539, "label": "unsupported"}]}
+{"id": "15556", "labels": [{"start": 695, "end": 698, "prob": 0.3748985230922699, "label": "contradiction"}, {"start": 705, "end": 749, "prob": 0.5993251204490662, "label": "unsupported"}, {"start": 776, "end": 815, "prob": 0.5039228200912476, "label": "unsupported"}, {"start": 820, "end": 972, "prob": 0.851966921488444, "label": "unsupported"}, {"start": 976, "end": 1429, "prob": 0.8004257082939148, "label": "unsupported"}, {"start": 1433, "end": 1594, "prob": 0.8935792446136475, "label": "unsupported"}]}
+{"id": "15557", "labels": [{"start": 180, "end": 226, "prob": 0.44860100746154785, "label": "contradiction"}, {"start": 755, "end": 1362, "prob": 0.8852767439484178, "label": "unsupported"}]}
+{"id": "15624", "labels": []}
+{"id": "15625", "labels": []}
+{"id": "15626", "labels": []}
+{"id": "15627", "labels": []}
+{"id": "15628", "labels": []}
+{"id": "15629", "labels": []}
+{"id": "15648", "labels": []}
+{"id": "15649", "labels": []}
+{"id": "15650", "labels": []}
+{"id": "15651", "labels": [{"start": 724, "end": 739, "prob": 0.48878820355121905, "label": "unsupported"}, {"start": 754, "end": 763, "prob": 0.40472909808158875, "label": "unsupported"}, {"start": 776, "end": 847, "prob": 0.6526494345803192, "label": "unsupported"}]}
+{"id": "15652", "labels": []}
+{"id": "15653", "labels": []}
+{"id": "15672", "labels": []}
+{"id": "15673", "labels": []}
+{"id": "15674", "labels": []}
+{"id": "15675", "labels": []}
+{"id": "15676", "labels": [{"start": 307, "end": 372, "prob": 0.8395493030548096, "label": "unsupported"}, {"start": 416, "end": 547, "prob": 0.8409757614135742, "label": "unsupported"}]}
+{"id": "15677", "labels": [{"start": 251, "end": 341, "prob": 0.6150354146957397, "label": "unsupported"}, {"start": 368, "end": 478, "prob": 0.8453766703605652, "label": "unsupported"}]}
+{"id": "15684", "labels": []}
+{"id": "15685", "labels": []}
+{"id": "15686", "labels": []}
+{"id": "15687", "labels": []}
+{"id": "15688", "labels": [{"start": 294, "end": 306, "prob": 0.4798314869403839, "label": "contradiction"}, {"start": 398, "end": 441, "prob": 0.8394815325737, "label": "contradiction"}]}
+{"id": "15689", "labels": []}
+{"id": "15708", "labels": []}
+{"id": "15709", "labels": []}
+{"id": "15710", "labels": [{"start": 490, "end": 681, "prob": 0.6855513453483582, "label": "contradiction"}]}
+{"id": "15711", "labels": []}
+{"id": "15712", "labels": []}
+{"id": "15713", "labels": []}
+{"id": "15714", "labels": []}
+{"id": "15715", "labels": []}
+{"id": "15716", "labels": [{"start": 267, "end": 287, "prob": 0.7981609106063843, "label": "contradiction"}]}
+{"id": "15717", "labels": []}
+{"id": "15718", "labels": [{"start": 159, "end": 253, "prob": 0.8034340143203735, "label": "contradiction"}]}
+{"id": "15719", "labels": []}
+{"id": "15726", "labels": []}
+{"id": "15727", "labels": [{"start": 219, "end": 264, "prob": 0.825165867805481, "label": "contradiction"}]}
+{"id": "15728", "labels": [{"start": 8, "end": 86, "prob": 0.5636836290359497, "label": "unsupported"}, {"start": 89, "end": 228, "prob": 0.855494499206543, "label": "unsupported"}, {"start": 231, "end": 340, "prob": 0.8510244488716125, "label": "contradiction"}]}
+{"id": "15729", "labels": [{"start": 78, "end": 378, "prob": 0.8426805166590133, "label": "unsupported"}, {"start": 1025, "end": 1114, "prob": 0.5158007759021249, "label": "contradiction"}, {"start": 1173, "end": 1202, "prob": 0.44660982489585876, "label": "unsupported"}]}
+{"id": "15730", "labels": []}
+{"id": "15731", "labels": [{"start": 55, "end": 211, "prob": 0.5898180603981018, "label": "unsupported"}]}
+{"id": "15732", "labels": []}
+{"id": "15733", "labels": []}
+{"id": "15734", "labels": []}
+{"id": "15735", "labels": [{"start": 120, "end": 125, "prob": 0.7436484694480896, "label": "unsupported"}, {"start": 157, "end": 166, "prob": 0.6605575680732727, "label": "unsupported"}, {"start": 323, "end": 360, "prob": 0.7664107084274292, "label": "unsupported"}]}
+{"id": "15736", "labels": [{"start": 186, "end": 316, "prob": 0.8391456604003906, "label": "contradiction"}, {"start": 617, "end": 626, "prob": 0.5220736861228943, "label": "contradiction"}]}
+{"id": "15737", "labels": [{"start": 75, "end": 93, "prob": 0.784829318523407, "label": "unsupported"}, {"start": 127, "end": 150, "prob": 0.7448658347129822, "label": "unsupported"}]}
+{"id": "15750", "labels": []}
+{"id": "15751", "labels": []}
+{"id": "15753", "labels": [{"start": 446, "end": 546, "prob": 0.8628690838813782, "label": "unsupported"}, {"start": 787, "end": 790, "prob": 0.4499224126338959, "label": "unsupported"}, {"start": 794, "end": 992, "prob": 0.7468971014022827, "label": "contradiction"}]}
+{"id": "15754", "labels": []}
+{"id": "15755", "labels": [{"start": 495, "end": 564, "prob": 0.7306127548217773, "label": "unsupported"}]}
+{"id": "15774", "labels": []}
+{"id": "15775", "labels": []}
+{"id": "15776", "labels": []}
+{"id": "15777", "labels": [{"start": 552, "end": 840, "prob": 0.8903452556033234, "label": "unsupported"}, {"start": 993, "end": 998, "prob": 0.4862549304962158, "label": "unsupported"}]}
+{"id": "15778", "labels": [{"start": 399, "end": 428, "prob": 0.7271541953086853, "label": "contradiction"}]}
+{"id": "15779", "labels": []}
+{"id": "15780", "labels": []}
+{"id": "15781", "labels": []}
+{"id": "15782", "labels": [{"start": 266, "end": 300, "prob": 0.6021764874458313, "label": "unsupported"}]}
+{"id": "15784", "labels": []}
+{"id": "15785", "labels": []}
+{"id": "15786", "labels": []}
+{"id": "15787", "labels": []}
+{"id": "15788", "labels": []}
+{"id": "15789", "labels": []}
+{"id": "15790", "labels": []}
+{"id": "15791", "labels": []}
+{"id": "15900", "labels": []}
+{"id": "15901", "labels": []}
+{"id": "15902", "labels": []}
+{"id": "15903", "labels": []}
+{"id": "15904", "labels": [{"start": 455, "end": 1010, "prob": 0.8520323634147644, "label": "unsupported"}, {"start": 1518, "end": 1614, "prob": 0.5713801980018616, "label": "unsupported"}]}
+{"id": "15905", "labels": []}
+{"id": "15924", "labels": []}
+{"id": "15925", "labels": []}
+{"id": "15926", "labels": []}
+{"id": "15927", "labels": [{"start": 275, "end": 436, "prob": 0.90301513671875, "label": "unsupported"}]}
+{"id": "15928", "labels": []}
+{"id": "15929", "labels": [{"start": 191, "end": 298, "prob": 0.8914706110954285, "label": "unsupported"}]}
+{"id": "15930", "labels": []}
+{"id": "15933", "labels": []}
+{"id": "15934", "labels": [{"start": 73, "end": 219, "prob": 0.7145947217941284, "label": "unsupported"}]}
+{"id": "15935", "labels": []}
+{"id": "15966", "labels": []}
+{"id": "15967", "labels": []}
+{"id": "15969", "labels": []}
+{"id": "15970", "labels": []}
+{"id": "15971", "labels": [{"start": 104, "end": 109, "prob": 0.6926870942115784, "label": "unsupported"}, {"start": 162, "end": 351, "prob": 0.7012366056442261, "label": "unsupported"}, {"start": 436, "end": 479, "prob": 0.7190624475479126, "label": "unsupported"}]}
+{"id": "16056", "labels": []}
+{"id": "16057", "labels": []}
+{"id": "16058", "labels": [{"start": 211, "end": 296, "prob": 0.5332837700843811, "label": "unsupported"}]}
+{"id": "16059", "labels": []}
+{"id": "16060", "labels": [{"start": 197, "end": 299, "prob": 0.7491916418075562, "label": "unsupported"}, {"start": 316, "end": 454, "prob": 0.6514677405357361, "label": "unsupported"}, {"start": 497, "end": 522, "prob": 0.4153140050669511, "label": "contradiction"}, {"start": 526, "end": 577, "prob": 0.627872884273529, "label": "contradiction"}]}
+{"id": "16061", "labels": []}
+{"id": "16116", "labels": []}
+{"id": "16117", "labels": []}
+{"id": "16118", "labels": []}
+{"id": "16119", "labels": []}
+{"id": "16120", "labels": []}
+{"id": "16121", "labels": [{"start": 203, "end": 378, "prob": 0.8851537108421326, "label": "unsupported"}]}
+{"id": "16146", "labels": []}
+{"id": "16147", "labels": []}
+{"id": "16148", "labels": []}
+{"id": "16149", "labels": []}
+{"id": "16150", "labels": []}
+{"id": "16151", "labels": []}
+{"id": "16152", "labels": []}
+{"id": "16153", "labels": []}
+{"id": "16154", "labels": []}
+{"id": "16155", "labels": []}
+{"id": "16156", "labels": []}
+{"id": "16157", "labels": []}
+{"id": "16356", "labels": []}
+{"id": "16357", "labels": []}
+{"id": "16358", "labels": []}
+{"id": "16359", "labels": [{"start": 45, "end": 91, "prob": 0.7684879302978516, "label": "contradiction"}, {"start": 283, "end": 481, "prob": 0.7137293219566345, "label": "unsupported"}, {"start": 591, "end": 680, "prob": 0.8292771130800247, "label": "unsupported"}]}
+{"id": "16360", "labels": [{"start": 158, "end": 237, "prob": 0.7799974679946899, "label": "contradiction"}]}
+{"id": "16361", "labels": []}
+{"id": "16416", "labels": []}
+{"id": "16417", "labels": []}
+{"id": "16418", "labels": [{"start": 88, "end": 188, "prob": 0.5471155147771446, "label": "unsupported"}, {"start": 191, "end": 317, "prob": 0.6661519408226013, "label": "contradiction"}, {"start": 463, "end": 637, "prob": 0.8014366550501003, "label": "unsupported"}, {"start": 761, "end": 774, "prob": 0.4545174241065979, "label": "contradiction"}, {"start": 777, "end": 781, "prob": 0.38228896260261536, "label": "unsupported"}]}
+{"id": "16419", "labels": [{"start": 196, "end": 592, "prob": 0.7294664746454429, "label": "unsupported"}, {"start": 597, "end": 826, "prob": 0.6568500995635986, "label": "unsupported"}, {"start": 834, "end": 902, "prob": 0.5449012517929077, "label": "unsupported"}, {"start": 906, "end": 1060, "prob": 0.5769621729850769, "label": "unsupported"}]}
+{"id": "16420", "labels": [{"start": 178, "end": 344, "prob": 0.4722817451125238, "label": "unsupported"}, {"start": 629, "end": 784, "prob": 0.5608625411987305, "label": "unsupported"}, {"start": 789, "end": 853, "prob": 0.5062239170074463, "label": "unsupported"}]}
+{"id": "16421", "labels": [{"start": 77, "end": 84, "prob": 0.5007166266441345, "label": "contradiction"}, {"start": 259, "end": 937, "prob": 0.7460974771964888, "label": "unsupported"}, {"start": 940, "end": 1062, "prob": 0.6753185391426086, "label": "unsupported"}, {"start": 1065, "end": 1228, "prob": 0.8711518049240112, "label": "unsupported"}, {"start": 1230, "end": 1314, "prob": 0.7151212692260742, "label": "unsupported"}, {"start": 1316, "end": 1388, "prob": 0.8830466866493225, "label": "unsupported"}, {"start": 1426, "end": 1430, "prob": 0.4214959442615509, "label": "unsupported"}, {"start": 1434, "end": 1460, "prob": 0.4794968068599701, "label": "contradiction"}]}
+{"id": "16452", "labels": []}
+{"id": "16453", "labels": []}
+{"id": "16454", "labels": []}
+{"id": "16455", "labels": [{"start": 257, "end": 341, "prob": 0.6711804270744324, "label": "unsupported"}]}
+{"id": "16456", "labels": []}
+{"id": "16457", "labels": []}
+{"id": "16464", "labels": []}
+{"id": "16465", "labels": []}
+{"id": "16466", "labels": []}
+{"id": "16467", "labels": []}
+{"id": "16468", "labels": []}
+{"id": "16469", "labels": []}
+{"id": "16506", "labels": []}
+{"id": "16507", "labels": []}
+{"id": "16509", "labels": [{"start": 649, "end": 1200, "prob": 0.888838765291134, "label": "unsupported"}]}
+{"id": "16510", "labels": [{"start": 351, "end": 417, "prob": 0.5057917833328247, "label": "unsupported"}, {"start": 711, "end": 821, "prob": 0.654388964176178, "label": "unsupported"}]}
+{"id": "16511", "labels": [{"start": 332, "end": 1455, "prob": 0.912957687700544, "label": "unsupported"}, {"start": 1459, "end": 1670, "prob": 0.622201681137085, "label": "unsupported"}]}
+{"id": "16560", "labels": []}
+{"id": "16561", "labels": []}
+{"id": "16562", "labels": []}
+{"id": "16563", "labels": []}
+{"id": "16564", "labels": []}
+{"id": "16565", "labels": []}
+{"id": "16632", "labels": []}
+{"id": "16633", "labels": []}
+{"id": "16634", "labels": []}
+{"id": "16635", "labels": [{"start": 163, "end": 218, "prob": 0.690244197845459, "label": "contradiction"}, {"start": 643, "end": 674, "prob": 0.4737685024738312, "label": "unsupported"}]}
+{"id": "16636", "labels": []}
+{"id": "16637", "labels": []}
+{"id": "16662", "labels": []}
+{"id": "16663", "labels": []}
+{"id": "16664", "labels": []}
+{"id": "16665", "labels": [{"start": 145, "end": 270, "prob": 0.7494436502456665, "label": "unsupported"}, {"start": 352, "end": 459, "prob": 0.5284015536308289, "label": "unsupported"}]}
+{"id": "16666", "labels": []}
+{"id": "16667", "labels": [{"start": 137, "end": 282, "prob": 0.8649989366531372, "label": "unsupported"}, {"start": 319, "end": 444, "prob": 0.6868911981582642, "label": "unsupported"}, {"start": 484, "end": 611, "prob": 0.6539504959583282, "label": "unsupported"}, {"start": 723, "end": 752, "prob": 0.44679227471351624, "label": "unsupported"}]}
+{"id": "16686", "labels": []}
+{"id": "16687", "labels": []}
+{"id": "16688", "labels": []}
+{"id": "16689", "labels": []}
+{"id": "16690", "labels": []}
+{"id": "16691", "labels": []}
+{"id": "16770", "labels": []}
+{"id": "16771", "labels": []}
+{"id": "16772", "labels": []}
+{"id": "16773", "labels": []}
+{"id": "16774", "labels": []}
+{"id": "16775", "labels": [{"start": 435, "end": 538, "prob": 0.8226280212402344, "label": "unsupported"}]}
+{"id": "16794", "labels": []}
+{"id": "16795", "labels": []}
+{"id": "16796", "labels": []}
+{"id": "16797", "labels": [{"start": 140, "end": 200, "prob": 0.8102533221244812, "label": "contradiction"}, {"start": 255, "end": 342, "prob": 0.7414442896842957, "label": "unsupported"}]}
+{"id": "16798", "labels": [{"start": 231, "end": 289, "prob": 0.7729310926638151, "label": "unsupported"}, {"start": 383, "end": 391, "prob": 0.4887732267379761, "label": "unsupported"}, {"start": 628, "end": 672, "prob": 0.8315527439117432, "label": "unsupported"}, {"start": 731, "end": 802, "prob": 0.7114460468292236, "label": "unsupported"}]}
+{"id": "16799", "labels": []}
+{"id": "16848", "labels": []}
+{"id": "16849", "labels": []}
+{"id": "16850", "labels": []}
+{"id": "16851", "labels": [{"start": 328, "end": 575, "prob": 0.853201125467484, "label": "unsupported"}]}
+{"id": "16852", "labels": [{"start": 321, "end": 447, "prob": 0.8436982035636902, "label": "unsupported"}, {"start": 701, "end": 712, "prob": 0.6299681067466736, "label": "contradiction"}]}
+{"id": "16853", "labels": [{"start": 322, "end": 511, "prob": 0.8765110373497009, "label": "unsupported"}, {"start": 1063, "end": 1071, "prob": 0.5170488953590393, "label": "unsupported"}]}
+{"id": "16878", "labels": []}
+{"id": "16879", "labels": []}
+{"id": "16880", "labels": []}
+{"id": "16881", "labels": [{"start": 368, "end": 484, "prob": 0.645628035068512, "label": "unsupported"}]}
+{"id": "16882", "labels": [{"start": 308, "end": 332, "prob": 0.5911781787872314, "label": "unsupported"}, {"start": 342, "end": 368, "prob": 0.43751975893974304, "label": "contradiction"}, {"start": 726, "end": 759, "prob": 0.4313826858997345, "label": "unsupported"}]}
+{"id": "16883", "labels": [{"start": 296, "end": 316, "prob": 0.5228911638259888, "label": "unsupported"}, {"start": 318, "end": 380, "prob": 0.6253425478935242, "label": "contradiction"}]}
+{"id": "16890", "labels": []}
+{"id": "16891", "labels": []}
+{"id": "16892", "labels": []}
+{"id": "16893", "labels": []}
+{"id": "16894", "labels": []}
+{"id": "16895", "labels": [{"start": 134, "end": 195, "prob": 0.8360951542854309, "label": "unsupported"}]}
+{"id": "16896", "labels": []}
+{"id": "16897", "labels": []}
+{"id": "16898", "labels": [{"start": 86, "end": 130, "prob": 0.641509473323822, "label": "unsupported"}]}
+{"id": "16899", "labels": []}
+{"id": "16900", "labels": []}
+{"id": "16901", "labels": []}
+{"id": "16902", "labels": []}
+{"id": "16903", "labels": []}
+{"id": "16904", "labels": []}
+{"id": "16905", "labels": []}
+{"id": "16906", "labels": []}
+{"id": "16907", "labels": []}
+{"id": "16932", "labels": []}
+{"id": "16933", "labels": []}
+{"id": "16934", "labels": []}
+{"id": "16935", "labels": []}
+{"id": "16936", "labels": []}
+{"id": "16937", "labels": []}
+{"id": "17052", "labels": []}
+{"id": "17053", "labels": []}
+{"id": "17054", "labels": []}
+{"id": "17055", "labels": []}
+{"id": "17056", "labels": []}
+{"id": "17057", "labels": []}
+{"id": "17058", "labels": []}
+{"id": "17059", "labels": []}
+{"id": "17060", "labels": [{"start": 372, "end": 580, "prob": 0.8552761673927307, "label": "unsupported"}]}
+{"id": "17061", "labels": []}
+{"id": "17062", "labels": [{"start": 441, "end": 601, "prob": 0.6851009130477905, "label": "unsupported"}]}
+{"id": "17063", "labels": [{"start": 333, "end": 338, "prob": 0.31465235352516174, "label": "unsupported"}, {"start": 345, "end": 536, "prob": 0.8428259491920471, "label": "unsupported"}]}
+{"id": "17100", "labels": []}
+{"id": "17101", "labels": []}
+{"id": "17102", "labels": [{"start": 45, "end": 87, "prob": 0.8187960982322693, "label": "unsupported"}, {"start": 95, "end": 134, "prob": 0.46349990367889404, "label": "unsupported"}, {"start": 222, "end": 347, "prob": 0.615753418546382, "label": "unsupported"}, {"start": 353, "end": 360, "prob": 0.3796939253807068, "label": "unsupported"}, {"start": 364, "end": 441, "prob": 0.5520946979522705, "label": "unsupported"}, {"start": 509, "end": 534, "prob": 0.5645785927772522, "label": "unsupported"}]}
+{"id": "17103", "labels": []}
+{"id": "17104", "labels": []}
+{"id": "17105", "labels": [{"start": 270, "end": 366, "prob": 0.6081885695457458, "label": "unsupported"}, {"start": 953, "end": 1041, "prob": 0.8427686095237732, "label": "unsupported"}]}
+{"id": "17112", "labels": []}
+{"id": "17115", "labels": []}
+{"id": "17116", "labels": []}
+{"id": "17117", "labels": []}
+{"id": "17196", "labels": []}
+{"id": "17197", "labels": []}
+{"id": "17198", "labels": []}
+{"id": "17199", "labels": [{"start": 48, "end": 122, "prob": 0.6095338463783264, "label": "contradiction"}, {"start": 493, "end": 639, "prob": 0.7698460817337036, "label": "unsupported"}, {"start": 729, "end": 790, "prob": 0.7604813575744629, "label": "contradiction"}]}
+{"id": "17200", "labels": []}
+{"id": "17201", "labels": []}
+{"id": "17232", "labels": []}
+{"id": "17233", "labels": []}
+{"id": "17234", "labels": []}
+{"id": "17235", "labels": []}
+{"id": "17236", "labels": []}
+{"id": "17237", "labels": []}
+{"id": "17250", "labels": []}
+{"id": "17251", "labels": []}
+{"id": "17252", "labels": []}
+{"id": "17253", "labels": [{"start": 537, "end": 700, "prob": 0.893934428691864, "label": "unsupported"}, {"start": 703, "end": 863, "prob": 0.83451827492895, "label": "unsupported"}]}
+{"id": "17254", "labels": []}
+{"id": "17255", "labels": [{"start": 402, "end": 463, "prob": 0.5064502358436584, "label": "unsupported"}, {"start": 553, "end": 610, "prob": 0.45587754249572754, "label": "unsupported"}, {"start": 614, "end": 804, "prob": 0.8889252543449402, "label": "unsupported"}, {"start": 808, "end": 919, "prob": 0.8798312544822693, "label": "unsupported"}]}
+{"id": "17280", "labels": []}
+{"id": "17281", "labels": []}
+{"id": "17282", "labels": []}
+{"id": "17283", "labels": []}
+{"id": "17284", "labels": []}
+{"id": "17285", "labels": []}
+{"id": "17394", "labels": []}
+{"id": "17395", "labels": []}
+{"id": "17396", "labels": []}
+{"id": "17397", "labels": []}
+{"id": "17398", "labels": []}
+{"id": "17399", "labels": []}
+{"id": "17514", "labels": []}
+{"id": "17515", "labels": []}
+{"id": "17516", "labels": []}
+{"id": "17517", "labels": []}
+{"id": "17518", "labels": []}
+{"id": "17519", "labels": []}
+{"id": "17562", "labels": []}
+{"id": "17564", "labels": []}
+{"id": "17565", "labels": [{"start": 107, "end": 141, "prob": 0.5939608812332153, "label": "contradiction"}, {"start": 153, "end": 249, "prob": 0.6032954454421997, "label": "contradiction"}]}
+{"id": "17566", "labels": []}
+{"id": "17567", "labels": []}
+{"id": "17568", "labels": []}
+{"id": "17569", "labels": []}
+{"id": "17570", "labels": []}
+{"id": "17571", "labels": []}
+{"id": "17572", "labels": []}
+{"id": "17573", "labels": []}
+{"id": "17754", "labels": []}
+{"id": "17755", "labels": []}
+{"id": "17756", "labels": []}
+{"id": "17757", "labels": []}
+{"id": "17758", "labels": []}
+{"id": "17759", "labels": []}

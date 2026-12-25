@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+  <title>RAGTruth QA · разбор ответов</title>
+  <style>
+    :root{color-scheme:light dark;--foreground:CanvasText;--viz-series-1:light-dark(#a3330c,#ff986f);--viz-series-2:light-dark(#0057ae,#80c5ff)}
+    body{font:1rem/1.5 system-ui,sans-serif;background:Canvas;color:var(--foreground);margin:clamp(12px,4vw,48px) auto;padding:0 16px;max-width:1100px}
+    h3{margin:0;font-size:1.12rem;font-weight:600}
+    .viz-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .text-small,.form-label{font-size:.875rem}
+    .text-muted{color:color-mix(in srgb,CanvasText 75%,Canvas)}
+    .form-select,.btn{font:inherit;min-height:44px;padding:6px;border-radius:6px;border:1px solid GrayText;cursor:pointer}
+    .btn{min-width:44px}
+    .btn:disabled{cursor:default}
+    .form-select{display:block;width:100%;margin-top:4px}
+    .r-pick{min-width:0}
+    .tabular-nums{font-variant-numeric:tabular-nums}
+    [data-lucide="chevron-left"]::before{content:"←";font-style:normal}
+    [data-lucide="chevron-right"]::before{content:"→";font-style:normal}
+    hr{border:0;border-top:1px solid GrayText;width:100%}
+    summary{cursor:pointer}
+  </style>
+</head>
+<body>
+<div id="ragtruth-qa-echo">
+  <style>
+    #ragtruth-qa-echo{display:grid;gap:14px;min-width:0;overflow-wrap:anywhere;--c:var(--viz-series-1);--u:var(--viz-series-2)}
+    #ragtruth-qa-echo .r-controls{display:flex;align-items:end;gap:8px;flex-wrap:wrap}
+    #ragtruth-qa-echo .r-pick{flex:1;min-width:min(100%,230px)}
+    #ragtruth-qa-echo .r-pane{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+    #ragtruth-qa-echo .r-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+    #ragtruth-qa-echo .r-text{line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px}
+    #ragtruth-qa-echo .r-evidence{line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:9px}
+    #ragtruth-qa-echo .r-t{font-weight:500;box-decoration-break:clone;color:var(--foreground)}
+    #ragtruth-qa-echo .r-co{background:color-mix(in srgb,var(--c) 17%,transparent);text-decoration:underline solid var(--c) 2px;text-underline-offset:3px}
+    #ragtruth-qa-echo .r-un{background:color-mix(in srgb,var(--u) 16%,transparent);text-decoration:underline dashed var(--u) 2px;text-underline-offset:3px}
+    #ragtruth-qa-echo .r-both{background:linear-gradient(to bottom,color-mix(in srgb,var(--c) 15%,transparent) 50%,color-mix(in srgb,var(--u) 18%,transparent) 50%);text-decoration:underline double var(--u);text-underline-offset:3px}
+    #ragtruth-qa-echo .r-q{font-weight:500;line-height:1.45;margin-top:6px}
+  </style>
+  <h3>RAGTruth QA · разбор ответов</h3>
+  <div class="r-controls">
+    <div class="r-pick">
+      <label class="form-label" for="ragtruth-respondent">Ответ из тестовой выборки</label>
+      <select id="ragtruth-respondent" class="form-select"></select>
+    </div>
+    <div class="viz-row">
+      <button type="button" class="btn" aria-label="Предыдущий ответ" data-prev><i data-lucide="chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="btn" aria-label="Следующий ответ" data-next><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <div aria-live="polite">
+    <div class="r-head text-small text-muted"><span data-generator></span><span class="tabular-nums" data-iou></span></div>
+    <div class="r-q" lang="en" data-question></div>
+  </div>
+  <div class="viz-row text-small">
+    <span class="r-t r-co">Противоречие</span>
+    <span class="r-t r-un">Нет подтверждения</span>
+  </div>
+  <div class="r-pane">
+    <section><div class="r-head"><h3>Эталон</h3><span data-ng class="text-small text-muted"></span></div><div class="r-text" lang="en" data-gold></div></section>
+    <section><div class="r-head"><h3>Прогноз</h3><span data-np class="text-small text-muted"></span></div><div class="r-text" lang="en" data-pred></div></section>
+  </div>
+  <hr>
+  <details data-docs>
+    <summary class="cursor-interaction">Контекст из документов</summary>
+    <div lang="en" class="r-evidence" data-context></div>
+  </details>
+  <script type="application/json" id="ragtruth-results-data">__DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('ragtruth-qa-echo');
+    const el=q=>root.querySelector(q);
+    const {samples,contexts,models,groups}=JSON.parse(el('#ragtruth-results-data').textContent);
+    const pick=el('#ragtruth-respondent'), prev=el('[data-prev]'), next=el('[data-next]');
+    const names=['Есть пересечение','Ошибка пропущена','Ложная тревога','Границы не пересеклись','Чистый ответ'];
+    const fmt=new Intl.NumberFormat('ru-RU',{minimumFractionDigits:3,maximumFractionDigits:3});
+    const lookup=new Map();
+    const plurals=new Intl.PluralRules('ru-RU');
+    const num=spans=>spans.length===0?'Нет выделений':spans.length===1?'['+spans[0][0]+', '+spans[0][1]+')':spans.length+' '+({one:'фрагмент',few:'фрагмента',many:'фрагментов'})[plurals.select(spans.length)];
+    names.forEach((name,group)=>{
+      if(!groups[group])return;
+      const list=document.createElement('optgroup');
+      list.label=name+' · '+groups[group];
+      samples.forEach(([id,ci,mi,s,g,p,v,k],i)=>{
+        if(k!==group)return;
+        lookup.set(id,i);
+        list.append(new Option('№ '+id+' · '+name, String(i)));
+      });
+      pick.append(list);
+    });
+    function highlight(target,s,spans) {
+      const chars=Array.from(s), marks=new Uint8Array(chars.length);
+      spans.forEach(([a,b,label])=>{for(let i=a;i<b;i++)marks[i]|=label});
+      target.replaceChildren();
+      for(let i=0;i<chars.length;) {
+        const m=marks[i];let j=i+1;
+        while(j<chars.length && marks[j]===m)j++;
+        const value=chars.slice(i,j).join('');
+        if(!m)target.append(document.createTextNode(value));
+        else {
+          const tag=document.createElement('mark');
+          tag.className='r-t '+['','r-co','r-un','r-both'][m];
+          tag.textContent=value;
+          tag.setAttribute('aria-label',['','Противоречие','Нет подтверждения','Оба типа'][m]+' · '+value);
+          target.append(tag);
+        }
+        i=j;
+      }
+    }
+    function render(index,save){
+      const [id,ci,mi,s,g,p,v,k]=samples[index];
+      pick.value=String(index);
+      prev.disabled=index===0;next.disabled=index===samples.length-1;
+      el('[data-generator]').textContent=models[mi];
+      el('[data-iou]').textContent='IoU '+fmt.format(v);
+      el('[data-question]').textContent=contexts[ci][0];
+      el('[data-context]').textContent=contexts[ci][1];
+      el('[data-ng]').textContent=num(g);el('[data-np]').textContent=num(p);
+      highlight(el('[data-gold]'),s,g);highlight(el('[data-pred]'),s,p);
+      if(save)remember();
+    }
+    function remember(){
+      const item=samples[Number(pick.value)];
+      window.openai?.setWidgetState?.({modelContent:{sample:item[0],split:'test',outcome:names[item[7]]},privateContent:{expanded:el('[data-docs]').open}})?.catch(()=>{});
+    }
+    let restoring=false;
+    function load(state) {
+      restoring=true;
+      render(lookup.get(String(state?.modelContent?.sample??''))??0,false);
+      el('[data-docs]').open=!!state?.privateContent?.expanded;
+      setTimeout(()=>{restoring=false},0);
+    }
+    pick.addEventListener('change',()=>render(Number(pick.value),true));
+    prev.addEventListener('click',()=>render(Number(pick.value)-1,true));
+    next.addEventListener('click',()=>render(Number(pick.value)+1,true));
+    el('[data-docs]').addEventListener('toggle',()=>{if(!restoring)remember()});
+    load(window.openai?.widgetState);
+    window.addEventListener('openai:set_globals',e=>{const g=e.detail?.globals;if(g&&'widgetState' in g)load(g.widgetState)});
+  })();
+  </script>
+</div>
+</body>
+</html>

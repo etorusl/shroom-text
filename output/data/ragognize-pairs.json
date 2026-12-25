@@ -1,0 +1,359 @@
+[
+  {
+    "split": "train",
+    "user_prompt_index": 1806,
+    "model": "Llama-3.1-8B-Instruct",
+    "clean": "rg-1806-0-Llama-3.1-8B-Instruct",
+    "dirty": "rg-1806-1-Llama-3.1-8B-Instruct"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 777,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-777-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-777-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 187,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-187-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-187-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 993,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-993-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-993-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 1182,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1182-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1182-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 940,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-940-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-940-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 2163,
+    "model": "Llama-3.1-8B-Instruct",
+    "clean": "rg-2163-0-Llama-3.1-8B-Instruct",
+    "dirty": "rg-2163-1-Llama-3.1-8B-Instruct"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 2234,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2234-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2234-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 2245,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2245-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2245-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 501,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-501-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-501-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "dev",
+    "user_prompt_index": 227,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-227-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-227-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 1025,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-1025-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-1025-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 307,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-307-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-307-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 67,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-67-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-67-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 1352,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1352-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1352-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 779,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-779-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-779-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 779,
+    "model": "Mistral-7B-Instruct-v0.3",
+    "clean": "rg-779-1-Mistral-7B-Instruct-v0.3",
+    "dirty": "rg-779-0-Mistral-7B-Instruct-v0.3"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 224,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-224-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-224-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "train",
+    "user_prompt_index": 1936,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1936-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1936-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 748,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-748-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-748-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 937,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-937-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-937-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 775,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-775-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-775-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1594,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1594-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1594-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 807,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-807-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-807-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 679,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-679-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-679-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 184,
+    "model": "Llama-3.1-8B-Instruct",
+    "clean": "rg-184-0-Llama-3.1-8B-Instruct",
+    "dirty": "rg-184-1-Llama-3.1-8B-Instruct"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1392,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1392-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1392-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 2143,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2143-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2143-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1063,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1063-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1063-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 15,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-15-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-15-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1688,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-1688-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-1688-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1688,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1688-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1688-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1688,
+    "model": "Mistral-7B-Instruct-v0.3",
+    "clean": "rg-1688-1-Mistral-7B-Instruct-v0.3",
+    "dirty": "rg-1688-0-Mistral-7B-Instruct-v0.3"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 975,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-975-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-975-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 975,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-975-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-975-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1999,
+    "model": "Llama-3.1-8B-Instruct",
+    "clean": "rg-1999-0-Llama-3.1-8B-Instruct",
+    "dirty": "rg-1999-1-Llama-3.1-8B-Instruct"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1087,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1087-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1087-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1039,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1039-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1039-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1675,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-1675-0-Llama-2-7b-chat-hf",
+    "dirty": "rg-1675-1-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 866,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-866-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-866-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1925,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1925-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1925-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1562,
+    "model": "Llama-3.1-8B-Instruct",
+    "clean": "rg-1562-1-Llama-3.1-8B-Instruct",
+    "dirty": "rg-1562-0-Llama-3.1-8B-Instruct"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1562,
+    "model": "Mistral-7B-Instruct-v0.3",
+    "clean": "rg-1562-1-Mistral-7B-Instruct-v0.3",
+    "dirty": "rg-1562-0-Mistral-7B-Instruct-v0.3"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1010,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1010-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1010-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 1596,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-1596-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-1596-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 2183,
+    "model": "Llama-2-7b-chat-hf",
+    "clean": "rg-2183-1-Llama-2-7b-chat-hf",
+    "dirty": "rg-2183-0-Llama-2-7b-chat-hf"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 167,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-167-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-167-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 2113,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2113-1-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2113-0-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 795,
+    "model": "Mistral-7B-Instruct-v0.3",
+    "clean": "rg-795-1-Mistral-7B-Instruct-v0.3",
+    "dirty": "rg-795-0-Mistral-7B-Instruct-v0.3"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 2253,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2253-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2253-1-Mistral-7B-Instruct-v0.1"
+  },
+  {
+    "split": "test",
+    "user_prompt_index": 2151,
+    "model": "Mistral-7B-Instruct-v0.1",
+    "clean": "rg-2151-0-Mistral-7B-Instruct-v0.1",
+    "dirty": "rg-2151-1-Mistral-7B-Instruct-v0.1"
+  }
+]

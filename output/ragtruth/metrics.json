@@ -1,0 +1,173 @@
+{
+  "condition": "correct",
+  "n": 875,
+  "thresholds": {
+    "tau": 0.5,
+    "g_thr": 0.5
+  },
+  "postprocessing": {
+    "min_len": 3,
+    "merge_gap": 2
+  },
+  "types": "mlp",
+  "final": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8554085155510719,
+    "cor": 0.8633951277624476,
+    "cor_lbl": 0.8380417180628078,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.546765319419924,
+    "clean_ok": 0.9244755244755245,
+    "false_alarms": 54,
+    "dirty_hits": 127,
+    "empty_rate": 0.7874285714285715
+  },
+  "rag": {
+    "n": 875,
+    "response": {
+      "tp": 132,
+      "fp": 54,
+      "fn": 28,
+      "support": 160,
+      "precision": 0.7096774193548387,
+      "recall": 0.825,
+      "f1": 0.7630057803468208,
+      "tn": 661
+    },
+    "char": {
+      "tp": 22978,
+      "fp": 17034,
+      "fn": 8357,
+      "support": 31335,
+      "precision": 0.5742777166849945,
+      "recall": 0.7333014201372268,
+      "f1": 0.6441195845655738
+    },
+    "typed_char": {
+      "micro": {
+        "tp": 21058,
+        "fp": 18954,
+        "fn": 10277,
+        "support": 31335,
+        "precision": 0.5262921123662901,
+        "recall": 0.6720280836125738,
+        "f1": 0.590298120453558
+      },
+      "per_class": {
+        "contradiction": {
+          "tp": 735,
+          "fp": 6326,
+          "fn": 1614,
+          "support": 2349,
+          "precision": 0.10409290468772128,
+          "recall": 0.3128991060025543,
+          "f1": 0.15621679064824653
+        },
+        "unsupported": {
+          "tp": 20323,
+          "fp": 12628,
+          "fn": 8663,
+          "support": 28986,
+          "precision": 0.616764286364602,
+          "recall": 0.701131580763127,
+          "f1": 0.6562474772752959
+        }
+      },
+      "macro_f1": 0.4062321339617712
+    },
+    "exact_span": {
+      "tp": 1,
+      "fp": 419,
+      "fn": 231,
+      "support": 232,
+      "precision": 0.002380952380952381,
+      "recall": 0.004310344827586207,
+      "f1": 0.003067484662576687
+    },
+    "exact_typed_span": {
+      "tp": 1,
+      "fp": 419,
+      "fn": 231,
+      "support": 232,
+      "precision": 0.002380952380952381,
+      "recall": 0.004310344827586207,
+      "f1": 0.003067484662576687
+    }
+  },
+  "types_on_gold_spans": {
+    "n": 235,
+    "accuracy": 0.8340425531914893,
+    "confusion": {
+      "contradiction": {
+        "contradiction": 21,
+        "unsupported": 9
+      },
+      "unsupported": {
+        "contradiction": 30,
+        "unsupported": 175
+      }
+    },
+    "per_class": {
+      "contradiction": {
+        "tp": 21,
+        "fp": 30,
+        "fn": 9,
+        "support": 30,
+        "precision": 0.4117647058823529,
+        "recall": 0.7,
+        "f1": 0.5185185185185185
+      },
+      "unsupported": {
+        "tp": 175,
+        "fp": 9,
+        "fn": 30,
+        "support": 205,
+        "precision": 0.9510869565217391,
+        "recall": 0.8536585365853658,
+        "f1": 0.8997429305912596
+      }
+    },
+    "macro_f1": 0.709130724554889
+  },
+  "before_cleanup": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8559200709757157,
+    "cor": 0.8636803713325849,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5495628881484452,
+    "clean_ok": 0.9244755244755245,
+    "false_alarms": 54,
+    "dirty_hits": 127,
+    "empty_rate": 0.7874285714285715
+  },
+  "without_gates": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.809204091441868,
+    "cor": 0.81860579405229,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5690848750727158,
+    "clean_ok": 0.862937062937063,
+    "false_alarms": 98,
+    "dirty_hits": 135,
+    "empty_rate": 0.728
+  },
+  "without_gates_or_cleanup": {
+    "n": 875,
+    "n_clean": 715,
+    "n_dirty": 160,
+    "iou": 0.8030158601034642,
+    "cor": 0.8121519677963208,
+    "floor": 0.8171428571428572,
+    "dirty_iou": 0.5727429849408193,
+    "clean_ok": 0.8545454545454545,
+    "false_alarms": 104,
+    "dirty_hits": 135,
+    "empty_rate": 0.7211428571428572
+  }
+}

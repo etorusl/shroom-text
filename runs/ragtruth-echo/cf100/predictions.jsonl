@@ -1,0 +1,300 @@
+{"id": "dates-01-supported", "labels": []}
+{"id": "dates-01-edited", "labels": [{"start": 19, "end": 37, "prob": 0.6044625639915466, "label": "contradiction"}]}
+{"id": "dates-01-paraphrase", "labels": []}
+{"id": "dates-02-supported", "labels": []}
+{"id": "dates-02-edited", "labels": [{"start": 26, "end": 29, "prob": 0.4236866533756256, "label": "contradiction"}, {"start": 30, "end": 60, "prob": 0.7330358028411865, "label": "contradiction"}]}
+{"id": "dates-02-paraphrase", "labels": []}
+{"id": "dates-03-supported", "labels": []}
+{"id": "dates-03-edited", "labels": [{"start": 4, "end": 60, "prob": 0.7866916093561385, "label": "contradiction"}]}
+{"id": "dates-03-paraphrase", "labels": []}
+{"id": "dates-04-supported", "labels": []}
+{"id": "dates-04-edited", "labels": [{"start": 73, "end": 117, "prob": 0.6974554366843645, "label": "contradiction"}]}
+{"id": "dates-04-paraphrase", "labels": []}
+{"id": "dates-05-supported", "labels": []}
+{"id": "dates-05-edited", "labels": [{"start": 22, "end": 28, "prob": 0.6557329893112183, "label": "contradiction"}]}
+{"id": "dates-05-paraphrase", "labels": []}
+{"id": "dates-06-supported", "labels": []}
+{"id": "dates-06-edited", "labels": [{"start": 64, "end": 68, "prob": 0.7288843393325806, "label": "contradiction"}]}
+{"id": "dates-06-paraphrase", "labels": []}
+{"id": "dates-07-supported", "labels": []}
+{"id": "dates-07-edited", "labels": [{"start": 4, "end": 39, "prob": 0.7234982848167419, "label": "contradiction"}]}
+{"id": "dates-07-paraphrase", "labels": []}
+{"id": "dates-08-supported", "labels": []}
+{"id": "dates-08-edited", "labels": [{"start": 62, "end": 66, "prob": 0.6265186071395874, "label": "contradiction"}]}
+{"id": "dates-08-paraphrase", "labels": []}
+{"id": "dates-09-supported", "labels": []}
+{"id": "dates-09-edited", "labels": [{"start": 28, "end": 43, "prob": 0.7044962644577026, "label": "contradiction"}]}
+{"id": "dates-09-paraphrase", "labels": []}
+{"id": "dates-10-supported", "labels": []}
+{"id": "dates-10-edited", "labels": [{"start": 89, "end": 115, "prob": 0.5598109602928162, "label": "contradiction"}]}
+{"id": "dates-10-paraphrase", "labels": []}
+{"id": "dates-11-supported", "labels": []}
+{"id": "dates-11-edited", "labels": []}
+{"id": "dates-11-paraphrase", "labels": []}
+{"id": "dates-12-supported", "labels": []}
+{"id": "dates-12-edited", "labels": [{"start": 3, "end": 52, "prob": 0.6342577807446743, "label": "contradiction"}]}
+{"id": "dates-12-paraphrase", "labels": []}
+{"id": "dates-13-supported", "labels": []}
+{"id": "dates-13-edited", "labels": []}
+{"id": "dates-13-paraphrase", "labels": []}
+{"id": "dates-14-supported", "labels": []}
+{"id": "dates-14-edited", "labels": [{"start": 5, "end": 44, "prob": 0.7727766036987305, "label": "contradiction"}]}
+{"id": "dates-14-paraphrase", "labels": []}
+{"id": "dates-15-supported", "labels": []}
+{"id": "dates-15-edited", "labels": [{"start": 47, "end": 70, "prob": 0.7622529864311218, "label": "contradiction"}]}
+{"id": "dates-15-paraphrase", "labels": []}
+{"id": "dates-16-supported", "labels": []}
+{"id": "dates-16-edited", "labels": [{"start": 11, "end": 45, "prob": 0.7676265835762024, "label": "contradiction"}]}
+{"id": "dates-16-paraphrase", "labels": []}
+{"id": "dates-17-supported", "labels": []}
+{"id": "dates-17-edited", "labels": []}
+{"id": "dates-17-paraphrase", "labels": []}
+{"id": "dates-18-supported", "labels": []}
+{"id": "dates-18-edited", "labels": [{"start": 3, "end": 111, "prob": 0.8071703314781189, "label": "contradiction"}]}
+{"id": "dates-18-paraphrase", "labels": []}
+{"id": "dates-19-supported", "labels": []}
+{"id": "dates-19-edited", "labels": [{"start": 49, "end": 53, "prob": 0.6889745593070984, "label": "contradiction"}]}
+{"id": "dates-19-paraphrase", "labels": []}
+{"id": "dates-20-supported", "labels": []}
+{"id": "dates-20-edited", "labels": [{"start": 63, "end": 116, "prob": 0.6064425706863403, "label": "contradiction"}]}
+{"id": "dates-20-paraphrase", "labels": []}
+{"id": "quantities-01-supported", "labels": []}
+{"id": "quantities-01-edited", "labels": [{"start": 25, "end": 33, "prob": 0.6389288902282715, "label": "contradiction"}]}
+{"id": "quantities-01-paraphrase", "labels": []}
+{"id": "quantities-02-supported", "labels": []}
+{"id": "quantities-02-edited", "labels": [{"start": 6, "end": 59, "prob": 0.783064067363739, "label": "contradiction"}]}
+{"id": "quantities-02-paraphrase", "labels": []}
+{"id": "quantities-03-supported", "labels": []}
+{"id": "quantities-03-edited", "labels": [{"start": 14, "end": 54, "prob": 0.7248589396476746, "label": "contradiction"}]}
+{"id": "quantities-03-paraphrase", "labels": []}
+{"id": "quantities-04-supported", "labels": []}
+{"id": "quantities-04-edited", "labels": [{"start": 20, "end": 51, "prob": 0.7397206823031107, "label": "contradiction"}]}
+{"id": "quantities-04-paraphrase", "labels": []}
+{"id": "quantities-05-supported", "labels": []}
+{"id": "quantities-05-edited", "labels": [{"start": 77, "end": 104, "prob": 0.7728372720571665, "label": "contradiction"}]}
+{"id": "quantities-05-paraphrase", "labels": []}
+{"id": "quantities-06-supported", "labels": []}
+{"id": "quantities-06-edited", "labels": [{"start": 30, "end": 42, "prob": 0.6900472640991211, "label": "contradiction"}]}
+{"id": "quantities-06-paraphrase", "labels": []}
+{"id": "quantities-07-supported", "labels": []}
+{"id": "quantities-07-edited", "labels": [{"start": 14, "end": 53, "prob": 0.7262625098228455, "label": "contradiction"}]}
+{"id": "quantities-07-paraphrase", "labels": []}
+{"id": "quantities-08-supported", "labels": []}
+{"id": "quantities-08-edited", "labels": [{"start": 26, "end": 50, "prob": 0.7176082108331763, "label": "contradiction"}]}
+{"id": "quantities-08-paraphrase", "labels": []}
+{"id": "quantities-09-supported", "labels": []}
+{"id": "quantities-09-edited", "labels": [{"start": 10, "end": 17, "prob": 0.5377106666564941, "label": "contradiction"}, {"start": 18, "end": 84, "prob": 0.8192319273948669, "label": "contradiction"}]}
+{"id": "quantities-09-paraphrase", "labels": []}
+{"id": "quantities-10-supported", "labels": []}
+{"id": "quantities-10-edited", "labels": [{"start": 77, "end": 120, "prob": 0.8291191458702087, "label": "contradiction"}]}
+{"id": "quantities-10-paraphrase", "labels": []}
+{"id": "quantities-11-supported", "labels": []}
+{"id": "quantities-11-edited", "labels": [{"start": 4, "end": 10, "prob": 0.5723134279251099, "label": "contradiction"}, {"start": 11, "end": 62, "prob": 0.8367379903793335, "label": "contradiction"}]}
+{"id": "quantities-11-paraphrase", "labels": []}
+{"id": "quantities-12-supported", "labels": []}
+{"id": "quantities-12-edited", "labels": [{"start": 13, "end": 52, "prob": 0.6936661601066589, "label": "contradiction"}]}
+{"id": "quantities-12-paraphrase", "labels": []}
+{"id": "quantities-13-supported", "labels": []}
+{"id": "quantities-13-edited", "labels": [{"start": 4, "end": 52, "prob": 0.7732519507408142, "label": "contradiction"}]}
+{"id": "quantities-13-paraphrase", "labels": []}
+{"id": "quantities-14-supported", "labels": []}
+{"id": "quantities-14-edited", "labels": [{"start": 9, "end": 50, "prob": 0.732734508239306, "label": "contradiction"}]}
+{"id": "quantities-14-paraphrase", "labels": []}
+{"id": "quantities-15-supported", "labels": []}
+{"id": "quantities-15-edited", "labels": [{"start": 3, "end": 34, "prob": 0.745201097480182, "label": "contradiction"}]}
+{"id": "quantities-15-paraphrase", "labels": []}
+{"id": "quantities-16-supported", "labels": []}
+{"id": "quantities-16-edited", "labels": [{"start": 59, "end": 115, "prob": 0.8577444553375244, "label": "contradiction"}]}
+{"id": "quantities-16-paraphrase", "labels": []}
+{"id": "quantities-17-supported", "labels": []}
+{"id": "quantities-17-edited", "labels": [{"start": 4, "end": 57, "prob": 0.8080936670303345, "label": "contradiction"}]}
+{"id": "quantities-17-paraphrase", "labels": []}
+{"id": "quantities-18-supported", "labels": []}
+{"id": "quantities-18-edited", "labels": [{"start": 1, "end": 56, "prob": 0.8842639923095703, "label": "unsupported"}]}
+{"id": "quantities-18-paraphrase", "labels": []}
+{"id": "quantities-19-supported", "labels": []}
+{"id": "quantities-19-edited", "labels": [{"start": 7, "end": 49, "prob": 0.7391655325889588, "label": "contradiction"}]}
+{"id": "quantities-19-paraphrase", "labels": []}
+{"id": "quantities-20-supported", "labels": []}
+{"id": "quantities-20-edited", "labels": [{"start": 27, "end": 78, "prob": 0.7811545729637146, "label": "contradiction"}]}
+{"id": "quantities-20-paraphrase", "labels": []}
+{"id": "places-01-supported", "labels": []}
+{"id": "places-01-edited", "labels": [{"start": 46, "end": 67, "prob": 0.6827588081359863, "label": "contradiction"}]}
+{"id": "places-01-paraphrase", "labels": []}
+{"id": "places-02-supported", "labels": []}
+{"id": "places-02-edited", "labels": [{"start": 53, "end": 111, "prob": 0.8540224432945251, "label": "contradiction"}]}
+{"id": "places-02-paraphrase", "labels": []}
+{"id": "places-03-supported", "labels": []}
+{"id": "places-03-edited", "labels": [{"start": 19, "end": 52, "prob": 0.7092859745025635, "label": "contradiction"}]}
+{"id": "places-03-paraphrase", "labels": []}
+{"id": "places-04-supported", "labels": []}
+{"id": "places-04-edited", "labels": [{"start": 55, "end": 75, "prob": 0.6806435585021973, "label": "contradiction"}]}
+{"id": "places-04-paraphrase", "labels": []}
+{"id": "places-05-supported", "labels": []}
+{"id": "places-05-edited", "labels": [{"start": 30, "end": 55, "prob": 0.6276853084564209, "label": "contradiction"}]}
+{"id": "places-05-paraphrase", "labels": []}
+{"id": "places-06-supported", "labels": []}
+{"id": "places-06-edited", "labels": [{"start": 91, "end": 119, "prob": 0.8400977849960327, "label": "contradiction"}]}
+{"id": "places-06-paraphrase", "labels": []}
+{"id": "places-07-supported", "labels": []}
+{"id": "places-07-edited", "labels": [{"start": 12, "end": 32, "prob": 0.7098281383514404, "label": "contradiction"}]}
+{"id": "places-07-paraphrase", "labels": []}
+{"id": "places-08-supported", "labels": []}
+{"id": "places-08-edited", "labels": [{"start": 83, "end": 120, "prob": 0.799587070941925, "label": "contradiction"}]}
+{"id": "places-08-paraphrase", "labels": []}
+{"id": "places-09-supported", "labels": []}
+{"id": "places-09-edited", "labels": [{"start": 30, "end": 59, "prob": 0.6692469120025635, "label": "contradiction"}]}
+{"id": "places-09-paraphrase", "labels": []}
+{"id": "places-10-supported", "labels": []}
+{"id": "places-10-edited", "labels": [{"start": 72, "end": 114, "prob": 0.7824420928955078, "label": "contradiction"}]}
+{"id": "places-10-paraphrase", "labels": []}
+{"id": "places-11-supported", "labels": []}
+{"id": "places-11-edited", "labels": [{"start": 34, "end": 53, "prob": 0.6651456952095032, "label": "contradiction"}]}
+{"id": "places-11-paraphrase", "labels": []}
+{"id": "places-12-supported", "labels": []}
+{"id": "places-12-edited", "labels": [{"start": 91, "end": 118, "prob": 0.88890540599823, "label": "unsupported"}]}
+{"id": "places-12-paraphrase", "labels": []}
+{"id": "places-13-supported", "labels": []}
+{"id": "places-13-edited", "labels": [{"start": 38, "end": 93, "prob": 0.7955099940299988, "label": "contradiction"}]}
+{"id": "places-13-paraphrase", "labels": []}
+{"id": "places-14-supported", "labels": []}
+{"id": "places-14-edited", "labels": [{"start": 30, "end": 42, "prob": 0.7102310657501221, "label": "contradiction"}]}
+{"id": "places-14-paraphrase", "labels": []}
+{"id": "places-15-supported", "labels": []}
+{"id": "places-15-edited", "labels": [{"start": 67, "end": 123, "prob": 0.848543643951416, "label": "contradiction"}]}
+{"id": "places-15-paraphrase", "labels": []}
+{"id": "places-16-supported", "labels": []}
+{"id": "places-16-edited", "labels": [{"start": 71, "end": 104, "prob": 0.8738328814506531, "label": "unsupported"}]}
+{"id": "places-16-paraphrase", "labels": []}
+{"id": "places-17-supported", "labels": []}
+{"id": "places-17-edited", "labels": [{"start": 29, "end": 39, "prob": 0.4242805540561676, "label": "contradiction"}, {"start": 40, "end": 52, "prob": 0.7998097538948059, "label": "contradiction"}]}
+{"id": "places-17-paraphrase", "labels": []}
+{"id": "places-18-supported", "labels": []}
+{"id": "places-18-edited", "labels": [{"start": 84, "end": 111, "prob": 0.8796924948692322, "label": "unsupported"}]}
+{"id": "places-18-paraphrase", "labels": []}
+{"id": "places-19-supported", "labels": []}
+{"id": "places-19-edited", "labels": [{"start": 5, "end": 28, "prob": 0.7547808289527893, "label": "contradiction"}]}
+{"id": "places-19-paraphrase", "labels": []}
+{"id": "places-20-supported", "labels": []}
+{"id": "places-20-edited", "labels": [{"start": 68, "end": 104, "prob": 0.8159368634223938, "label": "contradiction"}]}
+{"id": "places-20-paraphrase", "labels": []}
+{"id": "people-01-supported", "labels": []}
+{"id": "people-01-edited", "labels": [{"start": 5, "end": 41, "prob": 0.7641424536705017, "label": "contradiction"}]}
+{"id": "people-01-paraphrase", "labels": []}
+{"id": "people-02-supported", "labels": []}
+{"id": "people-02-edited", "labels": [{"start": 76, "end": 117, "prob": 0.8529453277587891, "label": "contradiction"}]}
+{"id": "people-02-paraphrase", "labels": []}
+{"id": "people-03-supported", "labels": []}
+{"id": "people-03-edited", "labels": [{"start": 74, "end": 106, "prob": 0.8299605250358582, "label": "contradiction"}]}
+{"id": "people-03-paraphrase", "labels": []}
+{"id": "people-04-supported", "labels": []}
+{"id": "people-04-edited", "labels": [{"start": 45, "end": 58, "prob": 0.8258417844772339, "label": "contradiction"}]}
+{"id": "people-04-paraphrase", "labels": []}
+{"id": "people-05-supported", "labels": []}
+{"id": "people-05-edited", "labels": [{"start": 70, "end": 123, "prob": 0.7381716370582581, "label": "contradiction"}]}
+{"id": "people-05-paraphrase", "labels": []}
+{"id": "people-06-supported", "labels": []}
+{"id": "people-06-edited", "labels": [{"start": 74, "end": 112, "prob": 0.8386741280555725, "label": "contradiction"}]}
+{"id": "people-06-paraphrase", "labels": []}
+{"id": "people-07-supported", "labels": []}
+{"id": "people-07-edited", "labels": [{"start": 45, "end": 98, "prob": 0.8123500347137451, "label": "contradiction"}]}
+{"id": "people-07-paraphrase", "labels": []}
+{"id": "people-08-supported", "labels": []}
+{"id": "people-08-edited", "labels": [{"start": 18, "end": 52, "prob": 0.7387242913246155, "label": "contradiction"}]}
+{"id": "people-08-paraphrase", "labels": []}
+{"id": "people-09-supported", "labels": []}
+{"id": "people-09-edited", "labels": [{"start": 24, "end": 61, "prob": 0.6813080310821533, "label": "contradiction"}]}
+{"id": "people-09-paraphrase", "labels": []}
+{"id": "people-10-supported", "labels": []}
+{"id": "people-10-edited", "labels": [{"start": 71, "end": 114, "prob": 0.8284991979598999, "label": "contradiction"}]}
+{"id": "people-10-paraphrase", "labels": []}
+{"id": "people-11-supported", "labels": []}
+{"id": "people-11-edited", "labels": [{"start": 0, "end": 66, "prob": 0.696262538433075, "label": "contradiction"}]}
+{"id": "people-11-paraphrase", "labels": []}
+{"id": "people-12-supported", "labels": []}
+{"id": "people-12-edited", "labels": [{"start": 74, "end": 116, "prob": 0.8851984739303589, "label": "unsupported"}]}
+{"id": "people-12-paraphrase", "labels": []}
+{"id": "people-13-supported", "labels": []}
+{"id": "people-13-edited", "labels": [{"start": 62, "end": 111, "prob": 0.8366129994392395, "label": "contradiction"}]}
+{"id": "people-13-paraphrase", "labels": []}
+{"id": "people-14-supported", "labels": []}
+{"id": "people-14-edited", "labels": [{"start": 21, "end": 67, "prob": 0.7926129102706909, "label": "contradiction"}]}
+{"id": "people-14-paraphrase", "labels": []}
+{"id": "people-15-supported", "labels": []}
+{"id": "people-15-edited", "labels": [{"start": 74, "end": 107, "prob": 0.8504528999328613, "label": "contradiction"}]}
+{"id": "people-15-paraphrase", "labels": []}
+{"id": "people-16-supported", "labels": []}
+{"id": "people-16-edited", "labels": [{"start": 1, "end": 50, "prob": 0.8613005876541138, "label": "contradiction"}, {"start": 93, "end": 108, "prob": 0.6582698225975037, "label": "unsupported"}]}
+{"id": "people-16-paraphrase", "labels": []}
+{"id": "people-17-supported", "labels": []}
+{"id": "people-17-edited", "labels": [{"start": 58, "end": 109, "prob": 0.8751391172409058, "label": "contradiction"}]}
+{"id": "people-17-paraphrase", "labels": []}
+{"id": "people-18-supported", "labels": []}
+{"id": "people-18-edited", "labels": [{"start": 43, "end": 104, "prob": 0.8597499132156372, "label": "unsupported"}]}
+{"id": "people-18-paraphrase", "labels": []}
+{"id": "people-19-supported", "labels": []}
+{"id": "people-19-edited", "labels": [{"start": 87, "end": 113, "prob": 0.8158624172210693, "label": "contradiction"}]}
+{"id": "people-19-paraphrase", "labels": []}
+{"id": "people-20-supported", "labels": []}
+{"id": "people-20-edited", "labels": [{"start": 45, "end": 49, "prob": 0.4401484429836273, "label": "contradiction"}, {"start": 50, "end": 72, "prob": 0.8198471665382385, "label": "unsupported"}]}
+{"id": "people-20-paraphrase", "labels": []}
+{"id": "polarity-01-supported", "labels": []}
+{"id": "polarity-01-edited", "labels": [{"start": 15, "end": 71, "prob": 0.7323263883590698, "label": "contradiction"}]}
+{"id": "polarity-01-paraphrase", "labels": []}
+{"id": "polarity-02-supported", "labels": []}
+{"id": "polarity-02-edited", "labels": [{"start": 64, "end": 132, "prob": 0.8664824366569519, "label": "contradiction"}]}
+{"id": "polarity-02-paraphrase", "labels": []}
+{"id": "polarity-03-supported", "labels": []}
+{"id": "polarity-03-edited", "labels": [{"start": 9, "end": 40, "prob": 0.5846480131149292, "label": "contradiction"}, {"start": 42, "end": 67, "prob": 0.5956742167472839, "label": "contradiction"}]}
+{"id": "polarity-03-paraphrase", "labels": []}
+{"id": "polarity-04-supported", "labels": []}
+{"id": "polarity-04-edited", "labels": [{"start": 61, "end": 88, "prob": 0.7577909827232361, "label": "contradiction"}]}
+{"id": "polarity-04-paraphrase", "labels": []}
+{"id": "polarity-05-supported", "labels": []}
+{"id": "polarity-05-edited", "labels": [{"start": 13, "end": 55, "prob": 0.8090541362762451, "label": "contradiction"}]}
+{"id": "polarity-05-paraphrase", "labels": []}
+{"id": "polarity-06-supported", "labels": []}
+{"id": "polarity-06-edited", "labels": [{"start": 57, "end": 109, "prob": 0.8383181691169739, "label": "contradiction"}]}
+{"id": "polarity-06-paraphrase", "labels": []}
+{"id": "polarity-07-supported", "labels": []}
+{"id": "polarity-07-edited", "labels": [{"start": 70, "end": 115, "prob": 0.8677605986595154, "label": "contradiction"}]}
+{"id": "polarity-07-paraphrase", "labels": []}
+{"id": "polarity-08-supported", "labels": []}
+{"id": "polarity-08-edited", "labels": [{"start": 12, "end": 25, "prob": 0.6595249176025391, "label": "contradiction"}]}
+{"id": "polarity-08-paraphrase", "labels": []}
+{"id": "polarity-09-supported", "labels": [{"start": 79, "end": 110, "prob": 0.6471655964851379, "label": "unsupported"}]}
+{"id": "polarity-09-edited", "labels": [{"start": 52, "end": 110, "prob": 0.8576590418815613, "label": "contradiction"}]}
+{"id": "polarity-09-paraphrase", "labels": []}
+{"id": "polarity-10-supported", "labels": []}
+{"id": "polarity-10-edited", "labels": [{"start": 18, "end": 52, "prob": 0.4471312165260315, "label": "contradiction"}]}
+{"id": "polarity-10-paraphrase", "labels": []}
+{"id": "polarity-11-supported", "labels": []}
+{"id": "polarity-11-edited", "labels": [{"start": 68, "end": 113, "prob": 0.8471512794494629, "label": "contradiction"}]}
+{"id": "polarity-11-paraphrase", "labels": []}
+{"id": "polarity-12-supported", "labels": []}
+{"id": "polarity-12-edited", "labels": [{"start": 11, "end": 38, "prob": 0.7056402564048767, "label": "contradiction"}]}
+{"id": "polarity-12-paraphrase", "labels": []}
+{"id": "polarity-13-supported", "labels": []}
+{"id": "polarity-13-edited", "labels": [{"start": 80, "end": 116, "prob": 0.8752712607383728, "label": "unsupported"}]}
+{"id": "polarity-13-paraphrase", "labels": []}
+{"id": "polarity-14-supported", "labels": []}
+{"id": "polarity-14-edited", "labels": [{"start": 18, "end": 63, "prob": 0.7064937949180603, "label": "contradiction"}]}
+{"id": "polarity-14-paraphrase", "labels": []}
+{"id": "polarity-15-supported", "labels": []}
+{"id": "polarity-15-edited", "labels": [{"start": 24, "end": 58, "prob": 0.7807442545890808, "label": "contradiction"}]}
+{"id": "polarity-15-paraphrase", "labels": []}
+{"id": "polarity-16-supported", "labels": []}
+{"id": "polarity-16-edited", "labels": [{"start": 61, "end": 128, "prob": 0.7844656109809875, "label": "unsupported"}]}
+{"id": "polarity-16-paraphrase", "labels": []}
+{"id": "polarity-17-supported", "labels": []}
+{"id": "polarity-17-edited", "labels": [{"start": 7, "end": 57, "prob": 0.8060839176177979, "label": "contradiction"}]}
+{"id": "polarity-17-paraphrase", "labels": []}
+{"id": "polarity-18-supported", "labels": []}
+{"id": "polarity-18-edited", "labels": [{"start": 66, "end": 108, "prob": 0.8483743667602539, "label": "unsupported"}]}
+{"id": "polarity-18-paraphrase", "labels": []}
+{"id": "polarity-19-supported", "labels": []}
+{"id": "polarity-19-edited", "labels": [{"start": 2, "end": 51, "prob": 0.886890709400177, "label": "contradiction"}]}
+{"id": "polarity-19-paraphrase", "labels": []}
+{"id": "polarity-20-supported", "labels": []}
+{"id": "polarity-20-edited", "labels": [{"start": 91, "end": 119, "prob": 0.8553045392036438, "label": "contradiction"}]}
+{"id": "polarity-20-paraphrase", "labels": []}
