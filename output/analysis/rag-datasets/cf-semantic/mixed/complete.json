@@ -1,0 +1,14 @@
+{
+  "model": "mixed",
+  "name": "semantic",
+  "smoke": false,
+  "plan_sha256": "d1675f83375a4ad59251cbd03ce2fec714aeda0464f345e701db7c4e87fdb80c",
+  "sha256": "059755e288650c25ff0880e7876a8771869254eae96adb29f1cd6dd077732f24",
+  "n": 1212,
+  "longest": 883,
+  "tokens": 284928,
+  "seconds_this_session": 47.413420002907515,
+  "peak_gib": 22.533203125,
+  "flagged": 477,
+  "mean_gate": 0.36117712095173893
+}

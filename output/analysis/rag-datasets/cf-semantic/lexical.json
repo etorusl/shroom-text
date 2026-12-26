@@ -1,0 +1,904 @@
+{
+  "slices": {
+    "all": {
+      "n": 100,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 200,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 2,
+          "ties": 198,
+          "losses": 0,
+          "both": 1,
+          "score": 0.505
+        },
+        "words": {
+          "wins": 19,
+          "ties": 172,
+          "losses": 9,
+          "both": 9,
+          "score": 0.525
+        },
+        "a2": {
+          "wins": 9,
+          "ties": 182,
+          "losses": 9,
+          "both": 4,
+          "score": 0.5
+        },
+        "qa2": {
+          "wins": 8,
+          "ties": 184,
+          "losses": 8,
+          "both": 4,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 11,
+          "ties": 173,
+          "losses": 16,
+          "both": 4,
+          "score": 0.4875
+        },
+        "qa3": {
+          "wins": 26,
+          "ties": 149,
+          "losses": 25,
+          "both": 8,
+          "score": 0.5025
+        },
+        "base": {
+          "wins": 188,
+          "ties": 0,
+          "losses": 12,
+          "both": 89,
+          "score": 0.94
+        },
+        "mixed": {
+          "wins": 191,
+          "ties": 0,
+          "losses": 9,
+          "both": 93,
+          "score": 0.955
+        }
+      },
+      "tied": {
+        "pairs": 143,
+        "base": {
+          "wins": 131,
+          "flips": 29
+        },
+        "mixed": {
+          "wins": 134,
+          "flips": 88
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 244,
+              "retained": 243
+            },
+            "paraphrase": {
+              "total": 244,
+              "retained": 228
+            }
+          },
+          "auc": {
+            "value": 0.8861,
+            "interval95": [
+              0.8527243750000005,
+              0.9184262500000006
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 332,
+              "retained": 328
+            },
+            "paraphrase": {
+              "total": 332,
+              "retained": 306
+            }
+          },
+          "auc": {
+            "value": 0.938025,
+            "interval95": [
+              0.9180493750000006,
+              0.9571500000000006
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.051925,
+            "interval95": [
+              0.025922499999999998,
+              0.07895062500000002
+            ]
+          }
+        }
+      }
+    },
+    "numbers": {
+      "n": 25,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "words": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a2": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "qa2": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 1,
+          "ties": 49,
+          "losses": 0,
+          "both": 0,
+          "score": 0.51
+        },
+        "qa3": {
+          "wins": 2,
+          "ties": 48,
+          "losses": 0,
+          "both": 1,
+          "score": 0.52
+        },
+        "base": {
+          "wins": 42,
+          "ties": 0,
+          "losses": 8,
+          "both": 17,
+          "score": 0.84
+        },
+        "mixed": {
+          "wins": 42,
+          "ties": 0,
+          "losses": 8,
+          "both": 19,
+          "score": 0.84
+        }
+      },
+      "tied": {
+        "pairs": 48,
+        "base": {
+          "wins": 40,
+          "flips": 2
+        },
+        "mixed": {
+          "wins": 40,
+          "flips": 21
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 52,
+              "retained": 52
+            },
+            "paraphrase": {
+              "total": 52,
+              "retained": 49
+            }
+          },
+          "auc": {
+            "value": 0.7268,
+            "interval95": [
+              0.6467900000000001,
+              0.8152000000000001
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 71,
+              "retained": 69
+            },
+            "paraphrase": {
+              "total": 71,
+              "retained": 61
+            }
+          },
+          "auc": {
+            "value": 0.7572,
+            "interval95": [
+              0.6656000000000001,
+              0.8464100000000001
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0304,
+            "interval95": [
+              -0.01440000000000001,
+              0.0728
+            ]
+          }
+        }
+      }
+    },
+    "timeline": {
+      "n": 25,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 2,
+          "ties": 48,
+          "losses": 0,
+          "both": 1,
+          "score": 0.52
+        },
+        "words": {
+          "wins": 11,
+          "ties": 37,
+          "losses": 2,
+          "both": 5,
+          "score": 0.59
+        },
+        "a2": {
+          "wins": 2,
+          "ties": 48,
+          "losses": 0,
+          "both": 1,
+          "score": 0.52
+        },
+        "qa2": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 3,
+          "ties": 41,
+          "losses": 6,
+          "both": 1,
+          "score": 0.47
+        },
+        "qa3": {
+          "wins": 10,
+          "ties": 36,
+          "losses": 4,
+          "both": 5,
+          "score": 0.56
+        },
+        "base": {
+          "wins": 46,
+          "ties": 0,
+          "losses": 4,
+          "both": 22,
+          "score": 0.92
+        },
+        "mixed": {
+          "wins": 49,
+          "ties": 0,
+          "losses": 1,
+          "both": 24,
+          "score": 0.98
+        }
+      },
+      "tied": {
+        "pairs": 35,
+        "base": {
+          "wins": 31,
+          "flips": 2
+        },
+        "mixed": {
+          "wins": 34,
+          "flips": 15
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 54,
+              "retained": 54
+            },
+            "paraphrase": {
+              "total": 54,
+              "retained": 53
+            }
+          },
+          "auc": {
+            "value": 0.8128,
+            "interval95": [
+              0.7252000000000001,
+              0.8967999999999999
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 73,
+              "retained": 73
+            },
+            "paraphrase": {
+              "total": 73,
+              "retained": 62
+            }
+          },
+          "auc": {
+            "value": 0.9064,
+            "interval95": [
+              0.8368,
+              0.9648000000000002
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0936,
+            "interval95": [
+              0.0416,
+              0.15200000000000002
+            ]
+          }
+        }
+      }
+    },
+    "roles": {
+      "n": 25,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "words": {
+          "wins": 8,
+          "ties": 35,
+          "losses": 7,
+          "both": 4,
+          "score": 0.51
+        },
+        "a2": {
+          "wins": 7,
+          "ties": 34,
+          "losses": 9,
+          "both": 3,
+          "score": 0.48
+        },
+        "qa2": {
+          "wins": 8,
+          "ties": 34,
+          "losses": 8,
+          "both": 4,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 7,
+          "ties": 34,
+          "losses": 9,
+          "both": 3,
+          "score": 0.48
+        },
+        "qa3": {
+          "wins": 7,
+          "ties": 29,
+          "losses": 14,
+          "both": 2,
+          "score": 0.43
+        },
+        "base": {
+          "wins": 50,
+          "ties": 0,
+          "losses": 0,
+          "both": 25,
+          "score": 1.0
+        },
+        "mixed": {
+          "wins": 50,
+          "ties": 0,
+          "losses": 0,
+          "both": 25,
+          "score": 1.0
+        }
+      },
+      "tied": {
+        "pairs": 24,
+        "base": {
+          "wins": 24,
+          "flips": 13
+        },
+        "mixed": {
+          "wins": 24,
+          "flips": 21
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 70,
+              "retained": 70
+            },
+            "paraphrase": {
+              "total": 70,
+              "retained": 61
+            }
+          },
+          "auc": {
+            "value": 0.9644,
+            "interval95": [
+              0.9256,
+              0.9932000000000002
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 94,
+              "retained": 93
+            },
+            "paraphrase": {
+              "total": 94,
+              "retained": 90
+            }
+          },
+          "auc": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999998,
+              1.0000000000000002
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0356,
+            "interval95": [
+              0.0068,
+              0.0744
+            ]
+          }
+        }
+      }
+    },
+    "links": {
+      "n": 25,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "words": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a2": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "qa2": {
+          "wins": 0,
+          "ties": 50,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 0,
+          "ties": 49,
+          "losses": 1,
+          "both": 0,
+          "score": 0.49
+        },
+        "qa3": {
+          "wins": 7,
+          "ties": 36,
+          "losses": 7,
+          "both": 0,
+          "score": 0.5
+        },
+        "base": {
+          "wins": 50,
+          "ties": 0,
+          "losses": 0,
+          "both": 25,
+          "score": 1.0
+        },
+        "mixed": {
+          "wins": 50,
+          "ties": 0,
+          "losses": 0,
+          "both": 25,
+          "score": 1.0
+        }
+      },
+      "tied": {
+        "pairs": 36,
+        "base": {
+          "wins": 36,
+          "flips": 12
+        },
+        "mixed": {
+          "wins": 36,
+          "flips": 31
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 68,
+              "retained": 67
+            },
+            "paraphrase": {
+              "total": 68,
+              "retained": 65
+            }
+          },
+          "auc": {
+            "value": 0.9636,
+            "interval95": [
+              0.9160000000000001,
+              0.9996
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 94,
+              "retained": 93
+            },
+            "paraphrase": {
+              "total": 94,
+              "retained": 93
+            }
+          },
+          "auc": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999998,
+              1.0000000000000002
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0364,
+            "interval95": [
+              0.0004,
+              0.084
+            ]
+          }
+        }
+      }
+    },
+    "real": {
+      "n": 50,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 100,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 2,
+          "ties": 98,
+          "losses": 0,
+          "both": 1,
+          "score": 0.51
+        },
+        "words": {
+          "wins": 11,
+          "ties": 87,
+          "losses": 2,
+          "both": 5,
+          "score": 0.545
+        },
+        "a2": {
+          "wins": 2,
+          "ties": 98,
+          "losses": 0,
+          "both": 1,
+          "score": 0.51
+        },
+        "qa2": {
+          "wins": 0,
+          "ties": 100,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 4,
+          "ties": 90,
+          "losses": 6,
+          "both": 1,
+          "score": 0.49
+        },
+        "qa3": {
+          "wins": 12,
+          "ties": 84,
+          "losses": 4,
+          "both": 6,
+          "score": 0.54
+        },
+        "base": {
+          "wins": 88,
+          "ties": 0,
+          "losses": 12,
+          "both": 39,
+          "score": 0.88
+        },
+        "mixed": {
+          "wins": 91,
+          "ties": 0,
+          "losses": 9,
+          "both": 43,
+          "score": 0.91
+        }
+      },
+      "tied": {
+        "pairs": 83,
+        "base": {
+          "wins": 71,
+          "flips": 4
+        },
+        "mixed": {
+          "wins": 74,
+          "flips": 36
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 106,
+              "retained": 106
+            },
+            "paraphrase": {
+              "total": 106,
+              "retained": 102
+            }
+          },
+          "auc": {
+            "value": 0.7672,
+            "interval95": [
+              0.7061975000000001,
+              0.8294000000000002
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 144,
+              "retained": 142
+            },
+            "paraphrase": {
+              "total": 144,
+              "retained": 123
+            }
+          },
+          "auc": {
+            "value": 0.816,
+            "interval95": [
+              0.7585975000000001,
+              0.8708025000000004
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0488,
+            "interval95": [
+              0.0075999999999999965,
+              0.08830249999999998
+            ]
+          }
+        }
+      }
+    },
+    "synthetic": {
+      "n": 50,
+      "ranks": {
+        "bag": {
+          "wins": 0,
+          "ties": 100,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "phrase": {
+          "wins": 0,
+          "ties": 100,
+          "losses": 0,
+          "both": 0,
+          "score": 0.5
+        },
+        "words": {
+          "wins": 8,
+          "ties": 85,
+          "losses": 7,
+          "both": 4,
+          "score": 0.505
+        },
+        "a2": {
+          "wins": 7,
+          "ties": 84,
+          "losses": 9,
+          "both": 3,
+          "score": 0.49
+        },
+        "qa2": {
+          "wins": 8,
+          "ties": 84,
+          "losses": 8,
+          "both": 4,
+          "score": 0.5
+        },
+        "a3": {
+          "wins": 7,
+          "ties": 83,
+          "losses": 10,
+          "both": 3,
+          "score": 0.485
+        },
+        "qa3": {
+          "wins": 14,
+          "ties": 65,
+          "losses": 21,
+          "both": 2,
+          "score": 0.465
+        },
+        "base": {
+          "wins": 100,
+          "ties": 0,
+          "losses": 0,
+          "both": 50,
+          "score": 1.0
+        },
+        "mixed": {
+          "wins": 100,
+          "ties": 0,
+          "losses": 0,
+          "both": 50,
+          "score": 1.0
+        }
+      },
+      "tied": {
+        "pairs": 60,
+        "base": {
+          "wins": 60,
+          "flips": 25
+        },
+        "mixed": {
+          "wins": 60,
+          "flips": 52
+        }
+      },
+      "diagnostics": {
+        "base": {
+          "retention": {
+            "neutral": {
+              "total": 138,
+              "retained": 137
+            },
+            "paraphrase": {
+              "total": 138,
+              "retained": 126
+            }
+          },
+          "auc": {
+            "value": 0.9611,
+            "interval95": [
+              0.9300000000000003,
+              0.9870000000000003
+            ]
+          }
+        },
+        "mixed": {
+          "retention": {
+            "neutral": {
+              "total": 188,
+              "retained": 186
+            },
+            "paraphrase": {
+              "total": 188,
+              "retained": 183
+            }
+          },
+          "auc": {
+            "value": 0.9995,
+            "interval95": [
+              0.9980000000000001,
+              1.0000000000000004
+            ]
+          }
+        },
+        "delta": {
+          "auc": {
+            "value": 0.0384,
+            "interval95": [
+              0.012800000000000002,
+              0.0691
+            ]
+          }
+        }
+      }
+    }
+  },
+  "draws": 10000,
+  "seed": 13,
+  "plan_sha256": "d1675f83375a4ad59251cbd03ce2fec714aeda0464f345e701db7c4e87fdb80c",
+  "csv_sha256": "41c7774091fa0a0de5879dd7cd26d68c763692bf50219ec32bfd4cc2777d6d94"
+}

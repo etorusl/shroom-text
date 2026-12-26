@@ -1,0 +1,1212 @@
+{"id": "links-11:5:0", "g": 0.732471764087677, "topk": 0.7589288751284281, "tokens": 107, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-05:1:0", "g": 0.3327632546424866, "topk": 0.461444616317749, "tokens": 297, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-13:1:1", "g": 0.013862429186701775, "topk": 0.00602214861040314, "tokens": 117, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-17:2:0", "g": 0.4021797776222229, "topk": 0.5464068452517191, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-21:0:1", "g": 0.037900589406490326, "topk": 0.032353888576229416, "tokens": 334, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-06:5:1", "g": 0.3032154440879822, "topk": 0.45666390657424927, "tokens": 482, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "links-04:0:1", "g": 0.5712898969650269, "topk": 0.6230531930923462, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-08:5:0", "g": 0.4006679952144623, "topk": 0.5103370149930319, "tokens": 117, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-05:5:1", "g": 0.015556779690086842, "topk": 0.008386500955869755, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "numbers-20:2:1", "g": 0.5934508442878723, "topk": 0.679405927658081, "tokens": 186, "context_tokens": 134, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "links-11:3:1", "g": 0.022986343130469322, "topk": 0.0138342110440135, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-07:2:0", "g": 0.02551378682255745, "topk": 0.021980344628294308, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-13:0:1", "g": 0.4778239130973816, "topk": 0.5811854203542074, "tokens": 268, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "roles-17:0:0", "g": 0.014707964845001698, "topk": 0.008249488969643911, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "numbers-12:2:1", "g": 0.660158097743988, "topk": 0.7128535310427347, "tokens": 534, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-14:4:0", "g": 0.012247330509126186, "topk": 0.0046204061557849245, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "links-14:2:0", "g": 0.011167227290570736, "topk": 0.004090568671623866, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-06:1:1", "g": 0.032747235149145126, "topk": 0.03451470285654068, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "numbers-03:4:0", "g": 0.031000923365354538, "topk": 0.041215540220340095, "tokens": 364, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "timeline-01:4:1", "g": 0.7409943342208862, "topk": 0.7158159812291464, "tokens": 532, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-25:4:1", "g": 0.3268713057041168, "topk": 0.34922678271929425, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-13:1:1", "g": 0.11352840065956116, "topk": 0.22165604929129282, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "timeline-08:1:1", "g": 0.06578446924686432, "topk": 0.09978223592042923, "tokens": 406, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-16:3:0", "g": 0.8094127178192139, "topk": 0.801404595375061, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-02:0:0", "g": 0.07164060324430466, "topk": 0.1055246318380038, "tokens": 278, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "roles-06:1:0", "g": 0.4179554879665375, "topk": 0.5348182717959086, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "links-10:0:1", "g": 0.9248965978622437, "topk": 0.8179799119631449, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-17:5:0", "g": 0.6381243467330933, "topk": 0.6726798415184021, "tokens": 322, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-16:4:0", "g": 0.4615001976490021, "topk": 0.5916545391082764, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-14:5:0", "g": 0.7537052035331726, "topk": 0.7797964215278625, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-18:5:0", "g": 0.6910126805305481, "topk": 0.7185755769411722, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "links-02:0:1", "g": 0.9626777172088623, "topk": 0.8875755071640015, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-07:2:1", "g": 0.4972808063030243, "topk": 0.6139806906382242, "tokens": 297, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "roles-13:4:1", "g": 0.7146433591842651, "topk": 0.7452155550320944, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-24:2:0", "g": 0.021746238693594933, "topk": 0.009774445866545042, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-10:2:1", "g": 0.7464949488639832, "topk": 0.7406056125958761, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-14:1:1", "g": 0.5213525295257568, "topk": 0.6238783399264017, "tokens": 417, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-18:3:0", "g": 0.9880450367927551, "topk": 0.9212825695673624, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-11:3:0", "g": 0.9321512579917908, "topk": 0.8658345937728882, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "timeline-24:3:0", "g": 0.2585541903972626, "topk": 0.41181496779123944, "tokens": 224, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "numbers-15:3:1", "g": 0.05129428207874298, "topk": 0.05933204169074694, "tokens": 285, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-12:5:1", "g": 0.01603708416223526, "topk": 0.006535848292211692, "tokens": 131, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "links-11:4:0", "g": 0.018383942544460297, "topk": 0.008171274016300837, "tokens": 107, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-02:4:1", "g": 0.6703368425369263, "topk": 0.6994269092877706, "tokens": 274, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-02:1:0", "g": 0.7605424523353577, "topk": 0.7741408944129944, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-14:1:1", "g": 0.016952166333794594, "topk": 0.0075880312360823154, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "numbers-07:2:0", "g": 0.12206120043992996, "topk": 0.19518563648064932, "tokens": 291, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "numbers-12:3:1", "g": 0.6718902587890625, "topk": 0.7167935967445374, "tokens": 534, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-18:4:1", "g": 0.7510350346565247, "topk": 0.7541646758715311, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-17:4:0", "g": 0.18959105014801025, "topk": 0.2737143139044444, "tokens": 322, "context_tokens": 287, "truncated": false, "labels": []}
+{"id": "links-02:0:0", "g": 0.021207233890891075, "topk": 0.01673724874854088, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "links-03:0:0", "g": 0.03946900740265846, "topk": 0.05343108996748924, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "timeline-22:0:0", "g": 0.036507539451122284, "topk": 0.03413949782649676, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-15:1:1", "g": 0.060031458735466, "topk": 0.07673469930887222, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "timeline-17:1:0", "g": 0.46465757489204407, "topk": 0.5904017885526022, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-23:4:0", "g": 0.027786334976553917, "topk": 0.019391826664408047, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-23:1:1", "g": 0.026529915630817413, "topk": 0.018337263415257137, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-05:4:0", "g": 0.011882880702614784, "topk": 0.004584532774363955, "tokens": 123, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-24:4:1", "g": 0.6982285976409912, "topk": 0.7035901745160421, "tokens": 119, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-18:2:0", "g": 0.019812338054180145, "topk": 0.010990846902132034, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-19:3:0", "g": 0.6865756511688232, "topk": 0.6293042500813802, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-14:0:0", "g": 0.023105358704924583, "topk": 0.011742266826331615, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-16:1:1", "g": 0.02447880618274212, "topk": 0.016012439193824928, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "numbers-20:1:0", "g": 0.04075571894645691, "topk": 0.0473430852095286, "tokens": 185, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "links-08:2:0", "g": 0.01430367212742567, "topk": 0.005487700458616018, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "links-24:2:1", "g": 0.9963942170143127, "topk": 0.9336456457773844, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-23:4:1", "g": 0.8030436038970947, "topk": 0.7922645211219788, "tokens": 291, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "timeline-03:3:0", "g": 0.5027124285697937, "topk": 0.5837716460227966, "tokens": 348, "context_tokens": 298, "truncated": false, "labels": [{"start": 0, "end": 28}]}
+{"id": "timeline-10:5:0", "g": 0.556122899055481, "topk": 0.598173975944519, "tokens": 267, "context_tokens": 213, "truncated": false, "labels": [{"start": 0, "end": 29}]}
+{"id": "numbers-09:1:0", "g": 0.7924535870552063, "topk": 0.7900892297426859, "tokens": 323, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-15:4:1", "g": 0.5669594407081604, "topk": 0.653107206026713, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-08:4:0", "g": 0.031122665852308273, "topk": 0.02785417747994264, "tokens": 391, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "timeline-18:5:1", "g": 0.013541125692427158, "topk": 0.004097687468553583, "tokens": 883, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "numbers-11:4:1", "g": 0.5389531254768372, "topk": 0.6321202715237936, "tokens": 404, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-04:5:1", "g": 0.03321683779358864, "topk": 0.036335498094558716, "tokens": 162, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "timeline-23:1:0", "g": 0.5935847759246826, "topk": 0.6598671476046244, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 22}]}
+{"id": "numbers-11:0:1", "g": 0.44406870007514954, "topk": 0.5395520925521851, "tokens": 403, "context_tokens": 366, "truncated": false, "labels": []}
+{"id": "links-08:4:1", "g": 0.8155628442764282, "topk": 0.8119242588678995, "tokens": 105, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-16:5:0", "g": 0.5842957496643066, "topk": 0.6651779413223267, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-13:1:1", "g": 0.01586407981812954, "topk": 0.0061490934652586775, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-10:1:0", "g": 0.7497084736824036, "topk": 0.7560010155042013, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-24:3:1", "g": 0.01860211417078972, "topk": 0.00771959808965524, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "timeline-05:2:0", "g": 0.0633956789970398, "topk": 0.0878566453854243, "tokens": 297, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-19:1:0", "g": 0.719146728515625, "topk": 0.7366552352905273, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-03:3:1", "g": 0.014076955616474152, "topk": 0.0064486802245179815, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-08:4:0", "g": 0.5864915251731873, "topk": 0.6677468220392863, "tokens": 288, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-22:2:1", "g": 0.789240300655365, "topk": 0.8109519879023234, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-11:2:0", "g": 0.6763297915458679, "topk": 0.7256872057914734, "tokens": 405, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-08:2:1", "g": 0.4932481348514557, "topk": 0.5586708386739095, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-23:1:0", "g": 0.784397542476654, "topk": 0.787136177221934, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-13:2:0", "g": 0.05630790814757347, "topk": 0.05910278484225273, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "links-11:4:1", "g": 0.7199407815933228, "topk": 0.7455070416132609, "tokens": 107, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-01:1:1", "g": 0.01883477345108986, "topk": 0.010361666170259317, "tokens": 121, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "roles-25:3:1", "g": 0.01683809980750084, "topk": 0.01212762575596571, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-14:0:0", "g": 0.011624636128544807, "topk": 0.00423350790515542, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-25:5:1", "g": 0.053544215857982635, "topk": 0.07816506425539653, "tokens": 545, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "timeline-19:5:1", "g": 0.019009791314601898, "topk": 0.007921810106684765, "tokens": 141, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "numbers-10:4:1", "g": 0.3154541254043579, "topk": 0.4694711168607076, "tokens": 252, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-06:2:0", "g": 0.460394948720932, "topk": 0.6005670626958212, "tokens": 480, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "numbers-21:3:1", "g": 0.5492060780525208, "topk": 0.6140048106511434, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "numbers-18:1:1", "g": 0.593292772769928, "topk": 0.6364540656407675, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-13:1:0", "g": 0.5694562792778015, "topk": 0.6326984365781149, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-10:1:0", "g": 0.9960947632789612, "topk": 0.9277059038480123, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-22:5:1", "g": 0.035859037190675735, "topk": 0.02658321087559064, "tokens": 296, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-23:5:1", "g": 0.060851648449897766, "topk": 0.08380545924107234, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-03:3:1", "g": 0.12437724322080612, "topk": 0.196793461839358, "tokens": 350, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "roles-19:5:0", "g": 0.7418765425682068, "topk": 0.744222899278005, "tokens": 112, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-05:4:0", "g": 0.0161172803491354, "topk": 0.007949136042346558, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "links-25:0:1", "g": 0.9624490737915039, "topk": 0.8934287031491598, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-21:5:1", "g": 0.6137019395828247, "topk": 0.6543425917625427, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-04:1:0", "g": 0.3996151387691498, "topk": 0.5417261918385824, "tokens": 172, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "timeline-10:4:0", "g": 0.39987635612487793, "topk": 0.506094733874003, "tokens": 267, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "roles-22:5:1", "g": 0.021193910390138626, "topk": 0.008796320917705694, "tokens": 108, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-20:0:0", "g": 0.03395471349358559, "topk": 0.030212755004564922, "tokens": 185, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "roles-04:4:1", "g": 0.5192496180534363, "topk": 0.6020855903625488, "tokens": 118, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-21:4:0", "g": 0.021849432960152626, "topk": 0.020180814589063328, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-25:1:0", "g": 0.2438013106584549, "topk": 0.3765362799167633, "tokens": 526, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "links-02:2:1", "g": 0.9576776623725891, "topk": 0.8836712042490641, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-09:5:0", "g": 0.07571381330490112, "topk": 0.12586379299561182, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-09:2:1", "g": 0.5095832943916321, "topk": 0.5096628566582998, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": [{"start": 0, "end": 3}]}
+{"id": "links-24:1:0", "g": 0.9280852675437927, "topk": 0.8809248010317484, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-09:0:1", "g": 0.5181953310966492, "topk": 0.5168346166610718, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": [{"start": 0, "end": 3}]}
+{"id": "timeline-05:3:1", "g": 0.2694779634475708, "topk": 0.402607540289561, "tokens": 303, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "numbers-20:3:1", "g": 0.05134597048163414, "topk": 0.08889196316401164, "tokens": 186, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "links-15:1:1", "g": 0.018832486122846603, "topk": 0.017116912951072056, "tokens": 138, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "links-08:5:0", "g": 0.7800661325454712, "topk": 0.7845610976219177, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "links-25:4:1", "g": 0.730144739151001, "topk": 0.7553773919741312, "tokens": 133, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-20:5:0", "g": 0.6989296078681946, "topk": 0.7221562266349792, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-10:2:1", "g": 0.9553694128990173, "topk": 0.8362017273902893, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-21:5:0", "g": 0.3289436995983124, "topk": 0.4136776030063629, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-19:4:1", "g": 0.7618213295936584, "topk": 0.7536176244417826, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-14:4:0", "g": 0.01449069008231163, "topk": 0.005901559566458066, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-19:1:1", "g": 0.014421538449823856, "topk": 0.005765789343665044, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-06:0:1", "g": 0.6353989839553833, "topk": 0.6787373224894205, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-01:2:1", "g": 0.6658062934875488, "topk": 0.6749694148699442, "tokens": 121, "context_tokens": 88, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "roles-02:1:1", "g": 0.02834227867424488, "topk": 0.022095931073029835, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-23:4:1", "g": 0.7836593389511108, "topk": 0.7901256283124288, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-09:3:1", "g": 0.010149464942514896, "topk": 0.004940401607503493, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-25:4:1", "g": 0.07318869978189468, "topk": 0.12379459043343861, "tokens": 545, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "numbers-10:2:1", "g": 0.4810355603694916, "topk": 0.586209217707316, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "timeline-18:1:1", "g": 0.012258699163794518, "topk": 0.0036368311072389283, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "links-13:5:1", "g": 0.014984594658017159, "topk": 0.006034524645656347, "tokens": 116, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "timeline-19:5:0", "g": 0.8175672888755798, "topk": 0.7862598101298014, "tokens": 143, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-19:3:1", "g": 0.2586093246936798, "topk": 0.31837766369183856, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": []}
+{"id": "numbers-23:4:0", "g": 0.9297049641609192, "topk": 0.8635604381561279, "tokens": 291, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-11:1:0", "g": 0.6922258138656616, "topk": 0.6920306285222372, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-17:5:1", "g": 0.7525851726531982, "topk": 0.7581132849057516, "tokens": 322, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-13:5:0", "g": 0.1509809046983719, "topk": 0.1887627492348353, "tokens": 266, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "demo-3144:1:0", "g": 0.7734307050704956, "topk": 0.7803112665812174, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-20:3:1", "g": 0.20130762457847595, "topk": 0.2808693548043569, "tokens": 383, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "roles-12:2:1", "g": 0.8023825883865356, "topk": 0.7968764503796896, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-16:5:1", "g": 0.4357493817806244, "topk": 0.547042449315389, "tokens": 370, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-16:0:1", "g": 0.6634260416030884, "topk": 0.7013091643651327, "tokens": 114, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "roles-18:1:0", "g": 0.5285326242446899, "topk": 0.6338700453440348, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-08:1:0", "g": 0.4260774254798889, "topk": 0.5487551093101501, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "timeline-07:1:0", "g": 0.5597135424613953, "topk": 0.6311814188957214, "tokens": 264, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-22:3:1", "g": 0.022943947464227676, "topk": 0.010389220279951891, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-03:3:0", "g": 0.07079668343067169, "topk": 0.1041585902372996, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "roles-03:2:1", "g": 0.911043107509613, "topk": 0.8643523852030436, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-12:1:0", "g": 0.09959526360034943, "topk": 0.15031462907791138, "tokens": 536, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "numbers-10:1:0", "g": 0.5043483972549438, "topk": 0.6032663981119791, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-05:2:0", "g": 0.00997628178447485, "topk": 0.004227807434896628, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-18:1:0", "g": 0.991293728351593, "topk": 0.9256584445635477, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-21:1:1", "g": 0.011814923956990242, "topk": 0.003713986293102304, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-07:4:0", "g": 0.0229825247079134, "topk": 0.017219288585086662, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-25:3:0", "g": 0.9208256006240845, "topk": 0.8590674002965292, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-06:1:1", "g": 0.13649117946624756, "topk": 0.22053196032842, "tokens": 378, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "roles-01:3:0", "g": 0.6024941802024841, "topk": 0.6616606712341309, "tokens": 114, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-23:4:0", "g": 0.6636196970939636, "topk": 0.731672485669454, "tokens": 550, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 22}]}
+{"id": "roles-22:3:0", "g": 0.8621721863746643, "topk": 0.8128490249315897, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-22:0:0", "g": 0.515408456325531, "topk": 0.5746790965398153, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-07:1:1", "g": 0.112628273665905, "topk": 0.19122744599978128, "tokens": 266, "context_tokens": 217, "truncated": false, "labels": []}
+{"id": "roles-06:4:1", "g": 0.6029064059257507, "topk": 0.6566275755564371, "tokens": 121, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-21:1:0", "g": 0.030340485274791718, "topk": 0.03411772971351942, "tokens": 332, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "roles-07:3:0", "g": 0.9025203585624695, "topk": 0.8595697085062662, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-18:0:1", "g": 0.6817951202392578, "topk": 0.6955605546633402, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-06:5:1", "g": 0.08431436121463776, "topk": 0.1471786250670751, "tokens": 376, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "timeline-02:3:1", "g": 0.02004920318722725, "topk": 0.007898660066227118, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "timeline-15:3:1", "g": 0.0645286962389946, "topk": 0.08448614676793416, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "links-13:5:0", "g": 0.8725290894508362, "topk": 0.8296112020810446, "tokens": 116, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-11:5:1", "g": 0.017811361700296402, "topk": 0.007784921210259199, "tokens": 107, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-10:0:0", "g": 0.0176834836602211, "topk": 0.011525449032584826, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "links-08:0:1", "g": 0.7404438853263855, "topk": 0.7662959893544515, "tokens": 108, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-24:4:0", "g": 0.8508704900741577, "topk": 0.8304669658342997, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "links-12:1:1", "g": 0.01711242087185383, "topk": 0.007064878319700559, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "links-23:2:0", "g": 0.026478677988052368, "topk": 0.017134421194593113, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-22:1:1", "g": 0.5252036452293396, "topk": 0.6151883204778036, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-08:4:0", "g": 0.014300204813480377, "topk": 0.007072830107063055, "tokens": 117, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "timeline-02:3:0", "g": 0.0284115020185709, "topk": 0.020681530858079594, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "timeline-01:1:0", "g": 0.958331823348999, "topk": 0.8956659038861593, "tokens": 538, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 26}]}
+{"id": "roles-14:0:1", "g": 0.771537184715271, "topk": 0.7693372170130411, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-07:1:1", "g": 0.2220793515443802, "topk": 0.35525862375895184, "tokens": 297, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "roles-11:0:1", "g": 0.6060211658477783, "topk": 0.6601098974545797, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-14:5:0", "g": 0.7793080806732178, "topk": 0.7806841532389323, "tokens": 413, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-17:0:1", "g": 0.8442403674125671, "topk": 0.8131903608640035, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-11:2:1", "g": 0.6024844646453857, "topk": 0.6242251793543497, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-06:3:1", "g": 0.014179296791553497, "topk": 0.011889645208915075, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "numbers-17:1:0", "g": 0.7307644486427307, "topk": 0.7394226590792338, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-22:0:0", "g": 0.0958574041724205, "topk": 0.14763679107030234, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-07:4:0", "g": 0.04913504049181938, "topk": 0.05390835553407669, "tokens": 293, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "timeline-13:2:0", "g": 0.10331574827432632, "topk": 0.1492664118607839, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "timeline-10:0:0", "g": 0.219222754240036, "topk": 0.3508172829945882, "tokens": 266, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "timeline-22:4:1", "g": 0.8228359818458557, "topk": 0.8277132908503214, "tokens": 296, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-04:5:0", "g": 0.594541072845459, "topk": 0.6533410549163818, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-02:1:0", "g": 0.9681686162948608, "topk": 0.8803538282712301, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-16:2:1", "g": 0.6895396113395691, "topk": 0.7275935610135397, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "links-17:2:0", "g": 0.03519393876194954, "topk": 0.04365842044353485, "tokens": 134, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "timeline-09:4:0", "g": 0.011951115913689137, "topk": 0.0033920646334687867, "tokens": 338, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "roles-19:0:0", "g": 0.01639711670577526, "topk": 0.007865025972326597, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-09:4:0", "g": 0.012833544053137302, "topk": 0.005443321696172158, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-08:1:1", "g": 0.019631225615739822, "topk": 0.00814856681972742, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "timeline-04:0:1", "g": 0.23935672640800476, "topk": 0.39920292297999066, "tokens": 166, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "links-10:2:0", "g": 0.01423904113471508, "topk": 0.006440450282146533, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-24:1:0", "g": 0.7464305758476257, "topk": 0.7484553456306458, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-08:4:1", "g": 0.3706231713294983, "topk": 0.44544724623362225, "tokens": 117, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "numbers-23:3:1", "g": 0.5104249119758606, "topk": 0.5555676221847534, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "links-12:3:0", "g": 0.5943777561187744, "topk": 0.6543720960617065, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "demo-3144:5:1", "g": 0.13851973414421082, "topk": 0.23917152484258017, "tokens": 524, "context_tokens": 484, "truncated": false, "labels": []}
+{"id": "timeline-03:1:0", "g": 0.510648250579834, "topk": 0.5891429583231608, "tokens": 348, "context_tokens": 298, "truncated": false, "labels": [{"start": 0, "end": 28}]}
+{"id": "roles-10:2:0", "g": 0.01166612096130848, "topk": 0.004535065731033683, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-10:5:1", "g": 0.009969205595552921, "topk": 0.003960668885459502, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-20:0:0", "g": 0.3701316714286804, "topk": 0.48484445611635846, "tokens": 387, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "timeline-17:2:1", "g": 0.20001347362995148, "topk": 0.3162451485792796, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-12:5:1", "g": 0.024181127548217773, "topk": 0.013855540504058203, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "timeline-03:0:1", "g": 0.24129901826381683, "topk": 0.3970722158749898, "tokens": 350, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "roles-06:3:0", "g": 0.40939345955848694, "topk": 0.5288979609807333, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-16:4:0", "g": 0.014812959358096123, "topk": 0.007109884327898423, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "numbers-19:2:1", "g": 0.6898639798164368, "topk": 0.6908931533495585, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-09:4:1", "g": 0.015905123203992844, "topk": 0.006912483523289363, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-20:3:0", "g": 0.6686354279518127, "topk": 0.710555891195933, "tokens": 387, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 21}]}
+{"id": "links-25:5:0", "g": 0.8302714824676514, "topk": 0.8043847680091858, "tokens": 133, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-09:4:0", "g": 0.4358351528644562, "topk": 0.5520819624265035, "tokens": 327, "context_tokens": 284, "truncated": false, "labels": []}
+{"id": "links-16:1:0", "g": 0.683851957321167, "topk": 0.710725744565328, "tokens": 113, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-09:4:0", "g": 0.01715652272105217, "topk": 0.006927578554799159, "tokens": 118, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-12:4:0", "g": 0.023650463670492172, "topk": 0.01841661458214124, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-07:5:0", "g": 0.6077446341514587, "topk": 0.665616512298584, "tokens": 123, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-06:3:0", "g": 0.8253244757652283, "topk": 0.7915465831756592, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-08:1:0", "g": 0.19873885810375214, "topk": 0.3089500268300374, "tokens": 397, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-20:2:0", "g": 0.012118862010538578, "topk": 0.007137489505112171, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-13:5:1", "g": 0.3528541028499603, "topk": 0.48903865615526837, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "roles-15:2:0", "g": 0.015796439722180367, "topk": 0.004897996783256531, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-18:4:0", "g": 0.025193750858306885, "topk": 0.01302321751912435, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "roles-03:1:0", "g": 0.8482027649879456, "topk": 0.8330862124760946, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-07:1:1", "g": 0.02104138769209385, "topk": 0.011156276178856691, "tokens": 121, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "roles-02:3:1", "g": 0.031383711844682693, "topk": 0.028118026132384937, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "timeline-23:3:0", "g": 0.6152899861335754, "topk": 0.6842459638913473, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 22}]}
+{"id": "timeline-14:5:1", "g": 0.02674805372953415, "topk": 0.018417573844393093, "tokens": 792, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-16:2:0", "g": 0.4804002046585083, "topk": 0.6103918353716532, "tokens": 368, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "timeline-07:3:0", "g": 0.5689297318458557, "topk": 0.6380685567855835, "tokens": 264, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-09:2:0", "g": 0.02369765006005764, "topk": 0.012280904998381933, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-16:0:1", "g": 0.32588523626327515, "topk": 0.3877947926521301, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "timeline-25:5:0", "g": 0.3220145106315613, "topk": 0.44612932205200195, "tokens": 527, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "links-05:5:0", "g": 0.5702272057533264, "topk": 0.6083086530367533, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-13:3:0", "g": 0.8287590742111206, "topk": 0.8016721407572428, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-05:3:1", "g": 0.017399869859218597, "topk": 0.013645323303838571, "tokens": 113, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-14:3:0", "g": 0.4396669566631317, "topk": 0.5697693030039469, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "roles-13:5:1", "g": 0.013561472296714783, "topk": 0.0072055769463380175, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-01:4:1", "g": 0.5814319252967834, "topk": 0.6516347527503967, "tokens": 125, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "timeline-03:0:0", "g": 0.18594080209732056, "topk": 0.2805384894212087, "tokens": 348, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "roles-09:2:1", "g": 0.6637448072433472, "topk": 0.6996628443400065, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-18:1:1", "g": 0.01888941414654255, "topk": 0.00829914833108584, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-16:0:0", "g": 0.4535140097141266, "topk": 0.5902475118637085, "tokens": 368, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-13:2:1", "g": 0.7051754593849182, "topk": 0.7207029660542806, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-07:1:0", "g": 0.6163312196731567, "topk": 0.6508360902468363, "tokens": 291, "context_tokens": 250, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-16:5:0", "g": 0.8618056774139404, "topk": 0.8222333192825317, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-03:5:0", "g": 0.6217420101165771, "topk": 0.6625317732493082, "tokens": 347, "context_tokens": 298, "truncated": false, "labels": [{"start": 0, "end": 28}]}
+{"id": "roles-19:0:1", "g": 0.820002555847168, "topk": 0.7893592715263367, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-21:0:0", "g": 0.028744090348482132, "topk": 0.03196557362874349, "tokens": 332, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-12:0:1", "g": 0.662024736404419, "topk": 0.713277002175649, "tokens": 534, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-13:2:0", "g": 0.018934668973088264, "topk": 0.008793044835329056, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-08:3:1", "g": 0.018816066905856133, "topk": 0.007527485955506563, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-10:3:1", "g": 0.01641162857413292, "topk": 0.008596259945382675, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-16:3:1", "g": 0.36711594462394714, "topk": 0.47845696409543353, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-04:0:0", "g": 0.017492545768618584, "topk": 0.00656745582818985, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-23:0:1", "g": 0.775654137134552, "topk": 0.7890587051709493, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-16:4:0", "g": 0.024573612958192825, "topk": 0.015984320702652138, "tokens": 193, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "numbers-18:5:1", "g": 0.48363766074180603, "topk": 0.5608106851577759, "tokens": 288, "context_tokens": 249, "truncated": false, "labels": []}
+{"id": "timeline-22:5:0", "g": 0.563355028629303, "topk": 0.6483337680498759, "tokens": 296, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-19:0:1", "g": 0.8450198173522949, "topk": 0.8089042901992798, "tokens": 134, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-14:5:1", "g": 0.4255223572254181, "topk": 0.5519304474194845, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": []}
+{"id": "links-16:3:0", "g": 0.6717702150344849, "topk": 0.7034710248311361, "tokens": 113, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-06:1:1", "g": 0.22858233749866486, "topk": 0.3785130977630615, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "links-21:2:0", "g": 0.017282990738749504, "topk": 0.009686826107402643, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "roles-15:5:1", "g": 0.027577485889196396, "topk": 0.03600316743055979, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-17:0:0", "g": 0.03627213463187218, "topk": 0.04647484670082728, "tokens": 134, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "links-20:4:1", "g": 0.46952831745147705, "topk": 0.5008849302927653, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-02:5:0", "g": 0.39600706100463867, "topk": 0.4344399869441986, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "links-14:3:1", "g": 0.01459476724267006, "topk": 0.005487684005250533, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-04:5:0", "g": 0.45570120215415955, "topk": 0.6071163614590963, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "timeline-03:2:1", "g": 0.220473974943161, "topk": 0.37652483582496643, "tokens": 350, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "timeline-14:5:0", "g": 0.4610433280467987, "topk": 0.576536496480306, "tokens": 792, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-15:1:0", "g": 0.39502111077308655, "topk": 0.5011895497639974, "tokens": 286, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-05:5:1", "g": 0.5219799280166626, "topk": 0.5610853632291158, "tokens": 332, "context_tokens": 292, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-03:4:1", "g": 0.13340060412883759, "topk": 0.231711412469546, "tokens": 349, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "numbers-03:5:0", "g": 0.06019829213619232, "topk": 0.09015208234389623, "tokens": 364, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "timeline-01:5:1", "g": 0.047649893909692764, "topk": 0.05420259262124697, "tokens": 532, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "roles-07:0:1", "g": 0.8189823031425476, "topk": 0.8259458740552267, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-01:1:0", "g": 0.6179066300392151, "topk": 0.6715803146362305, "tokens": 114, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-10:4:0", "g": 0.009607024490833282, "topk": 0.0032707403879612684, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-19:3:0", "g": 0.7942361831665039, "topk": 0.7918323079744974, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-22:1:0", "g": 0.5550966858863831, "topk": 0.6465323368708292, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-18:0:0", "g": 0.020166469737887383, "topk": 0.00874286393324534, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "timeline-04:4:0", "g": 0.05203389376401901, "topk": 0.07324618349472682, "tokens": 168, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "timeline-06:1:0", "g": 0.6203481554985046, "topk": 0.6759015520413717, "tokens": 385, "context_tokens": 330, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "numbers-11:5:0", "g": 0.6879292130470276, "topk": 0.7352469762166342, "tokens": 406, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-14:4:1", "g": 0.39208897948265076, "topk": 0.5233744978904724, "tokens": 792, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-14:2:1", "g": 0.6391111016273499, "topk": 0.7107937335968018, "tokens": 417, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-21:4:1", "g": 0.9324782490730286, "topk": 0.8301073908805847, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-15:2:0", "g": 0.01637541502714157, "topk": 0.007273292634636164, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "numbers-17:4:1", "g": 0.8644324541091919, "topk": 0.8338691592216492, "tokens": 322, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-22:5:1", "g": 0.021680554375052452, "topk": 0.008826767715315023, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-10:3:1", "g": 0.011538690887391567, "topk": 0.005074694287031889, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-01:0:1", "g": 0.6254317760467529, "topk": 0.6831355492273966, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-04:1:0", "g": 0.5257093906402588, "topk": 0.5647935469945272, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-24:2:1", "g": 0.6339097619056702, "topk": 0.6815823316574097, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-03:4:1", "g": 0.485328733921051, "topk": 0.561860720316569, "tokens": 364, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "numbers-12:0:0", "g": 0.08574872463941574, "topk": 0.12373680621385574, "tokens": 536, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "numbers-09:0:1", "g": 0.8637853860855103, "topk": 0.8161913752555847, "tokens": 321, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-01:3:1", "g": 0.03339546546339989, "topk": 0.025390757868687313, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "links-12:4:0", "g": 0.01908024773001671, "topk": 0.009804655332118273, "tokens": 131, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "timeline-08:4:1", "g": 0.19009293615818024, "topk": 0.2525911231835683, "tokens": 400, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "links-03:0:1", "g": 0.11062657833099365, "topk": 0.14925124247868857, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "roles-15:1:1", "g": 0.015927251428365707, "topk": 0.012542424102624258, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-07:2:0", "g": 0.01810585893690586, "topk": 0.010117740680774054, "tokens": 120, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "links-15:3:0", "g": 0.692815899848938, "topk": 0.7078927159309387, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-13:0:0", "g": 0.056771066039800644, "topk": 0.06063695624470711, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "links-09:0:1", "g": 0.9985388517379761, "topk": 0.9283939003944397, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-18:0:1", "g": 0.8058390617370605, "topk": 0.787628968556722, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-20:5:0", "g": 0.6423258185386658, "topk": 0.6817671457926432, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "links-20:2:0", "g": 0.018534502014517784, "topk": 0.00908781091372172, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "links-11:1:0", "g": 0.7684053778648376, "topk": 0.7876415650049845, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-05:0:1", "g": 0.6107025742530823, "topk": 0.6470026175181071, "tokens": 333, "context_tokens": 292, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-13:3:1", "g": 0.013734747655689716, "topk": 0.0059648253954946995, "tokens": 117, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-02:0:0", "g": 0.06225936859846115, "topk": 0.06882004936536153, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "timeline-22:1:1", "g": 0.03740835189819336, "topk": 0.0360877625644207, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-18:5:1", "g": 0.024514643475413322, "topk": 0.014109316281974316, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "links-21:3:1", "g": 0.017897211015224457, "topk": 0.009924656866739193, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "roles-06:5:0", "g": 0.44404467940330505, "topk": 0.5607322255770365, "tokens": 121, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "links-23:5:1", "g": 0.027325890958309174, "topk": 0.019227916995684307, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-12:1:1", "g": 0.0211204681545496, "topk": 0.010345755144953728, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "numbers-08:0:1", "g": 0.5487543344497681, "topk": 0.6634530425071716, "tokens": 292, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-14:5:1", "g": 0.017133567482233047, "topk": 0.007267051686843236, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-12:1:0", "g": 0.935552716255188, "topk": 0.8580360412597656, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-03:0:1", "g": 0.029115481302142143, "topk": 0.03727221116423607, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "roles-16:2:1", "g": 0.7614775896072388, "topk": 0.7800764242808024, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-06:0:1", "g": 0.8840359449386597, "topk": 0.8612723151842753, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "timeline-13:4:1", "g": 0.5140185952186584, "topk": 0.5817345778147379, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-11:0:1", "g": 0.5932484269142151, "topk": 0.6173866987228394, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-14:3:0", "g": 0.6959596872329712, "topk": 0.7126386364301046, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-17:4:1", "g": 0.688653826713562, "topk": 0.6880673368771871, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-05:1:1", "g": 0.017109205946326256, "topk": 0.013522605411708355, "tokens": 113, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-05:1:1", "g": 0.01838059164583683, "topk": 0.010911559065183004, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "numbers-23:2:1", "g": 0.5861704349517822, "topk": 0.6378042300542196, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "numbers-08:0:0", "g": 0.5663745999336243, "topk": 0.6665868759155273, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-07:3:1", "g": 0.02074076235294342, "topk": 0.010959572158753872, "tokens": 121, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "timeline-15:1:0", "g": 0.6352598667144775, "topk": 0.6520867943763733, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "timeline-07:2:0", "g": 0.029126690700650215, "topk": 0.03323540774484476, "tokens": 264, "context_tokens": 217, "truncated": false, "labels": []}
+{"id": "timeline-11:4:0", "g": 0.014317947439849377, "topk": 0.004716965990761916, "tokens": 406, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "links-21:0:0", "g": 0.017423657700419426, "topk": 0.009893393454452356, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "numbers-14:4:1", "g": 0.518077552318573, "topk": 0.6267595887184143, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-04:4:1", "g": 0.07447832822799683, "topk": 0.11737711479266484, "tokens": 162, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "roles-19:3:0", "g": 0.7159730792045593, "topk": 0.7358561555544535, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-04:4:1", "g": 0.5534574389457703, "topk": 0.5996337334314982, "tokens": 119, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-14:1:1", "g": 0.02437658980488777, "topk": 0.015796124935150146, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "roles-14:4:1", "g": 0.6853193640708923, "topk": 0.7137350638707479, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-03:2:0", "g": 0.1773391216993332, "topk": 0.26867789030075073, "tokens": 348, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "timeline-17:5:0", "g": 0.39603421092033386, "topk": 0.536946694056193, "tokens": 311, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-07:3:0", "g": 0.6339336037635803, "topk": 0.6837607026100159, "tokens": 120, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-02:0:1", "g": 0.09867074340581894, "topk": 0.14676474531491598, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "numbers-21:1:0", "g": 0.16338256001472473, "topk": 0.2335515320301056, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-03:0:1", "g": 0.9051672220230103, "topk": 0.8606186906496683, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "demo-3144:2:0", "g": 0.2684361934661865, "topk": 0.40663575132687885, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": []}
+{"id": "links-09:5:1", "g": 0.015445239841938019, "topk": 0.005724882706999779, "tokens": 118, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "numbers-03:0:0", "g": 0.09650439769029617, "topk": 0.1399348924557368, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "timeline-05:0:1", "g": 0.46450236439704895, "topk": 0.5692089994748434, "tokens": 303, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-21:2:1", "g": 0.9695340394973755, "topk": 0.8552285234133402, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-20:2:1", "g": 0.6130744218826294, "topk": 0.6902625958124796, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-16:5:0", "g": 0.6889920234680176, "topk": 0.7196677724520365, "tokens": 116, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-16:2:1", "g": 0.33072274923324585, "topk": 0.3921303451061249, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "numbers-14:0:0", "g": 0.052880771458148956, "topk": 0.05459677055478096, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": []}
+{"id": "timeline-17:3:1", "g": 0.2834654450416565, "topk": 0.4347602228323619, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-02:5:1", "g": 0.021367346867918968, "topk": 0.015058744077881178, "tokens": 274, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "links-17:1:0", "g": 0.8369321823120117, "topk": 0.8356466889381409, "tokens": 134, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-19:2:1", "g": 0.8465085625648499, "topk": 0.8095831473668417, "tokens": 134, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-03:5:1", "g": 0.02302485704421997, "topk": 0.01288119579354922, "tokens": 122, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-25:3:1", "g": 0.0650901198387146, "topk": 0.09978794554869334, "tokens": 319, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "roles-20:4:1", "g": 0.686631977558136, "topk": 0.7363713582356771, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-19:3:1", "g": 0.014652119018137455, "topk": 0.005988324681917827, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-15:4:1", "g": 0.5541529655456543, "topk": 0.6394195159276327, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-09:2:1", "g": 0.8707081079483032, "topk": 0.8197693824768066, "tokens": 321, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-03:4:0", "g": 0.014746475964784622, "topk": 0.009404687210917473, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-19:0:0", "g": 0.008749770931899548, "topk": 0.0025601584541921816, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "links-06:4:1", "g": 0.9498177766799927, "topk": 0.8948676784833273, "tokens": 147, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-20:0:1", "g": 0.48668184876441956, "topk": 0.5159096916516622, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "links-02:4:1", "g": 0.9744288921356201, "topk": 0.9011401136716207, "tokens": 144, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-05:1:1", "g": 0.281184583902359, "topk": 0.41570061445236206, "tokens": 303, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-22:5:0", "g": 0.6248300075531006, "topk": 0.6610586643218994, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "numbers-25:5:0", "g": 0.11336411535739899, "topk": 0.1938773294289907, "tokens": 324, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "roles-05:5:0", "g": 0.7254246473312378, "topk": 0.7680266499519348, "tokens": 123, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-04:2:0", "g": 0.0135458093136549, "topk": 0.006435362466921409, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-12:1:0", "g": 0.5978608131408691, "topk": 0.6544196208318075, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-25:2:1", "g": 0.08868828415870667, "topk": 0.14326509833335876, "tokens": 319, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "numbers-06:0:0", "g": 0.44440555572509766, "topk": 0.5879368384679159, "tokens": 480, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "roles-15:4:0", "g": 0.01859104447066784, "topk": 0.013778314304848513, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-15:3:0", "g": 0.3623568117618561, "topk": 0.4705771009127299, "tokens": 286, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-13:2:0", "g": 0.017621822655200958, "topk": 0.008044153296699127, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-23:4:1", "g": 0.7295263409614563, "topk": 0.7675221165021261, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-07:2:1", "g": 0.6149157285690308, "topk": 0.6478705604871114, "tokens": 121, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-24:1:0", "g": 0.2593843340873718, "topk": 0.4123099943002065, "tokens": 224, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "roles-05:2:1", "g": 0.742081880569458, "topk": 0.7546006441116333, "tokens": 113, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-21:5:1", "g": 0.09878356009721756, "topk": 0.16052737832069397, "tokens": 341, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-04:2:0", "g": 0.3068455159664154, "topk": 0.46830859780311584, "tokens": 387, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "numbers-15:4:0", "g": 0.10632102191448212, "topk": 0.1599624752998352, "tokens": 288, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-05:3:1", "g": 0.01840139366686344, "topk": 0.01138765054444472, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "links-14:0:1", "g": 0.06685111671686172, "topk": 0.06651235620180766, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-04:2:1", "g": 0.6690198183059692, "topk": 0.7083887060483297, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-20:1:1", "g": 0.012572191655635834, "topk": 0.004275445283080141, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-13:2:1", "g": 0.48422616720199585, "topk": 0.5848436156908671, "tokens": 268, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "timeline-06:3:0", "g": 0.6046795845031738, "topk": 0.6677491466204325, "tokens": 385, "context_tokens": 330, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "numbers-22:4:1", "g": 0.6426539421081543, "topk": 0.6871665120124817, "tokens": 172, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-07:1:0", "g": 0.9086589813232422, "topk": 0.8610748449961344, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-18:4:1", "g": 0.3349931240081787, "topk": 0.34006182352701825, "tokens": 883, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "links-17:4:1", "g": 0.8132133483886719, "topk": 0.8023030161857605, "tokens": 132, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "roles-02:5:1", "g": 0.014214545488357544, "topk": 0.006104073332001765, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-20:5:1", "g": 0.2954813838005066, "topk": 0.4482016662756602, "tokens": 182, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "timeline-23:0:1", "g": 0.7080333828926086, "topk": 0.7374244133631388, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 27}]}
+{"id": "roles-02:4:0", "g": 0.015087210573256016, "topk": 0.006206829256067674, "tokens": 119, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-25:1:1", "g": 0.11085716634988785, "topk": 0.18204752107461294, "tokens": 319, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-07:5:0", "g": 0.6886359453201294, "topk": 0.7198557257652283, "tokens": 265, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-09:0:0", "g": 0.01193691324442625, "topk": 0.005287196176747481, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-15:0:0", "g": 0.3957673907279968, "topk": 0.471038560072581, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "timeline-04:2:0", "g": 0.09569763392210007, "topk": 0.16540263096491495, "tokens": 172, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "timeline-18:1:0", "g": 0.39190423488616943, "topk": 0.4390708605448405, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "roles-01:5:1", "g": 0.019595183432102203, "topk": 0.00877326757957538, "tokens": 125, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-25:4:0", "g": 0.20916905999183655, "topk": 0.32609719038009644, "tokens": 527, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "numbers-16:3:0", "g": 0.5955014228820801, "topk": 0.6813655694325765, "tokens": 368, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-12:0:0", "g": 0.01677725277841091, "topk": 0.00695478031411767, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-04:1:0", "g": 0.48839208483695984, "topk": 0.6206047137578329, "tokens": 387, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "timeline-12:0:0", "g": 0.02242102473974228, "topk": 0.01668650812158982, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "timeline-21:4:0", "g": 0.02200910821557045, "topk": 0.014604211784899235, "tokens": 339, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-02:1:0", "g": 0.7624828219413757, "topk": 0.7733229001363119, "tokens": 278, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-24:5:0", "g": 0.9347798824310303, "topk": 0.8885985612869263, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-15:0:0", "g": 0.19579419493675232, "topk": 0.28670167922973633, "tokens": 286, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-02:3:0", "g": 0.7758980393409729, "topk": 0.7808690865834554, "tokens": 278, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-06:5:0", "g": 0.64992755651474, "topk": 0.7258834441502889, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-05:1:1", "g": 0.4347183108329773, "topk": 0.5126779874165853, "tokens": 333, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "numbers-12:3:0", "g": 0.0820731595158577, "topk": 0.11479478826125462, "tokens": 536, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "timeline-17:0:0", "g": 0.397095650434494, "topk": 0.5447740952173868, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-05:3:0", "g": 0.3347134590148926, "topk": 0.4616197943687439, "tokens": 297, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-21:2:1", "g": 0.5975345969200134, "topk": 0.6536796887715658, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "roles-20:5:1", "g": 0.013133046217262745, "topk": 0.004837396088987589, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-18:2:1", "g": 0.6265552043914795, "topk": 0.6311298211415609, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-15:0:1", "g": 0.06709489971399307, "topk": 0.08316904306411743, "tokens": 285, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-09:1:0", "g": 0.7990241050720215, "topk": 0.7855100035667419, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-16:2:1", "g": 0.646891176700592, "topk": 0.6904778281847636, "tokens": 114, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-04:5:0", "g": 0.6969102025032043, "topk": 0.7012332677841187, "tokens": 119, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-17:1:0", "g": 0.552604615688324, "topk": 0.5855831702550253, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-07:0:0", "g": 0.023795083165168762, "topk": 0.01868034340441227, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-01:0:0", "g": 0.13992224633693695, "topk": 0.2304652084906896, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "links-03:3:0", "g": 0.1894947737455368, "topk": 0.284014493227005, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "links-23:2:1", "g": 0.7612209320068359, "topk": 0.7698130210240682, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-10:2:1", "g": 0.4280240833759308, "topk": 0.5533773104349772, "tokens": 272, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "roles-22:4:1", "g": 0.6503680944442749, "topk": 0.6821510593096415, "tokens": 108, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-01:5:0", "g": 0.7489129304885864, "topk": 0.7472453316052755, "tokens": 542, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 26}]}
+{"id": "links-18:5:1", "g": 0.015242272056639194, "topk": 0.006353876398255427, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-19:3:1", "g": 0.009248876944184303, "topk": 0.0025161146574343243, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "numbers-10:1:1", "g": 0.026175403967499733, "topk": 0.01182433528204759, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-20:4:1", "g": 0.6514444947242737, "topk": 0.6927927335103353, "tokens": 182, "context_tokens": 134, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "timeline-16:2:0", "g": 0.024197285994887352, "topk": 0.01593320568402608, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "timeline-06:4:0", "g": 0.46559786796569824, "topk": 0.5909894108772278, "tokens": 383, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "links-11:1:1", "g": 0.022888677194714546, "topk": 0.013701859551171461, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-23:2:1", "g": 0.6824367046356201, "topk": 0.72155233224233, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 27}]}
+{"id": "numbers-08:5:0", "g": 0.6080171465873718, "topk": 0.6788527965545654, "tokens": 288, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-23:0:1", "g": 0.7743935585021973, "topk": 0.7807578047116598, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-24:3:1", "g": 0.27388545870780945, "topk": 0.41272080938021344, "tokens": 226, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "timeline-04:3:1", "g": 0.047550614923238754, "topk": 0.08828837424516678, "tokens": 166, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "roles-05:1:0", "g": 0.8712148666381836, "topk": 0.8445313970247904, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-11:0:0", "g": 0.6713941693305969, "topk": 0.7206580837567648, "tokens": 405, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-20:3:0", "g": 0.04056277871131897, "topk": 0.04716970523198446, "tokens": 185, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "numbers-19:5:0", "g": 0.9556180238723755, "topk": 0.8841257691383362, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-08:3:1", "g": 0.055698323994874954, "topk": 0.07951874534289043, "tokens": 406, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-22:4:0", "g": 0.018081586807966232, "topk": 0.007196424373735984, "tokens": 108, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-14:2:1", "g": 0.7602527737617493, "topk": 0.7618004679679871, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-21:1:0", "g": 0.45755457878112793, "topk": 0.5278297662734985, "tokens": 112, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-08:5:0", "g": 0.1967414915561676, "topk": 0.2673454284667969, "tokens": 391, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "links-24:3:0", "g": 0.9269344210624695, "topk": 0.8805914521217346, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-23:5:0", "g": 0.8215882778167725, "topk": 0.8135236303011576, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-16:3:1", "g": 0.01996813900768757, "topk": 0.00840685237199068, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "roles-15:0:1", "g": 0.32844746112823486, "topk": 0.42877185344696045, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-13:4:1", "g": 0.7729141712188721, "topk": 0.7540834347407023, "tokens": 116, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-18:3:1", "g": 0.6298364996910095, "topk": 0.6555959979693095, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-02:2:0", "g": 0.019312284886837006, "topk": 0.00902138433108727, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "links-12:2:0", "g": 0.0192700382322073, "topk": 0.010079574616005024, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "roles-08:5:1", "g": 0.01390871498733759, "topk": 0.005548951293652256, "tokens": 117, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-04:1:1", "g": 0.019746961072087288, "topk": 0.008871128472189108, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "links-12:2:1", "g": 0.702885627746582, "topk": 0.7344095309575399, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-24:0:1", "g": 0.6995642185211182, "topk": 0.6927443742752075, "tokens": 115, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-06:4:1", "g": 0.30369967222213745, "topk": 0.4543733100096385, "tokens": 376, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "links-11:2:0", "g": 0.02248365245759487, "topk": 0.013689870325227579, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-24:2:0", "g": 0.22864751517772675, "topk": 0.37965157628059387, "tokens": 224, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "roles-05:5:1", "g": 0.018343474715948105, "topk": 0.013583656710882982, "tokens": 122, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-25:2:0", "g": 0.30525463819503784, "topk": 0.4513384501139323, "tokens": 322, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-09:4:1", "g": 0.4333721697330475, "topk": 0.4395170410474141, "tokens": 338, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "roles-17:2:1", "g": 0.6478046774864197, "topk": 0.6638736327489217, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-05:5:1", "g": 0.1491202563047409, "topk": 0.270788053671519, "tokens": 304, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-14:1:1", "g": 0.014911376871168613, "topk": 0.005630391649901867, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-16:0:0", "g": 0.024324841797351837, "topk": 0.016022045786182087, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "links-01:5:0", "g": 0.45727452635765076, "topk": 0.5229844053586324, "tokens": 123, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "numbers-25:4:0", "g": 0.11723354458808899, "topk": 0.19850707550843558, "tokens": 324, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "numbers-11:1:1", "g": 0.4220145642757416, "topk": 0.521899402141571, "tokens": 403, "context_tokens": 366, "truncated": false, "labels": []}
+{"id": "timeline-11:4:1", "g": 0.6579872965812683, "topk": 0.6724234422047933, "tokens": 406, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-09:1:0", "g": 0.9876483678817749, "topk": 0.8943713307380676, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-15:5:1", "g": 0.05151349678635597, "topk": 0.05965825046102206, "tokens": 287, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-03:4:1", "g": 0.8988484144210815, "topk": 0.8608972628911337, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-17:5:0", "g": 0.8415384292602539, "topk": 0.841560979684194, "tokens": 136, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-05:0:0", "g": 0.009826223365962505, "topk": 0.004242836420113842, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-19:0:1", "g": 0.48522624373435974, "topk": 0.5068330963452657, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "roles-07:3:1", "g": 0.019814569503068924, "topk": 0.012612901938458284, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "roles-17:2:0", "g": 0.014626353047788143, "topk": 0.008234221333016952, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "timeline-22:0:1", "g": 0.7867353558540344, "topk": 0.8095652262369791, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-18:1:1", "g": 0.0169588103890419, "topk": 0.00915497230986754, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-17:2:0", "g": 0.16437090933322906, "topk": 0.24531595408916473, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": []}
+{"id": "roles-25:1:1", "g": 0.01700410060584545, "topk": 0.01277243997901678, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-04:1:0", "g": 0.677807629108429, "topk": 0.7002143263816833, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-06:3:1", "g": 0.2198721319437027, "topk": 0.36701834201812744, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "numbers-06:3:0", "g": 0.7424315810203552, "topk": 0.7803789774576823, "tokens": 480, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-10:5:1", "g": 0.09996435791254044, "topk": 0.1682691127061844, "tokens": 252, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "timeline-15:5:0", "g": 0.6261281371116638, "topk": 0.6566895445187887, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "roles-16:4:1", "g": 0.6638252139091492, "topk": 0.7143188913663229, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-11:0:1", "g": 0.751315176486969, "topk": 0.7748832702636719, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-16:1:1", "g": 0.019935360178351402, "topk": 0.010303393937647343, "tokens": 114, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-18:0:1", "g": 0.619285523891449, "topk": 0.6247331698735555, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-12:0:1", "g": 0.695314884185791, "topk": 0.7262949347496033, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-18:3:1", "g": 0.019050026312470436, "topk": 0.008420766176035007, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-02:3:0", "g": 0.7533935904502869, "topk": 0.7702242732048035, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-17:5:0", "g": 0.6098466515541077, "topk": 0.6242366830507914, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-06:2:0", "g": 0.01612471602857113, "topk": 0.008427447328964869, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "timeline-22:2:0", "g": 0.03556213527917862, "topk": 0.0319464864830176, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-23:5:1", "g": 0.6972348690032959, "topk": 0.7450608015060425, "tokens": 550, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 27}]}
+{"id": "roles-11:0:0", "g": 0.015240668319165707, "topk": 0.007146592251956463, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "roles-23:0:0", "g": 0.14936327934265137, "topk": 0.23161345223585764, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-07:1:0", "g": 0.6370389461517334, "topk": 0.6859536369641622, "tokens": 120, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-03:2:0", "g": 0.03881492093205452, "topk": 0.05086804802219073, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "roles-17:3:1", "g": 0.012766145169734955, "topk": 0.006822345623125632, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "numbers-24:3:1", "g": 0.06837494671344757, "topk": 0.09247963378826778, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": []}
+{"id": "numbers-18:1:0", "g": 0.8692853450775146, "topk": 0.8503824273745219, "tokens": 292, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "numbers-04:3:0", "g": 0.4769405722618103, "topk": 0.6109558542569479, "tokens": 387, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "roles-15:3:0", "g": 0.46890026330947876, "topk": 0.5878003040949503, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-04:0:0", "g": 0.35571742057800293, "topk": 0.5158554911613464, "tokens": 387, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "timeline-16:5:1", "g": 0.023177247494459152, "topk": 0.013881825531522432, "tokens": 193, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "timeline-15:4:0", "g": 0.6345077753067017, "topk": 0.6599881052970886, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "links-23:3:0", "g": 0.7969360947608948, "topk": 0.7972321708997091, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-07:2:1", "g": 0.8065416216850281, "topk": 0.820791761080424, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-03:2:0", "g": 0.1016496866941452, "topk": 0.14650088548660278, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "numbers-10:4:0", "g": 0.2848215401172638, "topk": 0.4384860595067342, "tokens": 252, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-21:2:1", "g": 0.5424063205718994, "topk": 0.6057149569193522, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "numbers-16:0:1", "g": 0.7095604538917542, "topk": 0.7447512547175089, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "links-15:2:1", "g": 0.6308793425559998, "topk": 0.6927783687909445, "tokens": 138, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-25:5:1", "g": 0.021857384592294693, "topk": 0.013499444661041101, "tokens": 133, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "roles-20:1:0", "g": 0.6674981713294983, "topk": 0.700774351755778, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-19:2:0", "g": 0.02040889672935009, "topk": 0.02512267790734768, "tokens": 136, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-18:2:1", "g": 0.5645543336868286, "topk": 0.6525072852770487, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-21:3:1", "g": 0.03373545780777931, "topk": 0.028842684502402943, "tokens": 334, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-07:5:1", "g": 0.19082990288734436, "topk": 0.3054210940996806, "tokens": 299, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "links-08:1:1", "g": 0.02751166559755802, "topk": 0.016502918675541878, "tokens": 108, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "roles-25:2:1", "g": 0.4257657527923584, "topk": 0.5225866834322611, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-08:0:0", "g": 0.02013392373919487, "topk": 0.014145030019183954, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-06:5:0", "g": 0.8163145184516907, "topk": 0.7913461327552795, "tokens": 147, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-14:4:0", "g": 0.028745193034410477, "topk": 0.025180501242478687, "tokens": 792, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-12:1:1", "g": 0.6749274134635925, "topk": 0.7198047836621603, "tokens": 534, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-20:4:0", "g": 0.020032769069075584, "topk": 0.01021084375679493, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-10:1:1", "g": 0.0448533296585083, "topk": 0.06341097131371498, "tokens": 272, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "roles-25:4:0", "g": 0.01149212010204792, "topk": 0.0047806195604304475, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-20:4:0", "g": 0.01202190201729536, "topk": 0.006773932992170255, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-14:0:1", "g": 0.37488478422164917, "topk": 0.5117280880610148, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-02:2:1", "g": 0.7263457179069519, "topk": 0.7298860947291056, "tokens": 272, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "numbers-04:0:1", "g": 0.5456639528274536, "topk": 0.6363794008890787, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-04:1:1", "g": 0.39857280254364014, "topk": 0.5372565984725952, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "numbers-18:2:1", "g": 0.6911022067070007, "topk": 0.7016070683797201, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-19:5:1", "g": 0.010516064241528511, "topk": 0.0032161748968064785, "tokens": 132, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "roles-14:5:0", "g": 0.6325241923332214, "topk": 0.6761296590169271, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-25:3:0", "g": 0.2983982264995575, "topk": 0.4292277693748474, "tokens": 526, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "numbers-19:5:1", "g": 0.05662769824266434, "topk": 0.06060190871357918, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": []}
+{"id": "timeline-10:2:0", "g": 0.2186879962682724, "topk": 0.3497260312239329, "tokens": 266, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "timeline-09:2:0", "g": 0.013093083165585995, "topk": 0.004648873116821051, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "roles-16:1:1", "g": 0.01994810439646244, "topk": 0.008344952172289291, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "links-08:4:0", "g": 0.016278063878417015, "topk": 0.006751972250640392, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "timeline-24:2:1", "g": 0.5638957023620605, "topk": 0.6448105374972025, "tokens": 226, "context_tokens": 155, "truncated": false, "labels": [{"start": 0, "end": 40}]}
+{"id": "links-13:1:0", "g": 0.8064830899238586, "topk": 0.7852311333020529, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-24:4:1", "g": 0.9927313923835754, "topk": 0.9327266613642374, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-13:3:0", "g": 0.40515828132629395, "topk": 0.4950290421644847, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "roles-12:4:1", "g": 0.6178853511810303, "topk": 0.6915164391199747, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-03:4:1", "g": 0.033539075404405594, "topk": 0.02878823069234689, "tokens": 122, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "timeline-15:0:1", "g": 0.2780785858631134, "topk": 0.3891969720522563, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "roles-25:5:0", "g": 0.6577709317207336, "topk": 0.6680395007133484, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-05:5:0", "g": 0.48299941420555115, "topk": 0.5897794763247172, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "numbers-04:3:1", "g": 0.38833799958229065, "topk": 0.5283492008845011, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "links-05:2:1", "g": 0.7344247698783875, "topk": 0.7420873840649923, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-24:1:1", "g": 0.07912807166576385, "topk": 0.11095751573642094, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": []}
+{"id": "timeline-18:3:0", "g": 0.40240374207496643, "topk": 0.45005670189857483, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "numbers-04:4:1", "g": 0.4306115210056305, "topk": 0.5779013633728027, "tokens": 389, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "timeline-13:0:0", "g": 0.11536990106105804, "topk": 0.16906149685382843, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "numbers-21:3:0", "g": 0.16970686614513397, "topk": 0.24139760434627533, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-15:0:0", "g": 0.016478674486279488, "topk": 0.007254866727938254, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "numbers-17:0:0", "g": 0.09003999084234238, "topk": 0.13093160092830658, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": []}
+{"id": "links-12:5:0", "g": 0.5966508984565735, "topk": 0.652365485827128, "tokens": 131, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-04:4:0", "g": 0.2041441649198532, "topk": 0.3657870093981425, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "roles-02:2:0", "g": 0.09830906242132187, "topk": 0.12366210917631786, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-23:1:0", "g": 0.760462760925293, "topk": 0.7684593995412191, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-14:3:1", "g": 0.024440089240670204, "topk": 0.0161760908861955, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "timeline-19:4:0", "g": 0.017352711409330368, "topk": 0.008005525761594376, "tokens": 143, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "links-01:3:0", "g": 0.4977966248989105, "topk": 0.5599813858668009, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "links-17:0:1", "g": 0.8738338947296143, "topk": 0.8388271729151408, "tokens": 130, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "links-08:5:1", "g": 0.02732652612030506, "topk": 0.015482196894784769, "tokens": 105, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "links-23:3:1", "g": 0.02644536830484867, "topk": 0.01804371364414692, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-05:0:0", "g": 0.016816729679703712, "topk": 0.008506865240633488, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "timeline-23:3:1", "g": 0.4592958986759186, "topk": 0.5817229350407919, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": []}
+{"id": "roles-01:4:0", "g": 0.01432473212480545, "topk": 0.0051924604922533035, "tokens": 122, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-15:2:0", "g": 0.17498601973056793, "topk": 0.2575210928916931, "tokens": 286, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-10:1:0", "g": 0.3069218099117279, "topk": 0.43159239490826923, "tokens": 266, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "links-18:0:0", "g": 0.020214742049574852, "topk": 0.011050699278712273, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-23:2:0", "g": 0.13784269988536835, "topk": 0.18809999028841654, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": []}
+{"id": "roles-11:1:1", "g": 0.01610555686056614, "topk": 0.008784139373650154, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-25:3:0", "g": 0.34359583258628845, "topk": 0.4946848352750142, "tokens": 322, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-10:0:1", "g": 0.412882000207901, "topk": 0.5431114037831625, "tokens": 272, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "timeline-12:3:1", "g": 0.02155524678528309, "topk": 0.011250605496267477, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "links-10:0:0", "g": 0.014018500223755836, "topk": 0.006321321862439315, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-09:3:1", "g": 0.02149374969303608, "topk": 0.01229385162393252, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "timeline-09:5:1", "g": 0.020028620958328247, "topk": 0.010209705059727034, "tokens": 338, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "numbers-02:4:0", "g": 0.054470840841531754, "topk": 0.07914625604947408, "tokens": 280, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "timeline-08:0:1", "g": 0.2588088810443878, "topk": 0.35963786641756695, "tokens": 406, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-22:5:0", "g": 0.7304235696792603, "topk": 0.7286623120307922, "tokens": 108, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-18:4:1", "g": 0.6877533197402954, "topk": 0.690943976243337, "tokens": 288, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-25:3:1", "g": 0.020001908764243126, "topk": 0.010583158892889818, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "links-02:1:1", "g": 0.01954168826341629, "topk": 0.008309987063209215, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "timeline-17:5:1", "g": 0.3711206614971161, "topk": 0.534333328406016, "tokens": 311, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-11:3:0", "g": 0.775837242603302, "topk": 0.7861900726954142, "tokens": 405, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-12:5:0", "g": 0.6675861477851868, "topk": 0.724710742632548, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-09:3:1", "g": 0.022633640095591545, "topk": 0.009653085377067327, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "numbers-05:5:0", "g": 0.13414984941482544, "topk": 0.27626192569732666, "tokens": 329, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "roles-20:3:0", "g": 0.6723190546035767, "topk": 0.7033616900444031, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-25:2:1", "g": 0.9679086804389954, "topk": 0.897480289141337, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-24:0:0", "g": 0.23849202692508698, "topk": 0.3908592065175374, "tokens": 224, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "roles-12:2:0", "g": 0.016936851665377617, "topk": 0.006997786927968264, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-19:5:1", "g": 0.010827845893800259, "topk": 0.004217059506724278, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-17:3:1", "g": 0.034435827285051346, "topk": 0.03255170087019602, "tokens": 130, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "numbers-17:2:1", "g": 0.8454384207725525, "topk": 0.8124804894129435, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-11:2:0", "g": 0.014971074648201466, "topk": 0.006861051234106223, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-19:1:1", "g": 0.009192981757223606, "topk": 0.002531812060624361, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "timeline-06:5:0", "g": 0.5575805306434631, "topk": 0.6487512787183126, "tokens": 383, "context_tokens": 330, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "timeline-06:2:1", "g": 0.31975650787353516, "topk": 0.4551464219888051, "tokens": 378, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "numbers-02:3:1", "g": 0.03218933194875717, "topk": 0.026422974343101185, "tokens": 272, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "timeline-13:1:0", "g": 0.38462674617767334, "topk": 0.4781399667263031, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "roles-22:2:1", "g": 0.8241831660270691, "topk": 0.7680372794469198, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-11:0:0", "g": 0.022275252267718315, "topk": 0.01337302972873052, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-05:4:0", "g": 0.2524870038032532, "topk": 0.37154144048690796, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-21:4:1", "g": 0.6439752578735352, "topk": 0.6849021315574646, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-12:5:1", "g": 0.5722250938415527, "topk": 0.664822538693746, "tokens": 544, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-09:1:1", "g": 0.02419121563434601, "topk": 0.011219148524105549, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-04:5:1", "g": 0.012794380076229572, "topk": 0.004902443227668603, "tokens": 118, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-01:0:1", "g": 0.05264957621693611, "topk": 0.06380592534939449, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "numbers-12:5:0", "g": 0.0680512934923172, "topk": 0.10308998326460521, "tokens": 546, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "links-24:0:1", "g": 0.9976918697357178, "topk": 0.9364805022875468, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-06:1:1", "g": 0.0143478624522686, "topk": 0.011984093425174555, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "links-16:2:0", "g": 0.020143093541264534, "topk": 0.008365236222743988, "tokens": 113, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-23:5:1", "g": 0.48443201184272766, "topk": 0.5092454353968302, "tokens": 291, "context_tokens": 249, "truncated": false, "labels": []}
+{"id": "numbers-09:3:1", "g": 0.10084588825702667, "topk": 0.126193697253863, "tokens": 321, "context_tokens": 284, "truncated": false, "labels": []}
+{"id": "numbers-08:3:0", "g": 0.5789726972579956, "topk": 0.6743390361467997, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-17:4:1", "g": 0.32826581597328186, "topk": 0.5004677176475525, "tokens": 311, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-01:1:0", "g": 0.33986160159111023, "topk": 0.48296623428662616, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "roles-16:1:0", "g": 0.8095228672027588, "topk": 0.8005982041358948, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-07:0:0", "g": 0.030156489461660385, "topk": 0.034903268019358315, "tokens": 264, "context_tokens": 217, "truncated": false, "labels": []}
+{"id": "links-25:1:1", "g": 0.02033003605902195, "topk": 0.01012056227773428, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "roles-11:3:1", "g": 0.016001658514142036, "topk": 0.008750547654926777, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-20:5:0", "g": 0.0345267578959465, "topk": 0.03373537709315618, "tokens": 181, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "roles-15:3:1", "g": 0.01562676392495632, "topk": 0.012874175794422626, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-07:5:1", "g": 0.021794896572828293, "topk": 0.012685541994869709, "tokens": 124, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "timeline-11:5:0", "g": 0.7185918092727661, "topk": 0.7006290157636007, "tokens": 406, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "links-07:0:1", "g": 0.6384757161140442, "topk": 0.6676278114318848, "tokens": 121, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-25:0:1", "g": 0.17734253406524658, "topk": 0.2869413197040558, "tokens": 544, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "numbers-04:5:1", "g": 0.3276471197605133, "topk": 0.4868136942386627, "tokens": 389, "context_tokens": 349, "truncated": false, "labels": []}
+{"id": "roles-18:2:0", "g": 0.020032402127981186, "topk": 0.008712843370934328, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "roles-02:0:1", "g": 0.8122860789299011, "topk": 0.7964489658673605, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-13:4:0", "g": 0.06782016158103943, "topk": 0.07867814103762309, "tokens": 266, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "timeline-18:0:0", "g": 0.013910304754972458, "topk": 0.0052655283361673355, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "links-12:0:0", "g": 0.019062243402004242, "topk": 0.00992790392289559, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "roles-20:0:1", "g": 0.6298300623893738, "topk": 0.7009579539299011, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "roles-10:0:1", "g": 0.7512146830558777, "topk": 0.7440558274586996, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-04:1:1", "g": 0.01168822217732668, "topk": 0.0047760481635729475, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-19:4:0", "g": 0.9502190351486206, "topk": 0.8810202280680338, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "links-03:4:0", "g": 0.035527415573596954, "topk": 0.042647916823625565, "tokens": 122, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-22:4:0", "g": 0.38810351490974426, "topk": 0.45369573434193927, "tokens": 172, "context_tokens": 133, "truncated": false, "labels": []}
+{"id": "numbers-11:1:0", "g": 0.7663207054138184, "topk": 0.780285636583964, "tokens": 405, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-09:5:0", "g": 0.5123150944709778, "topk": 0.5445332725842794, "tokens": 118, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-05:2:0", "g": 0.01674678362905979, "topk": 0.008675057906657457, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": []}
+{"id": "numbers-08:1:0", "g": 0.5563291311264038, "topk": 0.6628213127454122, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-06:3:1", "g": 0.032417286187410355, "topk": 0.033861733973026276, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "numbers-09:1:1", "g": 0.09722308814525604, "topk": 0.12224154671033223, "tokens": 321, "context_tokens": 284, "truncated": false, "labels": []}
+{"id": "numbers-19:0:0", "g": 0.787066638469696, "topk": 0.7895154356956482, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-24:5:0", "g": 0.8811508417129517, "topk": 0.8501725395520529, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-25:0:1", "g": 0.17561841011047363, "topk": 0.2850335141023, "tokens": 319, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-11:3:1", "g": 0.015896132215857506, "topk": 0.006090201127032439, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "roles-18:3:1", "g": 0.017674557864665985, "topk": 0.009790504351258278, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "links-01:3:1", "g": 0.018829332664608955, "topk": 0.010129979501167933, "tokens": 121, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "numbers-25:0:0", "g": 0.2811393737792969, "topk": 0.417460173368454, "tokens": 322, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "links-21:5:0", "g": 0.8612315654754639, "topk": 0.8143587509791056, "tokens": 110, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-21:5:0", "g": 0.07128512859344482, "topk": 0.10250179966290791, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "timeline-01:2:0", "g": 0.07654964178800583, "topk": 0.10147720575332642, "tokens": 538, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "timeline-11:5:1", "g": 0.01677641086280346, "topk": 0.006489780110617478, "tokens": 406, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "timeline-02:0:0", "g": 0.019313771277666092, "topk": 0.009076574506858984, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "timeline-12:2:0", "g": 0.020439641550183296, "topk": 0.01276909684141477, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "links-09:2:1", "g": 0.998867392539978, "topk": 0.9312977989514669, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-15:5:0", "g": 0.19875651597976685, "topk": 0.28623180588086444, "tokens": 288, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-21:4:0", "g": 0.015948807820677757, "topk": 0.009345371431360642, "tokens": 110, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "timeline-20:1:1", "g": 0.21280227601528168, "topk": 0.29247672359148663, "tokens": 383, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-06:4:0", "g": 0.016126742586493492, "topk": 0.00838831796621283, "tokens": 147, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "links-08:3:1", "g": 0.02429286763072014, "topk": 0.013143674780925116, "tokens": 108, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "timeline-05:4:1", "g": 0.3800975978374481, "topk": 0.5342040657997131, "tokens": 304, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-08:3:0", "g": 0.6944284439086914, "topk": 0.7165531714757284, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-10:3:0", "g": 0.49349305033683777, "topk": 0.5962623953819275, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "links-01:4:1", "g": 0.48900550603866577, "topk": 0.5208534200986227, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "roles-16:5:1", "g": 0.01780896820127964, "topk": 0.007034077619512876, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "links-05:1:0", "g": 0.6541404128074646, "topk": 0.675659159819285, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-24:4:0", "g": 0.012727320194244385, "topk": 0.004414220030109088, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-17:5:1", "g": 0.03199908137321472, "topk": 0.028171808148423832, "tokens": 132, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "links-20:5:1", "g": 0.014316889457404613, "topk": 0.0056044117858012514, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-11:2:1", "g": 0.5998262763023376, "topk": 0.6580959757169088, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-07:1:1", "g": 0.019211631268262863, "topk": 0.011369352539380392, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-22:3:0", "g": 0.6798834800720215, "topk": 0.6842814286549886, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-24:1:1", "g": 0.27081355452537537, "topk": 0.40553640325864154, "tokens": 226, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "links-13:0:0", "g": 0.017518959939479828, "topk": 0.008176223995784918, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "numbers-20:4:0", "g": 0.03214709833264351, "topk": 0.02688838541507721, "tokens": 181, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "links-18:5:0", "g": 0.9937120676040649, "topk": 0.9303696552912394, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-05:1:0", "g": 0.20297139883041382, "topk": 0.38467544317245483, "tokens": 330, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "links-18:2:1", "g": 0.8525351881980896, "topk": 0.8153870304425558, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-10:3:0", "g": 0.7466418743133545, "topk": 0.7521950602531433, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-14:3:1", "g": 0.5271781086921692, "topk": 0.627521812915802, "tokens": 417, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-02:2:0", "g": 0.062284085899591446, "topk": 0.08911598722139995, "tokens": 278, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "numbers-14:3:0", "g": 0.5657074451446533, "topk": 0.6208328008651733, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-13:0:1", "g": 0.7027052044868469, "topk": 0.7173137068748474, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-19:0:1", "g": 0.700478196144104, "topk": 0.6979185342788696, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-04:3:1", "g": 0.011613596230745316, "topk": 0.004663270898163319, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "links-19:2:0", "g": 0.008953502401709557, "topk": 0.00260902545414865, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "timeline-23:1:1", "g": 0.4573695659637451, "topk": 0.5777161717414856, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": []}
+{"id": "links-12:3:1", "g": 0.016945675015449524, "topk": 0.007021650051077207, "tokens": 133, "context_tokens": 92, "truncated": false, "labels": []}
+{"id": "numbers-11:5:1", "g": 0.3414727449417114, "topk": 0.46299588680267334, "tokens": 404, "context_tokens": 366, "truncated": false, "labels": []}
+{"id": "roles-06:5:1", "g": 0.031030012294650078, "topk": 0.034448971350987755, "tokens": 121, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "numbers-10:3:1", "g": 0.026090499013662338, "topk": 0.011726209272940954, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "links-16:5:1", "g": 0.017607225105166435, "topk": 0.008313793999453386, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-04:4:0", "g": 0.01233659964054823, "topk": 0.007291627116501331, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-18:2:0", "g": 0.8356425762176514, "topk": 0.8296606739362081, "tokens": 292, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "links-17:1:1", "g": 0.03436974063515663, "topk": 0.03251015208661556, "tokens": 130, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "demo-3144:3:1", "g": 0.562818706035614, "topk": 0.6590315699577332, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-23:5:0", "g": 0.8045008778572083, "topk": 0.8179897864659628, "tokens": 550, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 22}]}
+{"id": "timeline-12:4:1", "g": 0.024675020948052406, "topk": 0.0158770273750027, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": []}
+{"id": "numbers-18:4:0", "g": 0.6360560655593872, "topk": 0.684765895207723, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "links-09:3:0", "g": 0.975314199924469, "topk": 0.8778006633122762, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-15:2:1", "g": 0.30008625984191895, "topk": 0.40092671910921734, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-03:4:0", "g": 0.29144981503486633, "topk": 0.4234711329142253, "tokens": 347, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "timeline-21:2:1", "g": 0.03728959336876869, "topk": 0.03167804765204588, "tokens": 334, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "numbers-13:2:1", "g": 0.636910080909729, "topk": 0.7209184964497884, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-03:2:1", "g": 0.047155994921922684, "topk": 0.05366318052013715, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-19:2:0", "g": 0.7622944116592407, "topk": 0.7696932554244995, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-22:2:0", "g": 0.5118429064750671, "topk": 0.5705615878105164, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-07:4:1", "g": 0.5113377571105957, "topk": 0.6285911202430725, "tokens": 299, "context_tokens": 250, "truncated": false, "labels": [{"start": 0, "end": 17}]}
+{"id": "numbers-06:1:0", "g": 0.7382014393806458, "topk": 0.7783112525939941, "tokens": 480, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-24:0:1", "g": 0.5885533690452576, "topk": 0.6600589156150818, "tokens": 226, "context_tokens": 155, "truncated": false, "labels": [{"start": 0, "end": 40}]}
+{"id": "links-25:1:0", "g": 0.9331372380256653, "topk": 0.8678144415219625, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-11:0:0", "g": 0.013058003038167953, "topk": 0.004352426777283351, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "links-22:0:0", "g": 0.021892491728067398, "topk": 0.011575517244637012, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-14:1:0", "g": 0.433450311422348, "topk": 0.5644500056902567, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "roles-11:5:0", "g": 0.8277997374534607, "topk": 0.8025950193405151, "tokens": 120, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-17:4:0", "g": 0.014441668055951595, "topk": 0.0071704342650870485, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "timeline-01:3:1", "g": 0.08156345039606094, "topk": 0.11518672853708267, "tokens": 528, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "links-16:3:1", "g": 0.01980292797088623, "topk": 0.010086063606043657, "tokens": 114, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-16:4:1", "g": 0.3113909661769867, "topk": 0.37540053327878314, "tokens": 193, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "links-18:4:1", "g": 0.9742166996002197, "topk": 0.8950626055399576, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-25:2:1", "g": 0.1908460259437561, "topk": 0.30611016352971393, "tokens": 544, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "links-01:1:0", "g": 0.5028221607208252, "topk": 0.5638062159220377, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-03:5:1", "g": 0.07173185050487518, "topk": 0.10533574223518372, "tokens": 349, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "roles-09:2:0", "g": 0.011853679083287716, "topk": 0.00528086069971323, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-18:3:0", "g": 0.8717358112335205, "topk": 0.8510181506474813, "tokens": 292, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "numbers-11:3:1", "g": 0.43026089668273926, "topk": 0.5281193852424622, "tokens": 403, "context_tokens": 366, "truncated": false, "labels": []}
+{"id": "roles-08:2:0", "g": 0.01963834837079048, "topk": 0.013503573524455229, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "timeline-08:2:0", "g": 0.050565872341394424, "topk": 0.07397643973429997, "tokens": 397, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "timeline-04:5:0", "g": 0.09087374806404114, "topk": 0.14268882075945535, "tokens": 168, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "numbers-24:5:1", "g": 0.4500533938407898, "topk": 0.533606747786204, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": []}
+{"id": "timeline-20:5:1", "g": 0.043586671352386475, "topk": 0.051340860625108085, "tokens": 381, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "timeline-13:5:1", "g": 0.4384509325027466, "topk": 0.5244340896606445, "tokens": 267, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "numbers-06:4:1", "g": 0.7024722695350647, "topk": 0.7621949712435404, "tokens": 482, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-11:1:1", "g": 0.016082866117358208, "topk": 0.00618548272177577, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "links-25:0:0", "g": 0.02017110399901867, "topk": 0.009612252935767174, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "roles-21:2:0", "g": 0.01884777471423149, "topk": 0.013829712135096392, "tokens": 112, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-18:3:1", "g": 0.012608228251338005, "topk": 0.003804481588304043, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "roles-24:3:0", "g": 0.7061792016029358, "topk": 0.7447969118754069, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-25:1:1", "g": 0.1404007077217102, "topk": 0.2333681583404541, "tokens": 544, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "timeline-08:3:0", "g": 0.21375130116939545, "topk": 0.3204081654548645, "tokens": 397, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "timeline-06:2:0", "g": 0.0405326709151268, "topk": 0.06687182188034058, "tokens": 385, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "timeline-15:2:1", "g": 0.3401866853237152, "topk": 0.451126625140508, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "roles-17:0:1", "g": 0.6401496529579163, "topk": 0.659541666507721, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-03:1:0", "g": 0.04305710271000862, "topk": 0.0627963940302531, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "timeline-19:3:1", "g": 0.02359304390847683, "topk": 0.023479240636030834, "tokens": 134, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-13:4:0", "g": 0.017639918252825737, "topk": 0.00755125501503547, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-03:0:0", "g": 0.015727009624242783, "topk": 0.011725810666879019, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "demo-3144:1:1", "g": 0.2606408894062042, "topk": 0.3991296688715617, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": []}
+{"id": "roles-05:4:1", "g": 0.7755425572395325, "topk": 0.7875813444455465, "tokens": 122, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "timeline-22:3:1", "g": 0.03824573755264282, "topk": 0.03785523151357969, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-05:4:1", "g": 0.6326917409896851, "topk": 0.6580907305081686, "tokens": 332, "context_tokens": 292, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "numbers-09:5:0", "g": 0.6057807207107544, "topk": 0.6839390198389689, "tokens": 327, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-01:5:0", "g": 0.629752516746521, "topk": 0.6857774257659912, "tokens": 122, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-16:1:0", "g": 0.5939366221427917, "topk": 0.6802485585212708, "tokens": 368, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-12:5:1", "g": 0.022243088111281395, "topk": 0.013264744232098261, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-13:3:1", "g": 0.01564376801252365, "topk": 0.006089485405633847, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-19:4:0", "g": 0.013502041809260845, "topk": 0.00612058521558841, "tokens": 112, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-23:0:0", "g": 0.027155686169862747, "topk": 0.018060836320122082, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-22:1:1", "g": 0.0186807569116354, "topk": 0.0074034879604975385, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-08:5:1", "g": 0.3788887858390808, "topk": 0.5407809416453043, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": []}
+{"id": "links-19:2:1", "g": 0.5080687403678894, "topk": 0.5111130674680074, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-21:0:1", "g": 0.9683785438537598, "topk": 0.8553647994995117, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-07:5:1", "g": 0.018008247017860413, "topk": 0.00933521194383502, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-20:2:0", "g": 0.034809812903404236, "topk": 0.03246601050098737, "tokens": 185, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "roles-12:3:0", "g": 0.9462562203407288, "topk": 0.8645808299382528, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-10:1:1", "g": 0.01582932285964489, "topk": 0.008254239956537882, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-23:1:1", "g": 0.11294862627983093, "topk": 0.1785961091518402, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "roles-24:5:0", "g": 0.7024900913238525, "topk": 0.7435297767321268, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "timeline-06:0:0", "g": 0.04673150181770325, "topk": 0.07853725304206212, "tokens": 385, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "timeline-15:4:1", "g": 0.24468474090099335, "topk": 0.3586549659570058, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "numbers-13:3:1", "g": 0.11319979280233383, "topk": 0.220772718389829, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "timeline-07:2:1", "g": 0.7261750102043152, "topk": 0.7511464357376099, "tokens": 266, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "numbers-09:3:0", "g": 0.792626142501831, "topk": 0.7897686163584391, "tokens": 323, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-02:0:1", "g": 0.7232040166854858, "topk": 0.727894107500712, "tokens": 272, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-14:1:0", "g": 0.6985399127006531, "topk": 0.7146177887916565, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-19:3:0", "g": 0.8128310441970825, "topk": 0.7865231037139893, "tokens": 136, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-21:0:1", "g": 0.5419294238090515, "topk": 0.6057134668032328, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-12:2:1", "g": 0.8214066624641418, "topk": 0.7830787897109985, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-04:5:1", "g": 0.02090080827474594, "topk": 0.009168374041716257, "tokens": 119, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "links-25:2:0", "g": 0.020746886730194092, "topk": 0.00931815958271424, "tokens": 136, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "numbers-05:2:0", "g": 0.049541011452674866, "topk": 0.07959749052921931, "tokens": 330, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "roles-25:5:1", "g": 0.021686850115656853, "topk": 0.01610044576227665, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-19:4:1", "g": 0.7912861704826355, "topk": 0.7683956424395243, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-06:4:0", "g": 0.02961818128824234, "topk": 0.024345211684703827, "tokens": 121, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "timeline-05:0:0", "g": 0.06077183783054352, "topk": 0.0832102969288826, "tokens": 297, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-07:4:0", "g": 0.018123473972082138, "topk": 0.00989264746507009, "tokens": 123, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "links-03:3:1", "g": 0.021922923624515533, "topk": 0.012982776078085104, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "timeline-24:4:1", "g": 0.48383212089538574, "topk": 0.5919378995895386, "tokens": 223, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "numbers-01:4:1", "g": 0.07801211625337601, "topk": 0.1207090715567271, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "timeline-19:0:0", "g": 0.02026672475039959, "topk": 0.02464294557770093, "tokens": 136, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-21:1:1", "g": 0.03411232680082321, "topk": 0.02931796759366989, "tokens": 334, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "timeline-02:5:1", "g": 0.016026366502046585, "topk": 0.004804839535305898, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "numbers-21:4:1", "g": 0.3736887276172638, "topk": 0.47127361098925274, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-04:2:1", "g": 0.5740922093391418, "topk": 0.6247844696044922, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-02:5:0", "g": 0.6446266770362854, "topk": 0.7029897769292196, "tokens": 119, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-23:2:1", "g": 0.8019012808799744, "topk": 0.800715963045756, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-17:3:0", "g": 0.49274399876594543, "topk": 0.6043551166852316, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-02:5:0", "g": 0.9888823628425598, "topk": 0.9029423594474792, "tokens": 145, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-22:5:1", "g": 0.6851050853729248, "topk": 0.7136784195899963, "tokens": 172, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-15:0:0", "g": 0.015677057206630707, "topk": 0.004862882662564516, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-23:4:0", "g": 0.028347572311758995, "topk": 0.028887858614325523, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "roles-25:2:0", "g": 0.015177940018475056, "topk": 0.008600205183029175, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-13:2:1", "g": 0.6501700282096863, "topk": 0.6849633653958639, "tokens": 117, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-05:3:0", "g": 0.2050589621067047, "topk": 0.38715017835299176, "tokens": 330, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "roles-06:2:1", "g": 0.6710819602012634, "topk": 0.706687847773234, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-14:0:1", "g": 0.6317575573921204, "topk": 0.7063148617744446, "tokens": 417, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "roles-03:5:0", "g": 0.8124998807907104, "topk": 0.8043763240178426, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-08:2:1", "g": 0.7364526987075806, "topk": 0.7625883420308431, "tokens": 108, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "links-07:0:0", "g": 0.017522472888231277, "topk": 0.009401492774486542, "tokens": 120, "context_tokens": 87, "truncated": false, "labels": []}
+{"id": "numbers-13:1:0", "g": 0.8684688210487366, "topk": 0.823542316754659, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-10:5:0", "g": 0.9870911836624146, "topk": 0.9184359312057495, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-12:4:1", "g": 0.7706431746482849, "topk": 0.7891793847084045, "tokens": 131, "context_tokens": 92, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-02:5:0", "g": 0.7518943548202515, "topk": 0.7745614449183146, "tokens": 280, "context_tokens": 231, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-03:1:0", "g": 0.18578152358531952, "topk": 0.2832373281319936, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-03:1:1", "g": 0.05976530909538269, "topk": 0.10236663868029912, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "demo-3144:0:1", "g": 0.7095142602920532, "topk": 0.7478239138921102, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-09:5:1", "g": 0.010008018463850021, "topk": 0.003682744223624468, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-06:2:0", "g": 0.03369320556521416, "topk": 0.031421015659968056, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-14:3:1", "g": 0.017427511513233185, "topk": 0.007878843074043592, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "roles-11:1:0", "g": 0.9349850416183472, "topk": 0.8663125038146973, "tokens": 123, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-19:1:1", "g": 0.3012090027332306, "topk": 0.36302757263183594, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": []}
+{"id": "numbers-05:4:0", "g": 0.04810372740030289, "topk": 0.07655171304941177, "tokens": 329, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "roles-22:1:0", "g": 0.845410168170929, "topk": 0.8042858242988586, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-12:5:0", "g": 0.8025254011154175, "topk": 0.7793335715929667, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-20:2:1", "g": 0.5851244330406189, "topk": 0.6249558726946512, "tokens": 383, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 20}]}
+{"id": "timeline-24:4:0", "g": 0.3466830253601074, "topk": 0.507832666238149, "tokens": 221, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "timeline-18:2:0", "g": 0.013789430260658264, "topk": 0.005168985264996688, "tokens": 874, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "numbers-07:5:0", "g": 0.08224233239889145, "topk": 0.12345998485883077, "tokens": 293, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "timeline-02:1:0", "g": 0.026163477450609207, "topk": 0.017588860044876736, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "numbers-12:2:0", "g": 0.08446346968412399, "topk": 0.11851853132247925, "tokens": 536, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "demo-3144:0:0", "g": 0.2625586688518524, "topk": 0.4017370541890462, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": []}
+{"id": "numbers-01:2:1", "g": 0.04758339747786522, "topk": 0.05476665496826172, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "numbers-09:4:1", "g": 0.7648758292198181, "topk": 0.7681617736816406, "tokens": 325, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-11:4:0", "g": 0.5619708895683289, "topk": 0.6514617403348287, "tokens": 406, "context_tokens": 366, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-16:1:1", "g": 0.43222758173942566, "topk": 0.5333383878072103, "tokens": 369, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "timeline-18:4:0", "g": 0.013529583811759949, "topk": 0.004925760750969251, "tokens": 883, "context_tokens": 836, "truncated": false, "labels": []}
+{"id": "roles-21:0:0", "g": 0.018914448097348213, "topk": 0.013894470718999704, "tokens": 112, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-17:0:1", "g": 0.20504900813102722, "topk": 0.325867881377538, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-03:5:1", "g": 0.18327641487121582, "topk": 0.265390286842982, "tokens": 364, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "timeline-24:5:0", "g": 0.418152779340744, "topk": 0.5629695852597555, "tokens": 221, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "links-03:1:1", "g": 0.023661194369196892, "topk": 0.016093107561270397, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-17:1:1", "g": 0.4613834321498871, "topk": 0.5371956825256348, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": []}
+{"id": "roles-21:5:1", "g": 0.013328325934708118, "topk": 0.004074669365460674, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-16:3:1", "g": 0.024455493316054344, "topk": 0.015978326400121052, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "roles-11:5:1", "g": 0.0183156318962574, "topk": 0.009881777999301752, "tokens": 120, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-08:0:0", "g": 0.04561711475253105, "topk": 0.06343786294261615, "tokens": 397, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-16:2:0", "g": 0.01966148614883423, "topk": 0.008341068867594004, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "numbers-17:3:0", "g": 0.6889693737030029, "topk": 0.7084979017575582, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-15:3:0", "g": 0.6364757418632507, "topk": 0.6521558364232382, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": [{"start": 0, "end": 24}]}
+{"id": "timeline-21:4:1", "g": 0.34490877389907837, "topk": 0.48613518476486206, "tokens": 341, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "links-13:4:0", "g": 0.0175457950681448, "topk": 0.008459693907449642, "tokens": 116, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "demo-3144:4:0", "g": 0.1188686192035675, "topk": 0.2074360450108846, "tokens": 524, "context_tokens": 484, "truncated": false, "labels": []}
+{"id": "links-17:4:0", "g": 0.03568326681852341, "topk": 0.044910124192635216, "tokens": 136, "context_tokens": 91, "truncated": false, "labels": []}
+{"id": "links-16:4:1", "g": 0.5910912156105042, "topk": 0.6539105971654257, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-10:5:1", "g": 0.033319298177957535, "topk": 0.0383396123846372, "tokens": 273, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "timeline-17:1:1", "g": 0.2805668115615845, "topk": 0.43283093969027203, "tokens": 308, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-19:2:0", "g": 0.016306346282362938, "topk": 0.007831170844535032, "tokens": 113, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "links-04:4:0", "g": 0.01718071848154068, "topk": 0.006352638980994622, "tokens": 119, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-22:2:0", "g": 0.08757591992616653, "topk": 0.1379966288805008, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-14:2:0", "g": 0.049121513962745667, "topk": 0.048265750209490456, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": []}
+{"id": "timeline-11:3:0", "g": 0.6950532793998718, "topk": 0.6930204033851624, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "demo-3144:2:1", "g": 0.728765070438385, "topk": 0.7629209558169047, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-23:5:0", "g": 0.6517995595932007, "topk": 0.7002166509628296, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-15:4:0", "g": 0.016277598217129707, "topk": 0.006802125678708156, "tokens": 141, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "numbers-22:0:1", "g": 0.4379752278327942, "topk": 0.5495298306147257, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": []}
+{"id": "numbers-20:1:1", "g": 0.041230056434869766, "topk": 0.06653452912966411, "tokens": 186, "context_tokens": 134, "truncated": false, "labels": []}
+{"id": "timeline-04:1:1", "g": 0.05786958336830139, "topk": 0.10676674296458562, "tokens": 166, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "numbers-24:3:0", "g": 0.7508527636528015, "topk": 0.7528608441352844, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-23:0:1", "g": 0.6023611426353455, "topk": 0.6519878109296163, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "timeline-21:2:0", "g": 0.028730927035212517, "topk": 0.03165023463467757, "tokens": 332, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "links-25:4:0", "g": 0.020137466490268707, "topk": 0.010437929692367712, "tokens": 133, "context_tokens": 96, "truncated": false, "labels": []}
+{"id": "links-24:0:0", "g": 0.019861040636897087, "topk": 0.007993898044029871, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-01:1:1", "g": 0.03316235914826393, "topk": 0.024986763795216877, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "timeline-01:4:0", "g": 0.06986572593450546, "topk": 0.09497594585021336, "tokens": 542, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "links-21:1:0", "g": 0.8622393012046814, "topk": 0.8179682294527689, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-10:4:1", "g": 0.9269915819168091, "topk": 0.8372581203778585, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-17:5:1", "g": 0.01096787117421627, "topk": 0.0051384589945276575, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "numbers-13:5:0", "g": 0.7534955143928528, "topk": 0.7569311062494913, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-23:5:0", "g": 0.8961300253868103, "topk": 0.8358034690221151, "tokens": 291, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-09:1:1", "g": 0.021026547998189926, "topk": 0.011909884090224901, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "links-15:3:1", "g": 0.018862996250391006, "topk": 0.017395264469087124, "tokens": 138, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "timeline-09:0:0", "g": 0.012898937799036503, "topk": 0.004460873237500588, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "links-20:2:1", "g": 0.6748707294464111, "topk": 0.6962357560793558, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-02:1:1", "g": 0.01988094486296177, "topk": 0.007734269369393587, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "numbers-09:0:0", "g": 0.4460548758506775, "topk": 0.5685598254203796, "tokens": 323, "context_tokens": 284, "truncated": false, "labels": []}
+{"id": "numbers-10:2:0", "g": 0.017839904874563217, "topk": 0.011696411607166132, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-04:2:1", "g": 0.5433703064918518, "topk": 0.6340187986691793, "tokens": 388, "context_tokens": 349, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-16:0:0", "g": 0.019298093393445015, "topk": 0.00811328769971927, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "links-22:4:1", "g": 0.5571128129959106, "topk": 0.6014272769292196, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "numbers-25:4:1", "g": 0.13323359191417694, "topk": 0.22260886430740356, "tokens": 321, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "roles-10:4:1", "g": 0.7001709342002869, "topk": 0.687731941541036, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-06:0:0", "g": 0.017101380974054337, "topk": 0.008851181094845137, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "roles-08:3:0", "g": 0.42400413751602173, "topk": 0.5474991997083029, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": []}
+{"id": "roles-22:0:1", "g": 0.8204247355461121, "topk": 0.7658827503522238, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-04:0:1", "g": 0.6671602129936218, "topk": 0.7066956957181295, "tokens": 116, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-14:4:0", "g": 0.7213112711906433, "topk": 0.7380491097768148, "tokens": 413, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "timeline-12:1:0", "g": 0.7331284284591675, "topk": 0.7501679261525472, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-24:1:1", "g": 0.018740229308605194, "topk": 0.007795803714543581, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-20:0:0", "g": 0.012096812948584557, "topk": 0.007024086390932401, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-11:2:1", "g": 0.7406691908836365, "topk": 0.7676947514216105, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-14:2:1", "g": 0.10643942654132843, "topk": 0.10782147198915482, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-24:5:1", "g": 0.012037193402647972, "topk": 0.004674524224052827, "tokens": 119, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-24:0:1", "g": 0.6323416233062744, "topk": 0.6806616187095642, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-12:0:1", "g": 0.7741615176200867, "topk": 0.7837075789769491, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-22:4:0", "g": 0.020352493971586227, "topk": 0.009343202536304792, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-10:0:1", "g": 0.46400895714759827, "topk": 0.5739951928456625, "tokens": 250, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-02:1:1", "g": 0.03403110429644585, "topk": 0.030505649124582607, "tokens": 272, "context_tokens": 231, "truncated": false, "labels": []}
+{"id": "roles-13:0:0", "g": 0.019099874421954155, "topk": 0.00919904668504993, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-15:1:1", "g": 0.04597331956028938, "topk": 0.0502253882586956, "tokens": 285, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "numbers-03:3:1", "g": 0.050314292311668396, "topk": 0.08523330589135487, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "links-10:3:0", "g": 0.9937673807144165, "topk": 0.9227097630500793, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "links-08:1:0", "g": 0.6242656111717224, "topk": 0.6521759231885275, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-07:4:1", "g": 0.8060793280601501, "topk": 0.8001119693120321, "tokens": 267, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "links-21:1:1", "g": 0.01830696128308773, "topk": 0.010249120648950338, "tokens": 112, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "links-22:2:1", "g": 0.5819668173789978, "topk": 0.6225564877192179, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-01:2:1", "g": 0.8635953664779663, "topk": 0.8332438866297404, "tokens": 528, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-22:3:0", "g": 0.5589959025382996, "topk": 0.6503957907358805, "tokens": 284, "context_tokens": 246, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-13:4:0", "g": 0.13726955652236938, "topk": 0.19623843332131705, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": []}
+{"id": "timeline-01:3:0", "g": 0.944767951965332, "topk": 0.8830543557802836, "tokens": 538, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 26}]}
+{"id": "timeline-09:5:0", "g": 0.4672028124332428, "topk": 0.521299680074056, "tokens": 338, "context_tokens": 288, "truncated": false, "labels": []}
+{"id": "links-07:4:1", "g": 0.5745880007743835, "topk": 0.6094666719436646, "tokens": 124, "context_tokens": 87, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "timeline-07:3:1", "g": 0.1230311319231987, "topk": 0.20761451125144958, "tokens": 266, "context_tokens": 217, "truncated": false, "labels": []}
+{"id": "roles-20:1:1", "g": 0.012908384203910828, "topk": 0.004701321634153525, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-15:5:0", "g": 0.3887501657009125, "topk": 0.5464461247126261, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "timeline-21:3:0", "g": 0.030220383778214455, "topk": 0.03428196907043457, "tokens": 332, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "links-06:2:1", "g": 0.8981602191925049, "topk": 0.8696843981742859, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-14:3:0", "g": 0.7479599118232727, "topk": 0.7728758255640665, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-03:2:0", "g": 0.015503901988267899, "topk": 0.01178752165287733, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-10:5:0", "g": 0.47393232583999634, "topk": 0.6006127993265787, "tokens": 252, "context_tokens": 212, "truncated": false, "labels": []}
+{"id": "numbers-05:2:1", "g": 0.6003968715667725, "topk": 0.6406288941701254, "tokens": 333, "context_tokens": 292, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "links-02:3:1", "g": 0.019210198894143105, "topk": 0.008251414479066929, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "timeline-22:4:0", "g": 0.06262895464897156, "topk": 0.069050798813502, "tokens": 296, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "roles-22:3:1", "g": 0.018591392785310745, "topk": 0.00739396611849467, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "numbers-05:3:1", "g": 0.3851388096809387, "topk": 0.47143976887067157, "tokens": 333, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "roles-03:5:1", "g": 0.014377091079950333, "topk": 0.007251044735312462, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "timeline-09:3:0", "g": 0.5368823409080505, "topk": 0.5604513088862101, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-24:5:1", "g": 0.24267739057540894, "topk": 0.354800413052241, "tokens": 223, "context_tokens": 155, "truncated": false, "labels": []}
+{"id": "numbers-17:3:1", "g": 0.2574939727783203, "topk": 0.35359448194503784, "tokens": 325, "context_tokens": 287, "truncated": false, "labels": []}
+{"id": "timeline-13:3:1", "g": 0.3847183287143707, "topk": 0.5092629889647166, "tokens": 268, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "roles-16:0:1", "g": 0.763486385345459, "topk": 0.7807490626970927, "tokens": 113, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-04:3:0", "g": 0.6735682487487793, "topk": 0.6957221825917562, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "roles-18:0:1", "g": 0.5585491061210632, "topk": 0.6484949191411337, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-20:2:0", "g": 0.3921772241592407, "topk": 0.5027769605318705, "tokens": 387, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "numbers-21:2:0", "g": 0.3150046765804291, "topk": 0.39962267875671387, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "links-05:4:1", "g": 0.6266510486602783, "topk": 0.6424140135447184, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-21:3:1", "g": 0.011786003597080708, "topk": 0.0037039420567452908, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "roles-07:5:0", "g": 0.8112823963165283, "topk": 0.8084069887797037, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-21:1:1", "g": 0.5504546761512756, "topk": 0.614821990331014, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "links-19:4:0", "g": 0.008789023384451866, "topk": 0.002629788708873093, "tokens": 132, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "numbers-05:0:0", "g": 0.05128272995352745, "topk": 0.08430098990599315, "tokens": 330, "context_tokens": 292, "truncated": false, "labels": []}
+{"id": "numbers-19:1:0", "g": 0.8115150332450867, "topk": 0.8032143314679464, "tokens": 254, "context_tokens": 216, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-21:0:1", "g": 0.6231774091720581, "topk": 0.6710506478945414, "tokens": 110, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "roles-19:2:1", "g": 0.8231308460235596, "topk": 0.7914042870203654, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-23:3:0", "g": 0.9415084719657898, "topk": 0.8811848958333334, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-05:2:1", "g": 0.4730748236179352, "topk": 0.5762205918629965, "tokens": 303, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "numbers-07:0:0", "g": 0.08396529406309128, "topk": 0.12528892854849497, "tokens": 291, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "demo-3144:4:1", "g": 0.6717256307601929, "topk": 0.7151371637980143, "tokens": 524, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-05:3:0", "g": 0.6722784638404846, "topk": 0.6887528498967489, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-16:5:0", "g": 0.305744469165802, "topk": 0.37616265813509625, "tokens": 193, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "numbers-08:3:1", "g": 0.5319211483001709, "topk": 0.6493808825810751, "tokens": 292, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-13:4:1", "g": 0.6380361318588257, "topk": 0.7180800040562948, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-09:0:1", "g": 0.6698540449142456, "topk": 0.7024668057759603, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-25:0:0", "g": 0.015284765511751175, "topk": 0.008890040529270967, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-03:5:0", "g": 0.08910033106803894, "topk": 0.1422430525223414, "tokens": 122, "context_tokens": 84, "truncated": false, "labels": []}
+{"id": "numbers-22:1:0", "g": 0.7222425937652588, "topk": 0.7361504038174947, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-02:2:0", "g": 0.020982343703508377, "topk": 0.01650275041659673, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "numbers-01:5:0", "g": 0.4588753283023834, "topk": 0.5986981590588888, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "numbers-22:2:1", "g": 0.44220706820487976, "topk": 0.5546099146207174, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": []}
+{"id": "timeline-04:2:1", "g": 0.22423964738845825, "topk": 0.3796948591868083, "tokens": 166, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "roles-06:0:0", "g": 0.03405408561229706, "topk": 0.0321147001037995, "tokens": 120, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "numbers-09:2:0", "g": 0.43757981061935425, "topk": 0.5629077553749084, "tokens": 323, "context_tokens": 284, "truncated": false, "labels": []}
+{"id": "numbers-23:0:0", "g": 0.911151647567749, "topk": 0.8782224456469218, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-01:2:1", "g": 0.6240443587303162, "topk": 0.6809276342391968, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-17:3:0", "g": 0.8407943844795227, "topk": 0.8383750120798746, "tokens": 134, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "numbers-08:2:1", "g": 0.5337955951690674, "topk": 0.6543554663658142, "tokens": 292, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-25:0:1", "g": 0.4461929500102997, "topk": 0.5411065816879272, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-01:2:0", "g": 0.02078353241086006, "topk": 0.012173111860950788, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "links-22:2:0", "g": 0.0217575840651989, "topk": 0.011293794959783554, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-12:3:1", "g": 0.01518526952713728, "topk": 0.0062114375953873, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-18:0:0", "g": 0.8423742651939392, "topk": 0.8350244561831156, "tokens": 292, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 16}]}
+{"id": "numbers-22:5:0", "g": 0.783221423625946, "topk": 0.7799509763717651, "tokens": 172, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-10:1:1", "g": 0.011344090104103088, "topk": 0.005013365298509598, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-06:4:0", "g": 0.40906381607055664, "topk": 0.5596818725268046, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": []}
+{"id": "demo-3144:5:0", "g": 0.7010218501091003, "topk": 0.7403507232666016, "tokens": 524, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-17:1:1", "g": 0.012932769022881985, "topk": 0.006875048701961835, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "roles-02:4:1", "g": 0.7596125602722168, "topk": 0.7638082504272461, "tokens": 118, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-03:3:0", "g": 0.838198721408844, "topk": 0.8286843697230021, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-13:1:1", "g": 0.3865862488746643, "topk": 0.5114667614301046, "tokens": 268, "context_tokens": 226, "truncated": false, "labels": []}
+{"id": "timeline-02:4:0", "g": 0.014712216332554817, "topk": 0.0057485577029486494, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "roles-13:5:0", "g": 0.44985759258270264, "topk": 0.5315391620000204, "tokens": 115, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "links-19:1:0", "g": 0.6582993865013123, "topk": 0.6003563602765402, "tokens": 130, "context_tokens": 98, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-09:5:1", "g": 0.5185569524765015, "topk": 0.5808413624763489, "tokens": 325, "context_tokens": 284, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-01:1:1", "g": 0.07217107713222504, "topk": 0.09871086478233337, "tokens": 528, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "links-20:1:0", "g": 0.743959903717041, "topk": 0.7588997483253479, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-25:1:0", "g": 0.7778804898262024, "topk": 0.7904038230578104, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-25:2:0", "g": 0.08096923679113388, "topk": 0.14503703514734903, "tokens": 526, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "numbers-11:2:1", "g": 0.45652908086776733, "topk": 0.5549799998601278, "tokens": 403, "context_tokens": 366, "truncated": false, "labels": []}
+{"id": "roles-07:4:1", "g": 0.7839424014091492, "topk": 0.800025999546051, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-21:3:0", "g": 0.8645144701004028, "topk": 0.8190412123998007, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-08:0:0", "g": 0.014308520592749119, "topk": 0.005519373652835687, "tokens": 107, "context_tokens": 70, "truncated": false, "labels": []}
+{"id": "links-02:4:0", "g": 0.01968579739332199, "topk": 0.014916254517932733, "tokens": 145, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "timeline-08:2:1", "g": 0.22176344692707062, "topk": 0.32005120317141217, "tokens": 406, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-03:1:1", "g": 0.01394718885421753, "topk": 0.006417588020364444, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-01:4:0", "g": 0.2758396863937378, "topk": 0.4479054311911265, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "numbers-08:4:1", "g": 0.37838035821914673, "topk": 0.5420826276143392, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": []}
+{"id": "numbers-12:4:0", "g": 0.06786047667264938, "topk": 0.1031060516834259, "tokens": 546, "context_tokens": 495, "truncated": false, "labels": []}
+{"id": "numbers-15:4:1", "g": 0.06827593594789505, "topk": 0.08469626059134801, "tokens": 287, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-04:3:1", "g": 0.01919088326394558, "topk": 0.008396738829712072, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-18:5:0", "g": 0.6774547696113586, "topk": 0.7206172545750936, "tokens": 123, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-05:0:1", "g": 0.7421505451202393, "topk": 0.756023108959198, "tokens": 113, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-07:3:0", "g": 0.6141738891601562, "topk": 0.651938239733378, "tokens": 291, "context_tokens": 250, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "links-15:5:1", "g": 0.0186113603413105, "topk": 0.014988756738603115, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "links-20:3:0", "g": 0.7163955569267273, "topk": 0.7381078004837036, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "timeline-10:4:1", "g": 0.5654699206352234, "topk": 0.6047206123669943, "tokens": 273, "context_tokens": 213, "truncated": false, "labels": [{"start": 0, "end": 32}]}
+{"id": "roles-24:0:0", "g": 0.015167908743023872, "topk": 0.006347049493342638, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "timeline-25:0:0", "g": 0.08639243990182877, "topk": 0.1575410614411036, "tokens": 526, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "timeline-17:4:0", "g": 0.3577572703361511, "topk": 0.5023907522360483, "tokens": 311, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "links-24:5:1", "g": 0.01931161619722843, "topk": 0.00886387393499414, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-22:0:1", "g": 0.5938880443572998, "topk": 0.6330156922340393, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-23:3:0", "g": 0.7811931371688843, "topk": 0.7822571595509847, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-16:0:0", "g": 0.020105961710214615, "topk": 0.008364477660506964, "tokens": 113, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-12:4:0", "g": 0.5278524160385132, "topk": 0.6379038095474243, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-23:3:1", "g": 0.12780651450157166, "topk": 0.20023892323176065, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-20:0:1", "g": 0.5686486959457397, "topk": 0.6127199133237203, "tokens": 383, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 20}]}
+{"id": "numbers-25:5:1", "g": 0.10344385355710983, "topk": 0.17379682759443918, "tokens": 321, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-02:4:1", "g": 0.6067288517951965, "topk": 0.6505871415138245, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "links-11:3:0", "g": 0.7584770321846008, "topk": 0.7808049122492472, "tokens": 109, "context_tokens": 72, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-15:1:0", "g": 0.45248204469680786, "topk": 0.5712947845458984, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-06:2:1", "g": 0.7251622080802917, "topk": 0.7738518516222636, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-01:3:1", "g": 0.01587742753326893, "topk": 0.006970698634783427, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-11:2:0", "g": 0.012777838855981827, "topk": 0.004235136788338423, "tokens": 400, "context_tokens": 365, "truncated": false, "labels": []}
+{"id": "timeline-14:0:0", "g": 0.027137860655784607, "topk": 0.026014384503165882, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "links-06:5:1", "g": 0.014737001620233059, "topk": 0.011288918244342009, "tokens": 147, "context_tokens": 105, "truncated": false, "labels": []}
+{"id": "links-14:1:0", "g": 0.7535906434059143, "topk": 0.7768046855926514, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-20:0:0", "g": 0.018656598404049873, "topk": 0.009111571746567885, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-02:2:1", "g": 0.11038052290678024, "topk": 0.16272512078285217, "tokens": 302, "context_tokens": 260, "truncated": false, "labels": []}
+{"id": "roles-08:0:1", "g": 0.5071285963058472, "topk": 0.5677589178085327, "tokens": 114, "context_tokens": 76, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-05:3:0", "g": 0.8694843053817749, "topk": 0.8425335685412089, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "numbers-01:5:1", "g": 0.044111788272857666, "topk": 0.05198971678813299, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "numbers-07:0:1", "g": 0.4917213022708893, "topk": 0.6103677153587341, "tokens": 297, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "links-21:5:1", "g": 0.017014626413583755, "topk": 0.009574857850869497, "tokens": 111, "context_tokens": 74, "truncated": false, "labels": []}
+{"id": "links-15:0:1", "g": 0.6374238133430481, "topk": 0.6983458995819092, "tokens": 138, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "links-06:1:0", "g": 0.8139368891716003, "topk": 0.7842007279396057, "tokens": 142, "context_tokens": 105, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "numbers-14:1:0", "g": 0.5745261311531067, "topk": 0.6246799826622009, "tokens": 415, "context_tokens": 376, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "timeline-21:5:0", "g": 0.175335094332695, "topk": 0.27538416783014935, "tokens": 339, "context_tokens": 285, "truncated": false, "labels": []}
+{"id": "roles-02:2:1", "g": 0.8029668927192688, "topk": 0.7912047505378723, "tokens": 117, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-20:3:1", "g": 0.01301557570695877, "topk": 0.004748899644861619, "tokens": 114, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "numbers-21:4:0", "g": 0.22527140378952026, "topk": 0.2973031500975291, "tokens": 298, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-04:0:0", "g": 0.013517523184418678, "topk": 0.0063779945485293865, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-22:3:1", "g": 0.5044545531272888, "topk": 0.5972012480099996, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "numbers-01:3:0", "g": 0.35211181640625, "topk": 0.49274306495984393, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "links-15:5:0", "g": 0.7100446224212646, "topk": 0.7167384227116903, "tokens": 141, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "numbers-16:4:1", "g": 0.6325963139533997, "topk": 0.6902555624643961, "tokens": 370, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-09:3:0", "g": 0.8087353110313416, "topk": 0.7905787825584412, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-01:0:0", "g": 0.021308736875653267, "topk": 0.012763075530529022, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "links-24:4:0", "g": 0.020277436822652817, "topk": 0.008819695562124252, "tokens": 120, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-18:4:0", "g": 0.016981441527605057, "topk": 0.008867327123880386, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": []}
+{"id": "roles-24:1:0", "g": 0.7078543901443481, "topk": 0.7456241846084595, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-12:4:1", "g": 0.5806885957717896, "topk": 0.6704150636990865, "tokens": 544, "context_tokens": 495, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "timeline-04:3:0", "g": 0.37801262736320496, "topk": 0.5263774196306864, "tokens": 172, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "demo-3144:3:0", "g": 0.7486687302589417, "topk": 0.7672152320543925, "tokens": 520, "context_tokens": 484, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "numbers-20:0:1", "g": 0.5855879187583923, "topk": 0.6756609876950582, "tokens": 186, "context_tokens": 134, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "timeline-04:0:0", "g": 0.08880738168954849, "topk": 0.1549607813358307, "tokens": 172, "context_tokens": 113, "truncated": false, "labels": []}
+{"id": "timeline-08:5:1", "g": 0.030652359127998352, "topk": 0.0226200670003891, "tokens": 400, "context_tokens": 348, "truncated": false, "labels": []}
+{"id": "roles-01:2:0", "g": 0.014919462613761425, "topk": 0.005053585395216942, "tokens": 114, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-07:0:1", "g": 0.7258328795433044, "topk": 0.7507643500963846, "tokens": 266, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "roles-09:1:1", "g": 0.010253489017486572, "topk": 0.005045729534079631, "tokens": 115, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "roles-12:1:1", "g": 0.01507834903895855, "topk": 0.006202449090778828, "tokens": 110, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-07:3:1", "g": 0.22065751254558563, "topk": 0.3548354208469391, "tokens": 297, "context_tokens": 250, "truncated": false, "labels": []}
+{"id": "numbers-08:1:1", "g": 0.5185188055038452, "topk": 0.6427395542462667, "tokens": 292, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-12:0:1", "g": 0.8345879316329956, "topk": 0.7958421111106873, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-10:4:0", "g": 0.0144796222448349, "topk": 0.0066796536557376385, "tokens": 117, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "timeline-16:3:0", "g": 0.2929544448852539, "topk": 0.36535725990931195, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "numbers-24:2:0", "g": 0.1636519879102707, "topk": 0.21858232220013937, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": []}
+{"id": "links-14:4:1", "g": 0.06795065850019455, "topk": 0.07165743907292683, "tokens": 119, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "roles-14:5:1", "g": 0.015733247622847557, "topk": 0.006558433640748262, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-10:3:1", "g": 0.04276032745838165, "topk": 0.059982430189847946, "tokens": 272, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "roles-10:5:0", "g": 0.7859570384025574, "topk": 0.7898009816805521, "tokens": 112, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-18:5:0", "g": 0.6448423266410828, "topk": 0.6713089744249979, "tokens": 883, "context_tokens": 836, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "roles-21:3:0", "g": 0.4577360451221466, "topk": 0.5278461774190267, "tokens": 112, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "timeline-03:1:1", "g": 0.12861843407154083, "topk": 0.20418711503346762, "tokens": 350, "context_tokens": 298, "truncated": false, "labels": []}
+{"id": "timeline-19:1:1", "g": 0.02363998256623745, "topk": 0.02358834631741047, "tokens": 134, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "links-01:5:1", "g": 0.02063928358256817, "topk": 0.011415393091738224, "tokens": 122, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "links-10:5:1", "g": 0.014867519028484821, "topk": 0.007755208915720384, "tokens": 118, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-25:1:0", "g": 0.2653437852859497, "topk": 0.4083091119925181, "tokens": 322, "context_tokens": 265, "truncated": false, "labels": []}
+{"id": "timeline-14:2:0", "g": 0.02707907184958458, "topk": 0.025385199735562008, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "numbers-08:2:0", "g": 0.5768715739250183, "topk": 0.673172136147817, "tokens": 290, "context_tokens": 239, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "roles-23:2:0", "g": 0.15235278010368347, "topk": 0.2347866098086039, "tokens": 119, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "numbers-01:2:0", "g": 0.14555807411670685, "topk": 0.24081047375996908, "tokens": 300, "context_tokens": 255, "truncated": false, "labels": []}
+{"id": "roles-17:3:0", "g": 0.5507709980010986, "topk": 0.5838117003440857, "tokens": 104, "context_tokens": 70, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "links-05:0:1", "g": 0.746644139289856, "topk": 0.752227783203125, "tokens": 133, "context_tokens": 97, "truncated": false, "labels": [{"start": 0, "end": 6}]}
+{"id": "roles-24:2:1", "g": 0.7021056413650513, "topk": 0.6952236493428549, "tokens": 115, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "numbers-13:3:0", "g": 0.8649002909660339, "topk": 0.8219502568244934, "tokens": 389, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "numbers-23:2:0", "g": 0.9018450379371643, "topk": 0.8730049530665079, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "roles-13:3:0", "g": 0.5696215629577637, "topk": 0.6330845157305399, "tokens": 116, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-09:1:0", "g": 0.5173928141593933, "topk": 0.5468060771624247, "tokens": 327, "context_tokens": 288, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "links-22:1:0", "g": 0.6733040809631348, "topk": 0.6794174710909525, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": [{"start": 0, "end": 5}]}
+{"id": "timeline-16:1:0", "g": 0.3000412881374359, "topk": 0.3723260462284088, "tokens": 189, "context_tokens": 142, "truncated": false, "labels": []}
+{"id": "links-19:5:0", "g": 0.6513970494270325, "topk": 0.5888704458872477, "tokens": 132, "context_tokens": 98, "truncated": false, "labels": [{"start": 0, "end": 10}]}
+{"id": "links-09:4:1", "g": 0.9733954668045044, "topk": 0.8690082828203837, "tokens": 118, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-23:1:1", "g": 0.4557541310787201, "topk": 0.5014249583085378, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": []}
+{"id": "roles-18:3:0", "g": 0.5100066661834717, "topk": 0.6219158172607422, "tokens": 120, "context_tokens": 84, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "timeline-23:4:1", "g": 0.7446990609169006, "topk": 0.77679044008255, "tokens": 550, "context_tokens": 498, "truncated": false, "labels": [{"start": 0, "end": 27}]}
+{"id": "timeline-20:4:0", "g": 0.2586671710014343, "topk": 0.3864397207895915, "tokens": 385, "context_tokens": 329, "truncated": false, "labels": []}
+{"id": "links-04:2:0", "g": 0.017726797610521317, "topk": 0.006609081756323576, "tokens": 122, "context_tokens": 85, "truncated": false, "labels": []}
+{"id": "roles-14:2:0", "g": 0.023188944905996323, "topk": 0.011740860839684805, "tokens": 116, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-19:1:0", "g": 0.809791088104248, "topk": 0.784974733988444, "tokens": 136, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-11:4:1", "g": 0.5823509097099304, "topk": 0.6575768192609152, "tokens": 120, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "links-15:1:0", "g": 0.6895422339439392, "topk": 0.70662788550059, "tokens": 139, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 8}]}
+{"id": "timeline-06:3:1", "g": 0.12856844067573547, "topk": 0.20914249618848166, "tokens": 378, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "timeline-10:3:0", "g": 0.3063053786754608, "topk": 0.4337175985177358, "tokens": 266, "context_tokens": 213, "truncated": false, "labels": []}
+{"id": "roles-01:0:0", "g": 0.01527353748679161, "topk": 0.005132325924932957, "tokens": 114, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-06:0:1", "g": 0.33354541659355164, "topk": 0.46673736969629925, "tokens": 378, "context_tokens": 330, "truncated": false, "labels": []}
+{"id": "links-17:2:1", "g": 0.8591657876968384, "topk": 0.8296486536661783, "tokens": 130, "context_tokens": 91, "truncated": false, "labels": [{"start": 0, "end": 4}]}
+{"id": "links-01:4:0", "g": 0.02133643440902233, "topk": 0.012996206370492777, "tokens": 123, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "links-01:0:1", "g": 0.4680841863155365, "topk": 0.5000726878643036, "tokens": 121, "context_tokens": 88, "truncated": false, "labels": []}
+{"id": "numbers-24:0:0", "g": 0.16151084005832672, "topk": 0.21417921781539917, "tokens": 184, "context_tokens": 137, "truncated": false, "labels": []}
+{"id": "links-20:3:1", "g": 0.012719678692519665, "topk": 0.004316143924370408, "tokens": 111, "context_tokens": 72, "truncated": false, "labels": []}
+{"id": "links-02:3:0", "g": 0.9694329500198364, "topk": 0.8804312149683634, "tokens": 140, "context_tokens": 104, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-20:5:0", "g": 0.5692650079727173, "topk": 0.6503380338350931, "tokens": 385, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 21}]}
+{"id": "roles-10:0:0", "g": 0.011464710347354412, "topk": 0.004524801780159275, "tokens": 113, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "numbers-21:0:0", "g": 0.31104376912117004, "topk": 0.3951190610726674, "tokens": 292, "context_tokens": 248, "truncated": false, "labels": []}
+{"id": "roles-04:3:0", "g": 0.543711245059967, "topk": 0.5772427121798197, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-24:2:0", "g": 0.015238921158015728, "topk": 0.006363876474400361, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "roles-13:0:1", "g": 0.6555120944976807, "topk": 0.6882609724998474, "tokens": 117, "context_tokens": 78, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-24:1:1", "g": 0.01180945709347725, "topk": 0.004626006043205659, "tokens": 115, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "links-22:1:1", "g": 0.02310148999094963, "topk": 0.01060961497326692, "tokens": 111, "context_tokens": 75, "truncated": false, "labels": []}
+{"id": "links-19:4:1", "g": 0.3888848125934601, "topk": 0.4102720320224762, "tokens": 132, "context_tokens": 98, "truncated": false, "labels": []}
+{"id": "links-09:0:0", "g": 0.023961858823895454, "topk": 0.012450520570079485, "tokens": 121, "context_tokens": 83, "truncated": false, "labels": []}
+{"id": "timeline-15:5:1", "g": 0.04398283734917641, "topk": 0.053836422661940254, "tokens": 370, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "roles-11:4:0", "g": 0.016658976674079895, "topk": 0.008520323627938827, "tokens": 120, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-19:4:1", "g": 0.8690305948257446, "topk": 0.8211870988210043, "tokens": 141, "context_tokens": 83, "truncated": false, "labels": [{"start": 0, "end": 12}]}
+{"id": "numbers-24:4:1", "g": 0.7023355960845947, "topk": 0.7342798113822937, "tokens": 186, "context_tokens": 137, "truncated": false, "labels": [{"start": 0, "end": 14}]}
+{"id": "roles-25:3:0", "g": 0.7779472470283508, "topk": 0.7897119919459025, "tokens": 116, "context_tokens": 79, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-02:5:1", "g": 0.017085526138544083, "topk": 0.007364342920482159, "tokens": 144, "context_tokens": 104, "truncated": false, "labels": []}
+{"id": "timeline-20:4:1", "g": 0.6307582855224609, "topk": 0.6807685891787211, "tokens": 381, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 20}]}
+{"id": "numbers-15:2:1", "g": 0.0703539326786995, "topk": 0.08929285407066345, "tokens": 285, "context_tokens": 246, "truncated": false, "labels": []}
+{"id": "timeline-01:0:0", "g": 0.08412325382232666, "topk": 0.12528123209873834, "tokens": 538, "context_tokens": 489, "truncated": false, "labels": []}
+{"id": "timeline-23:0:0", "g": 0.16806328296661377, "topk": 0.23184162378311157, "tokens": 549, "context_tokens": 498, "truncated": false, "labels": []}
+{"id": "numbers-03:2:1", "g": 0.024112749844789505, "topk": 0.02636394960184892, "tokens": 360, "context_tokens": 320, "truncated": false, "labels": []}
+{"id": "numbers-22:3:0", "g": 0.7153956294059753, "topk": 0.732857863108317, "tokens": 175, "context_tokens": 133, "truncated": false, "labels": [{"start": 0, "end": 9}]}
+{"id": "roles-24:3:1", "g": 0.011732651852071285, "topk": 0.004620847292244434, "tokens": 115, "context_tokens": 79, "truncated": false, "labels": []}
+{"id": "numbers-06:0:1", "g": 0.730766773223877, "topk": 0.776421070098877, "tokens": 481, "context_tokens": 439, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "roles-01:1:1", "g": 0.016280170530080795, "topk": 0.007136231443534295, "tokens": 117, "context_tokens": 80, "truncated": false, "labels": []}
+{"id": "timeline-12:3:0", "g": 0.6964016556739807, "topk": 0.7330837845802307, "tokens": 315, "context_tokens": 269, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "links-16:4:0", "g": 0.020820697769522667, "topk": 0.008711209520697594, "tokens": 116, "context_tokens": 81, "truncated": false, "labels": []}
+{"id": "numbers-13:0:1", "g": 0.6418181657791138, "topk": 0.7243536512056986, "tokens": 391, "context_tokens": 347, "truncated": false, "labels": [{"start": 0, "end": 13}]}
+{"id": "numbers-23:1:0", "g": 0.9466140866279602, "topk": 0.8825808167457581, "tokens": 290, "context_tokens": 249, "truncated": false, "labels": [{"start": 0, "end": 15}]}
+{"id": "timeline-07:5:1", "g": 0.5406644344329834, "topk": 0.641694446404775, "tokens": 267, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 19}]}
+{"id": "timeline-14:2:1", "g": 0.37633904814720154, "topk": 0.5150639216105143, "tokens": 787, "context_tokens": 745, "truncated": false, "labels": []}
+{"id": "timeline-01:0:1", "g": 0.8621188998222351, "topk": 0.8328370054562887, "tokens": 528, "context_tokens": 489, "truncated": false, "labels": [{"start": 0, "end": 7}]}
+{"id": "timeline-15:2:0", "g": 0.3689417839050293, "topk": 0.44453147053718567, "tokens": 366, "context_tokens": 314, "truncated": false, "labels": []}
+{"id": "timeline-07:4:0", "g": 0.5149648189544678, "topk": 0.6084323326746622, "tokens": 265, "context_tokens": 217, "truncated": false, "labels": [{"start": 0, "end": 11}]}
+{"id": "timeline-25:3:1", "g": 0.1472698301076889, "topk": 0.2420703520377477, "tokens": 544, "context_tokens": 473, "truncated": false, "labels": []}
+{"id": "timeline-20:1:0", "g": 0.6687736511230469, "topk": 0.7106194496154785, "tokens": 387, "context_tokens": 329, "truncated": false, "labels": [{"start": 0, "end": 21}]}

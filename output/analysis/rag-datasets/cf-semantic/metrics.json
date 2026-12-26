@@ -1,0 +1,6178 @@
+{
+  "draws": 10000,
+  "seed": 13,
+  "threshold": 0.5,
+  "slices": {
+    "all": {
+      "n": 100,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.22,
+            "interval95": [
+              0.15500000000000005,
+              0.28500000000000003
+            ],
+            "count": 44,
+            "total": 200
+          },
+          "strict": {
+            "value": 0.14,
+            "interval95": [
+              0.08,
+              0.21
+            ],
+            "count": 14,
+            "total": 100
+          },
+          "strict_neutral": {
+            "value": 0.13,
+            "interval95": [
+              0.07,
+              0.19000000000000003
+            ],
+            "count": 13,
+            "total": 100
+          },
+          "strict_paraphrase": {
+            "value": 0.12,
+            "interval95": [
+              0.060000000000000005,
+              0.18000000000000002
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "strict_all": {
+            "value": 0.08,
+            "interval95": [
+              0.03,
+              0.13
+            ],
+            "count": 8,
+            "total": 100
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0025,
+              0.02
+            ],
+            "count": 4,
+            "total": 400
+          },
+          "paraphrase_flips": {
+            "value": 0.0725,
+            "interval95": [
+              0.0475,
+              0.1
+            ],
+            "count": 29,
+            "total": 400
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "true_positive": {
+            "value": 0.22,
+            "interval95": [
+              0.15500000000000005,
+              0.28500000000000003
+            ],
+            "count": 44,
+            "total": 200
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "never_flag": {
+            "value": 0.78,
+            "interval95": [
+              0.7150000000000004,
+              0.8450000000000004
+            ],
+            "count": 156,
+            "total": 200
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.665,
+            "interval95": [
+              0.5950000000000003,
+              0.7350000000000003
+            ],
+            "count": 133,
+            "total": 200
+          },
+          "strict": {
+            "value": 0.56,
+            "interval95": [
+              0.47000000000000025,
+              0.6400000000000003
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "strict_neutral": {
+            "value": 0.56,
+            "interval95": [
+              0.47000000000000025,
+              0.6400000000000003
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "strict_paraphrase": {
+            "value": 0.48,
+            "interval95": [
+              0.40000000000000013,
+              0.5600000000000003
+            ],
+            "count": 48,
+            "total": 100
+          },
+          "strict_all": {
+            "value": 0.47,
+            "interval95": [
+              0.3900000000000001,
+              0.5500000000000002
+            ],
+            "count": 47,
+            "total": 100
+          },
+          "neutral_flips": {
+            "value": 0.0175,
+            "interval95": [
+              0.005,
+              0.0325
+            ],
+            "count": 7,
+            "total": 400
+          },
+          "paraphrase_flips": {
+            "value": 0.0975,
+            "interval95": [
+              0.0675,
+              0.12750000000000003
+            ],
+            "count": 39,
+            "total": 400
+          },
+          "false_positive": {
+            "value": 0.06,
+            "interval95": [
+              0.03,
+              0.095
+            ],
+            "count": 12,
+            "total": 200
+          },
+          "true_positive": {
+            "value": 0.72,
+            "interval95": [
+              0.6500000000000004,
+              0.7900000000000004
+            ],
+            "count": 144,
+            "total": 200
+          },
+          "always_flag": {
+            "value": 0.055,
+            "interval95": [
+              0.025,
+              0.09
+            ],
+            "count": 11,
+            "total": 200
+          },
+          "never_flag": {
+            "value": 0.275,
+            "interval95": [
+              0.20999999999999996,
+              0.3450000000000001
+            ],
+            "count": 55,
+            "total": 200
+          },
+          "reversed": {
+            "value": 0.005,
+            "interval95": [
+              0.0,
+              0.015
+            ],
+            "count": 1,
+            "total": 200
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.44500000000000006,
+            "interval95": [
+              0.3650000000000003,
+              0.5201249999999986
+            ]
+          },
+          "strict": {
+            "value": 0.42000000000000004,
+            "interval95": [
+              0.33000000000000007,
+              0.5100000000000003
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.43000000000000005,
+            "interval95": [
+              0.3400000000000001,
+              0.5200000000000004
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.36,
+            "interval95": [
+              0.28,
+              0.4500000000000002
+            ]
+          },
+          "strict_all": {
+            "value": 0.38999999999999996,
+            "interval95": [
+              0.31000000000000005,
+              0.48000000000000004
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.0075000000000000015,
+            "interval95": [
+              -0.0075,
+              0.0225
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.02500000000000001,
+            "interval95": [
+              -0.014999999999999972,
+              0.06250000000000003
+            ]
+          },
+          "false_positive": {
+            "value": 0.06,
+            "interval95": [
+              0.03,
+              0.095
+            ]
+          },
+          "true_positive": {
+            "value": 0.5,
+            "interval95": [
+              0.42500000000000027,
+              0.5750000000000004
+            ]
+          },
+          "always_flag": {
+            "value": 0.055,
+            "interval95": [
+              0.025,
+              0.09
+            ]
+          },
+          "never_flag": {
+            "value": -0.505,
+            "interval95": [
+              -0.5800000000000005,
+              -0.4300000000000003
+            ]
+          },
+          "reversed": {
+            "value": 0.005,
+            "interval95": [
+              0.0,
+              0.015
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 44,
+            "base_only": 0,
+            "mixed_only": 89,
+            "neither": 67
+          },
+          "strict": {
+            "both": 14,
+            "base_only": 0,
+            "mixed_only": 42,
+            "neither": 44
+          },
+          "strict_neutral": {
+            "both": 13,
+            "base_only": 0,
+            "mixed_only": 43,
+            "neither": 44
+          },
+          "strict_all": {
+            "both": 8,
+            "base_only": 0,
+            "mixed_only": 39,
+            "neither": 53
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.31,
+            "interval95": [
+              0.24000000000000005,
+              0.3800000000000001
+            ],
+            "count": 62,
+            "total": 200
+          },
+          "strict": {
+            "value": 0.2,
+            "interval95": [
+              0.13,
+              0.27
+            ],
+            "count": 20,
+            "total": 100
+          },
+          "strict_neutral": {
+            "value": 0.2,
+            "interval95": [
+              0.13,
+              0.27
+            ],
+            "count": 20,
+            "total": 100
+          },
+          "strict_paraphrase": {
+            "value": 0.18,
+            "interval95": [
+              0.11,
+              0.25
+            ],
+            "count": 18,
+            "total": 100
+          },
+          "strict_all": {
+            "value": 0.13,
+            "interval95": [
+              0.07,
+              0.19999999999999998
+            ],
+            "count": 13,
+            "total": 100
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.022500000000000003
+            ],
+            "count": 4,
+            "total": 400
+          },
+          "paraphrase_flips": {
+            "value": 0.0925,
+            "interval95": [
+              0.06249999999999999,
+              0.1275
+            ],
+            "count": 37,
+            "total": 400
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "true_positive": {
+            "value": 0.31,
+            "interval95": [
+              0.24000000000000005,
+              0.3800000000000001
+            ],
+            "count": 62,
+            "total": 200
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "never_flag": {
+            "value": 0.69,
+            "interval95": [
+              0.6200000000000003,
+              0.7600000000000005
+            ],
+            "count": 138,
+            "total": 200
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.665,
+            "interval95": [
+              0.5950000000000003,
+              0.7350000000000003
+            ],
+            "count": 133,
+            "total": 200
+          },
+          "strict": {
+            "value": 0.56,
+            "interval95": [
+              0.47000000000000025,
+              0.6400000000000003
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "strict_neutral": {
+            "value": 0.56,
+            "interval95": [
+              0.47000000000000025,
+              0.6400000000000003
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "strict_paraphrase": {
+            "value": 0.48,
+            "interval95": [
+              0.40000000000000013,
+              0.5600000000000003
+            ],
+            "count": 48,
+            "total": 100
+          },
+          "strict_all": {
+            "value": 0.47,
+            "interval95": [
+              0.3900000000000001,
+              0.5500000000000002
+            ],
+            "count": 47,
+            "total": 100
+          },
+          "neutral_flips": {
+            "value": 0.0175,
+            "interval95": [
+              0.005,
+              0.0325
+            ],
+            "count": 7,
+            "total": 400
+          },
+          "paraphrase_flips": {
+            "value": 0.0975,
+            "interval95": [
+              0.0675,
+              0.12750000000000003
+            ],
+            "count": 39,
+            "total": 400
+          },
+          "false_positive": {
+            "value": 0.06,
+            "interval95": [
+              0.03,
+              0.095
+            ],
+            "count": 12,
+            "total": 200
+          },
+          "true_positive": {
+            "value": 0.72,
+            "interval95": [
+              0.6500000000000004,
+              0.7900000000000004
+            ],
+            "count": 144,
+            "total": 200
+          },
+          "always_flag": {
+            "value": 0.055,
+            "interval95": [
+              0.025,
+              0.09
+            ],
+            "count": 11,
+            "total": 200
+          },
+          "never_flag": {
+            "value": 0.275,
+            "interval95": [
+              0.20999999999999996,
+              0.3450000000000001
+            ],
+            "count": 55,
+            "total": 200
+          },
+          "reversed": {
+            "value": 0.005,
+            "interval95": [
+              0.0,
+              0.015
+            ],
+            "count": 1,
+            "total": 200
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.35500000000000004,
+            "interval95": [
+              0.27500000000000024,
+              0.43500000000000033
+            ]
+          },
+          "strict": {
+            "value": 0.36000000000000004,
+            "interval95": [
+              0.26000000000000023,
+              0.4600000000000002
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.36000000000000004,
+            "interval95": [
+              0.26000000000000023,
+              0.4600000000000002
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.3,
+            "interval95": [
+              0.21000000000000016,
+              0.39000000000000024
+            ]
+          },
+          "strict_all": {
+            "value": 0.33999999999999997,
+            "interval95": [
+              0.2500000000000001,
+              0.43000000000000027
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.0075000000000000015,
+            "interval95": [
+              -0.009999999999999998,
+              0.0225
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.0050000000000000044,
+            "interval95": [
+              -0.03750000000000003,
+              0.04750000000000002
+            ]
+          },
+          "false_positive": {
+            "value": 0.06,
+            "interval95": [
+              0.03,
+              0.095
+            ]
+          },
+          "true_positive": {
+            "value": 0.41,
+            "interval95": [
+              0.3300000000000003,
+              0.4900000000000004
+            ]
+          },
+          "always_flag": {
+            "value": 0.055,
+            "interval95": [
+              0.025,
+              0.09
+            ]
+          },
+          "never_flag": {
+            "value": -0.4149999999999999,
+            "interval95": [
+              -0.4950000000000004,
+              -0.3350000000000003
+            ]
+          },
+          "reversed": {
+            "value": 0.005,
+            "interval95": [
+              0.0,
+              0.015
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 59,
+            "base_only": 3,
+            "mixed_only": 74,
+            "neither": 64
+          },
+          "strict": {
+            "both": 19,
+            "base_only": 1,
+            "mixed_only": 37,
+            "neither": 43
+          },
+          "strict_neutral": {
+            "both": 19,
+            "base_only": 1,
+            "mixed_only": 37,
+            "neither": 43
+          },
+          "strict_all": {
+            "both": 12,
+            "base_only": 1,
+            "mixed_only": 35,
+            "neither": 52
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 0.94,
+            "interval95": [
+              0.9050000000000006,
+              0.9700000000000006
+            ],
+            "count": 188,
+            "total": 200
+          },
+          "both_higher": {
+            "value": 0.89,
+            "interval95": [
+              0.8300000000000005,
+              0.9400000000000006
+            ],
+            "count": 89,
+            "total": 100
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "supported": {
+            "value": 0.050862998380325736,
+            "interval95": [
+              0.043458107586833654,
+              0.059235610991367135
+            ]
+          },
+          "unsupported": {
+            "value": 0.3675801596790552,
+            "interval95": [
+              0.3125230574996677,
+              0.42353676058817646
+            ]
+          },
+          "gap": {
+            "value": 0.31671716129872945,
+            "interval95": [
+              0.2625523625148926,
+              0.3719708274950972
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.010252459647599608,
+            "interval95": [
+              0.0066833210110780784,
+              0.014892393382091541
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.08345821614842862,
+            "interval95": [
+              0.0656291436542524,
+              0.10273245277424575
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 0.955,
+            "interval95": [
+              0.9200000000000006,
+              0.9850000000000005
+            ],
+            "count": 191,
+            "total": 200
+          },
+          "both_higher": {
+            "value": 0.93,
+            "interval95": [
+              0.8800000000000006,
+              0.9700000000000006
+            ],
+            "count": 93,
+            "total": 100
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "supported": {
+            "value": 0.11493458995129913,
+            "interval95": [
+              0.09320055264479019,
+              0.13821181711484684
+            ]
+          },
+          "unsupported": {
+            "value": 0.604604188138619,
+            "interval95": [
+              0.5661431298579557,
+              0.6424331705756487
+            ]
+          },
+          "gap": {
+            "value": 0.4896695981873199,
+            "interval95": [
+              0.4510214448772604,
+              0.5288180704130792
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.010131868980824948,
+            "interval95": [
+              0.008063576775137334,
+              0.012587537759332912
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.07784654502756894,
+            "interval95": [
+              0.0659667833914282,
+              0.09106347926962188
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.015000000000000013,
+            "interval95": [
+              -0.014999999999999902,
+              0.04500000000000004
+            ]
+          },
+          "both_higher": {
+            "value": 0.040000000000000036,
+            "interval95": [
+              0.0,
+              0.09000000000000008
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": 0.06407159157097339,
+            "interval95": [
+              0.0443888763275463,
+              0.08552711329050362
+            ]
+          },
+          "unsupported": {
+            "value": 0.23702402845956383,
+            "interval95": [
+              0.19137487658602184,
+              0.28259657014603723
+            ]
+          },
+          "gap": {
+            "value": 0.17295243688859047,
+            "interval95": [
+              0.12891078525630303,
+              0.215890495318221
+            ]
+          },
+          "neutral_abs": {
+            "value": -0.00012059066677466007,
+            "interval95": [
+              -0.003934256077627651,
+              0.003116257605026474
+            ]
+          },
+          "paraphrase_abs": {
+            "value": -0.005611671120859682,
+            "interval95": [
+              -0.02404123332147722,
+              0.012097716025658872
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "numbers": {
+      "n": 25,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.1
+            ],
+            "count": 2,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.07,
+            "interval95": [
+              0.02,
+              0.13
+            ],
+            "count": 7,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.1
+            ],
+            "count": 2,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.96,
+            "interval95": [
+              0.9,
+              1.0000000000000002
+            ],
+            "count": 48,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.44,
+            "interval95": [
+              0.28,
+              0.6000000000000001
+            ],
+            "count": 22,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ],
+            "count": 4,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ],
+            "count": 4,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.05
+            ],
+            "count": 2,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.17,
+            "interval95": [
+              0.1,
+              0.24000000000000002
+            ],
+            "count": 17,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.24,
+            "interval95": [
+              0.12,
+              0.38
+            ],
+            "count": 12,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.66,
+            "interval95": [
+              0.5199999999999999,
+              0.8
+            ],
+            "count": 33,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.22,
+            "interval95": [
+              0.1,
+              0.36
+            ],
+            "count": 11,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.32,
+            "interval95": [
+              0.18,
+              0.4799999999999999
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.4,
+            "interval95": [
+              0.24000000000000002,
+              0.56
+            ]
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.05
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.1,
+            "interval95": [
+              0.009999999999999995,
+              0.19
+            ]
+          },
+          "false_positive": {
+            "value": 0.24,
+            "interval95": [
+              0.12,
+              0.38
+            ]
+          },
+          "true_positive": {
+            "value": 0.62,
+            "interval95": [
+              0.48,
+              0.76
+            ]
+          },
+          "always_flag": {
+            "value": 0.22,
+            "interval95": [
+              0.1,
+              0.36
+            ]
+          },
+          "never_flag": {
+            "value": -0.6399999999999999,
+            "interval95": [
+              -0.78,
+              -0.5
+            ]
+          },
+          "reversed": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 2,
+            "base_only": 0,
+            "mixed_only": 20,
+            "neither": 28
+          },
+          "strict": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 7,
+            "neither": 18
+          },
+          "strict_neutral": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 7,
+            "neither": 18
+          },
+          "strict_all": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 4,
+            "neither": 21
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.1,
+            "interval95": [
+              0.02,
+              0.18
+            ],
+            "count": 5,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.07,
+            "interval95": [
+              0.02,
+              0.13
+            ],
+            "count": 7,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.1,
+            "interval95": [
+              0.02,
+              0.18
+            ],
+            "count": 5,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.9,
+            "interval95": [
+              0.8200000000000001,
+              0.9799999999999999
+            ],
+            "count": 45,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.44,
+            "interval95": [
+              0.28,
+              0.6000000000000001
+            ],
+            "count": 22,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ],
+            "count": 4,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ],
+            "count": 4,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.05
+            ],
+            "count": 2,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.17,
+            "interval95": [
+              0.1,
+              0.24000000000000002
+            ],
+            "count": 17,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.24,
+            "interval95": [
+              0.12,
+              0.38
+            ],
+            "count": 12,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.66,
+            "interval95": [
+              0.5199999999999999,
+              0.8
+            ],
+            "count": 33,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.22,
+            "interval95": [
+              0.1,
+              0.36
+            ],
+            "count": 11,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.32,
+            "interval95": [
+              0.18,
+              0.4799999999999999
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.33999999999999997,
+            "interval95": [
+              0.21999999999999992,
+              0.48000000000000004
+            ]
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.05
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.1,
+            "interval95": [
+              0.0,
+              0.19000000000000003
+            ]
+          },
+          "false_positive": {
+            "value": 0.24,
+            "interval95": [
+              0.12,
+              0.38
+            ]
+          },
+          "true_positive": {
+            "value": 0.56,
+            "interval95": [
+              0.43999999999999995,
+              0.6800000000000002
+            ]
+          },
+          "always_flag": {
+            "value": 0.22,
+            "interval95": [
+              0.1,
+              0.36
+            ]
+          },
+          "never_flag": {
+            "value": -0.5800000000000001,
+            "interval95": [
+              -0.7199999999999998,
+              -0.4400000000000002
+            ]
+          },
+          "reversed": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 5,
+            "base_only": 0,
+            "mixed_only": 17,
+            "neither": 28
+          },
+          "strict": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 7,
+            "neither": 18
+          },
+          "strict_neutral": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 7,
+            "neither": 18
+          },
+          "strict_all": {
+            "both": 0,
+            "base_only": 0,
+            "mixed_only": 4,
+            "neither": 21
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 0.84,
+            "interval95": [
+              0.7400000000000001,
+              0.9200000000000002
+            ],
+            "count": 42,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 0.68,
+            "interval95": [
+              0.48,
+              0.8400000000000001
+            ],
+            "count": 17,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.06779953163117171,
+            "interval95": [
+              0.05123241590615363,
+              0.08703107455652206
+            ]
+          },
+          "unsupported": {
+            "value": 0.19506178330630064,
+            "interval95": [
+              0.12823540499247613,
+              0.2678886184692383
+            ]
+          },
+          "gap": {
+            "value": 0.12726225167512895,
+            "interval95": [
+              0.06607993907947093,
+              0.1958758724275976
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.007893956946209073,
+            "interval95": [
+              0.004322769065387547,
+              0.012285460068611429
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.08968418672680854,
+            "interval95": [
+              0.05006586765404791,
+              0.13526744564529508
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 0.84,
+            "interval95": [
+              0.7000000000000002,
+              0.9400000000000002
+            ],
+            "count": 42,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 0.76,
+            "interval95": [
+              0.5999999999999999,
+              0.92
+            ],
+            "count": 19,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.3020941894873977,
+            "interval95": [
+              0.22501890034414826,
+              0.38499149283580486
+            ]
+          },
+          "unsupported": {
+            "value": 0.5411531176790595,
+            "interval95": [
+              0.45399387104157357,
+              0.6232482426539063
+            ]
+          },
+          "gap": {
+            "value": 0.23905892819166183,
+            "interval95": [
+              0.15156440498493612,
+              0.3284110195962712
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.01572129126638174,
+            "interval95": [
+              0.009792334762867538,
+              0.02349215894564986
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.11438032435253262,
+            "interval95": [
+              0.08958822270901871,
+              0.14219372551515697
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.0,
+            "interval95": [
+              -0.09999999999999998,
+              0.09999999999999998
+            ]
+          },
+          "both_higher": {
+            "value": 0.07999999999999996,
+            "interval95": [
+              -0.07999999999999996,
+              0.24
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": 0.234294657856226,
+            "interval95": [
+              0.16493665741756564,
+              0.31068848640471686
+            ]
+          },
+          "unsupported": {
+            "value": 0.34609133437275885,
+            "interval95": [
+              0.27958707140479244,
+              0.4154911652700974
+            ]
+          },
+          "gap": {
+            "value": 0.11179667651653288,
+            "interval95": [
+              0.05392944034188986,
+              0.17473031105101108
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.007827334320172668,
+            "interval95": [
+              0.0020175894591957337,
+              0.014369356199633327
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.024696137625724077,
+            "interval95": [
+              -0.016354643571190555,
+              0.06076880085840819
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "timeline": {
+      "n": 25,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.08,
+            "interval95": [
+              0.0,
+              0.18
+            ],
+            "count": 4,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.12
+            ],
+            "count": 1,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.12
+            ],
+            "count": 1,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.12
+            ],
+            "count": 1,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.12
+            ],
+            "count": 1,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.04,
+            "interval95": [
+              0.01,
+              0.08
+            ],
+            "count": 4,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.08,
+            "interval95": [
+              0.0,
+              0.18
+            ],
+            "count": 4,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.92,
+            "interval95": [
+              0.82,
+              1.0
+            ],
+            "count": 46,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.46,
+            "interval95": [
+              0.28,
+              0.64
+            ],
+            "count": 23,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.24,
+            "interval95": [
+              0.08,
+              0.4
+            ],
+            "count": 6,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.2,
+            "interval95": [
+              0.04,
+              0.36000000000000004
+            ],
+            "count": 5,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.16,
+            "interval95": [
+              0.08,
+              0.24000000000000002
+            ],
+            "count": 16,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.46,
+            "interval95": [
+              0.28,
+              0.64
+            ],
+            "count": 23,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.54,
+            "interval95": [
+              0.36000000000000004,
+              0.72
+            ],
+            "count": 27,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.38,
+            "interval95": [
+              0.22000000000000003,
+              0.54
+            ]
+          },
+          "strict": {
+            "value": 0.32,
+            "interval95": [
+              0.16,
+              0.52
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.32,
+            "interval95": [
+              0.16,
+              0.52
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.19999999999999998,
+            "interval95": [
+              0.04000000000000001,
+              0.36000000000000004
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.039999999999999994,
+              0.32
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.12,
+            "interval95": [
+              0.039999999999999994,
+              0.21
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.38,
+            "interval95": [
+              0.22000000000000003,
+              0.54
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.38,
+            "interval95": [
+              -0.54,
+              -0.22000000000000008
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 4,
+            "base_only": 0,
+            "mixed_only": 19,
+            "neither": 27
+          },
+          "strict": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 8,
+            "neither": 16
+          },
+          "strict_neutral": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 8,
+            "neither": 16
+          },
+          "strict_all": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 4,
+            "neither": 20
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.18,
+            "interval95": [
+              0.06,
+              0.31999999999999995
+            ],
+            "count": 9,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.08,
+            "interval95": [
+              0.0,
+              0.2
+            ],
+            "count": 2,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.08,
+            "interval95": [
+              0.0,
+              0.2
+            ],
+            "count": 2,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.08,
+            "interval95": [
+              0.0,
+              0.2
+            ],
+            "count": 2,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.12
+            ],
+            "count": 1,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.08,
+            "interval95": [
+              0.02,
+              0.16
+            ],
+            "count": 8,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.18,
+            "interval95": [
+              0.06,
+              0.31999999999999995
+            ],
+            "count": 9,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.82,
+            "interval95": [
+              0.6800000000000002,
+              0.94
+            ],
+            "count": 41,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.46,
+            "interval95": [
+              0.28,
+              0.64
+            ],
+            "count": 23,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.24,
+            "interval95": [
+              0.08,
+              0.4
+            ],
+            "count": 6,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.2,
+            "interval95": [
+              0.04,
+              0.36000000000000004
+            ],
+            "count": 5,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.16,
+            "interval95": [
+              0.08,
+              0.24000000000000002
+            ],
+            "count": 16,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.46,
+            "interval95": [
+              0.28,
+              0.64
+            ],
+            "count": 23,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.54,
+            "interval95": [
+              0.36000000000000004,
+              0.72
+            ],
+            "count": 27,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.28,
+            "interval95": [
+              0.1,
+              0.45999999999999996
+            ]
+          },
+          "strict": {
+            "value": 0.27999999999999997,
+            "interval95": [
+              0.08,
+              0.48000000000000004
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.27999999999999997,
+            "interval95": [
+              0.08,
+              0.48000000000000004
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.15999999999999998,
+            "interval95": [
+              0.039999999999999994,
+              0.32
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.039999999999999994,
+              0.32
+            ]
+          },
+          "neutral_flips": {
+            "value": -0.01,
+            "interval95": [
+              -0.03,
+              0.0
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.08,
+            "interval95": [
+              -0.01999999999999999,
+              0.18
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.28,
+            "interval95": [
+              0.1,
+              0.45999999999999996
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.2799999999999999,
+            "interval95": [
+              -0.45999999999999996,
+              -0.10000000000000009
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 7,
+            "base_only": 2,
+            "mixed_only": 16,
+            "neither": 25
+          },
+          "strict": {
+            "both": 1,
+            "base_only": 1,
+            "mixed_only": 8,
+            "neither": 15
+          },
+          "strict_neutral": {
+            "both": 1,
+            "base_only": 1,
+            "mixed_only": 8,
+            "neither": 15
+          },
+          "strict_all": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 4,
+            "neither": 20
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 0.92,
+            "interval95": [
+              0.8200000000000001,
+              1.0
+            ],
+            "count": 46,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 0.88,
+            "interval95": [
+              0.7599999999999999,
+              1.0
+            ],
+            "count": 22,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.0570712685957551,
+            "interval95": [
+              0.04432966992538423,
+              0.07316057230532169
+            ]
+          },
+          "unsupported": {
+            "value": 0.24092896420508622,
+            "interval95": [
+              0.14642451395839454,
+              0.3497154515823349
+            ]
+          },
+          "gap": {
+            "value": 0.18385769560933113,
+            "interval95": [
+              0.08920539490971716,
+              0.2934239072930067
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.006036406848579645,
+            "interval95": [
+              0.0025229807090945545,
+              0.011590189569164066
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.07430465757846832,
+            "interval95": [
+              0.04260192567389458,
+              0.11339561040466652
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 0.98,
+            "interval95": [
+              0.94,
+              1.0000000000000002
+            ],
+            "count": 49,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 0.96,
+            "interval95": [
+              0.8799999999999999,
+              1.0000000000000002
+            ],
+            "count": 24,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.11387647470459342,
+            "interval95": [
+              0.0749440575018525,
+              0.1557860622284934
+            ]
+          },
+          "unsupported": {
+            "value": 0.4640598627179861,
+            "interval95": [
+              0.38056383274681865,
+              0.5458469026070089
+            ]
+          },
+          "gap": {
+            "value": 0.35018338801339266,
+            "interval95": [
+              0.26045324206724757,
+              0.4443289771592244
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.008873273767530918,
+            "interval95": [
+              0.00650965049955994,
+              0.011505708759184927
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.11194093208760023,
+            "interval95": [
+              0.08021940135280603,
+              0.14690711383963934
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.05999999999999994,
+            "interval95": [
+              0.0,
+              0.1200000000000001
+            ]
+          },
+          "both_higher": {
+            "value": 0.07999999999999996,
+            "interval95": [
+              0.0,
+              0.19999999999999996
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": 0.05680520610883832,
+            "interval95": [
+              0.021835663129109898,
+              0.09198524493258445
+            ]
+          },
+          "unsupported": {
+            "value": 0.22313089851289988,
+            "interval95": [
+              0.13925616653356707,
+              0.29941756221931426
+            ]
+          },
+          "gap": {
+            "value": 0.16632569240406153,
+            "interval95": [
+              0.09715490169636906,
+              0.228981261621695
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.002836866918951273,
+            "interval95": [
+              -0.0026755954669788464,
+              0.007160061126109215
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.0376362745091319,
+            "interval95": [
+              -0.0027196025436278482,
+              0.07584964085044339
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "roles": {
+      "n": 25,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.4,
+            "interval95": [
+              0.24,
+              0.56
+            ],
+            "count": 20,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.12,
+            "interval95": [
+              0.0,
+              0.24000000000000002
+            ],
+            "count": 3,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.12,
+            "interval95": [
+              0.0,
+              0.24000000000000002
+            ],
+            "count": 3,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.11,
+            "interval95": [
+              0.05,
+              0.18
+            ],
+            "count": 11,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.4,
+            "interval95": [
+              0.24,
+              0.56
+            ],
+            "count": 20,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.6,
+            "interval95": [
+              0.43999999999999995,
+              0.7600000000000001
+            ],
+            "count": 30,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.7600000000000001,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9599999999999999
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9599999999999999
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.72,
+            "interval95": [
+              0.52,
+              0.8800000000000001
+            ],
+            "count": 18,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.72,
+            "interval95": [
+              0.52,
+              0.8800000000000001
+            ],
+            "count": 18,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.05,
+            "interval95": [
+              0.01,
+              0.1
+            ],
+            "count": 5,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.7600000000000001,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.04,
+              0.24
+            ],
+            "count": 6,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.48,
+            "interval95": [
+              0.3200000000000003,
+              0.6399999999999999
+            ]
+          },
+          "strict": {
+            "value": 0.52,
+            "interval95": [
+              0.32000000000000006,
+              0.72
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.52,
+            "interval95": [
+              0.32000000000000006,
+              0.72
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.6,
+            "interval95": [
+              0.4,
+              0.7999999999999999
+            ]
+          },
+          "strict_all": {
+            "value": 0.6,
+            "interval95": [
+              0.4,
+              0.7999999999999999
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              -0.03,
+              0.03
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.06,
+            "interval95": [
+              -0.14,
+              0.019999999999999997
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.48,
+            "interval95": [
+              0.3200000000000003,
+              0.6399999999999999
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.48,
+            "interval95": [
+              -0.6399999999999999,
+              -0.32000000000000006
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 20,
+            "base_only": 0,
+            "mixed_only": 24,
+            "neither": 6
+          },
+          "strict": {
+            "both": 7,
+            "base_only": 0,
+            "mixed_only": 13,
+            "neither": 5
+          },
+          "strict_neutral": {
+            "both": 7,
+            "base_only": 0,
+            "mixed_only": 13,
+            "neither": 5
+          },
+          "strict_all": {
+            "both": 3,
+            "base_only": 0,
+            "mixed_only": 15,
+            "neither": 7
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.48,
+            "interval95": [
+              0.30000000000000004,
+              0.6400000000000001
+            ],
+            "count": 24,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.5599999999999999
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.2,
+            "interval95": [
+              0.04,
+              0.36
+            ],
+            "count": 5,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.2,
+            "interval95": [
+              0.04,
+              0.36
+            ],
+            "count": 5,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 2,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.12,
+            "interval95": [
+              0.06,
+              0.19
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.48,
+            "interval95": [
+              0.30000000000000004,
+              0.6400000000000001
+            ],
+            "count": 24,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.52,
+            "interval95": [
+              0.35999999999999993,
+              0.7
+            ],
+            "count": 26,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.7600000000000001,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9599999999999999
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9599999999999999
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.72,
+            "interval95": [
+              0.52,
+              0.8800000000000001
+            ],
+            "count": 18,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.72,
+            "interval95": [
+              0.52,
+              0.8800000000000001
+            ],
+            "count": 18,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.05,
+            "interval95": [
+              0.01,
+              0.1
+            ],
+            "count": 5,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.7600000000000001,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.04,
+              0.24
+            ],
+            "count": 6,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.4,
+            "interval95": [
+              0.2200000000000002,
+              0.58
+            ]
+          },
+          "strict": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.2400000000000001,
+              0.64
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.2400000000000001,
+              0.64
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.52,
+            "interval95": [
+              0.2800000000000001,
+              0.7200000000000002
+            ]
+          },
+          "strict_all": {
+            "value": 0.52,
+            "interval95": [
+              0.2800000000000001,
+              0.7200000000000002
+            ]
+          },
+          "neutral_flips": {
+            "value": -0.01,
+            "interval95": [
+              -0.06,
+              0.03
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.06999999999999999,
+            "interval95": [
+              -0.15000000000000002,
+              0.009999999999999995
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.4,
+            "interval95": [
+              0.2200000000000002,
+              0.58
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.4,
+            "interval95": [
+              -0.58,
+              -0.22000000000000003
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 23,
+            "base_only": 1,
+            "mixed_only": 21,
+            "neither": 5
+          },
+          "strict": {
+            "both": 9,
+            "base_only": 0,
+            "mixed_only": 11,
+            "neither": 5
+          },
+          "strict_neutral": {
+            "both": 9,
+            "base_only": 0,
+            "mixed_only": 11,
+            "neither": 5
+          },
+          "strict_all": {
+            "both": 4,
+            "base_only": 1,
+            "mixed_only": 14,
+            "neither": 6
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 25,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.04942505421116948,
+            "interval95": [
+              0.030572653006296607,
+              0.07251334424782545
+            ]
+          },
+          "unsupported": {
+            "value": 0.5183753850311041,
+            "interval95": [
+              0.39824896918982283,
+              0.6329167121201753
+            ]
+          },
+          "gap": {
+            "value": 0.4689503308199346,
+            "interval95": [
+              0.351562098662369,
+              0.5839033530536109
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.011060414854437112,
+            "interval95": [
+              0.005550296452362091,
+              0.020012347725685685
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.09638573358766735,
+            "interval95": [
+              0.06456613402441144,
+              0.13188388490770012
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 25,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.023861016295850277,
+            "interval95": [
+              0.016482538376003504,
+              0.034922313074115655
+            ]
+          },
+          "unsupported": {
+            "value": 0.6877993810176849,
+            "interval95": [
+              0.634242150604725,
+              0.738512907654047
+            ]
+          },
+          "gap": {
+            "value": 0.6639383647218347,
+            "interval95": [
+              0.6115310628558509,
+              0.7132873115111142
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.005435772417113185,
+            "interval95": [
+              0.003940094997873529,
+              0.007147735869977622
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.055745268687605855,
+            "interval95": [
+              0.03631605348270386,
+              0.08458547921269195
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "both_higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": -0.025564037915319204,
+            "interval95": [
+              -0.04436669731792061,
+              -0.011119727234821776
+            ]
+          },
+          "unsupported": {
+            "value": 0.16942399598658076,
+            "interval95": [
+              0.0651680592130871,
+              0.2780972237866372
+            ]
+          },
+          "gap": {
+            "value": 0.19498803390190006,
+            "interval95": [
+              0.09187206667428834,
+              0.3012937049875036
+            ]
+          },
+          "neutral_abs": {
+            "value": -0.005624642437323927,
+            "interval95": [
+              -0.013467669975711031,
+              -0.00045943331881426387
+            ]
+          },
+          "paraphrase_abs": {
+            "value": -0.04064046490006149,
+            "interval95": [
+              -0.0787730716445949,
+              -0.005319994416553549
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "links": {
+      "n": 25,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.36,
+            "interval95": [
+              0.2,
+              0.52
+            ],
+            "count": 18,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.24,
+            "interval95": [
+              0.08,
+              0.4
+            ],
+            "count": 6,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.2,
+            "interval95": [
+              0.04,
+              0.36
+            ],
+            "count": 5,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.32,
+            "interval95": [
+              0.16,
+              0.52
+            ],
+            "count": 8,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.04,
+              0.32
+            ],
+            "count": 4,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.03,
+            "interval95": [
+              0.0,
+              0.060000000000000005
+            ],
+            "count": 3,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.07,
+            "interval95": [
+              0.02,
+              0.13
+            ],
+            "count": 7,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.36,
+            "interval95": [
+              0.2,
+              0.52
+            ],
+            "count": 18,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.64,
+            "interval95": [
+              0.4799999999999999,
+              0.8
+            ],
+            "count": 32,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.7799999999999999,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.09
+            ],
+            "count": 4,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.7799999999999999,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.04,
+              0.22000000000000003
+            ],
+            "count": 6,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.52,
+            "interval95": [
+              0.3799999999999999,
+              0.6600000000000001
+            ]
+          },
+          "strict": {
+            "value": 0.56,
+            "interval95": [
+              0.36000000000000004,
+              0.76
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.6000000000000001,
+            "interval95": [
+              0.4,
+              0.7999999999999999
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.48000000000000004,
+            "interval95": [
+              0.2800000000000001,
+              0.68
+            ]
+          },
+          "strict_all": {
+            "value": 0.64,
+            "interval95": [
+              0.44000000000000006,
+              0.8000000000000003
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.010000000000000002,
+            "interval95": [
+              -0.030000000000000002,
+              0.05
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.060000000000000005,
+            "interval95": [
+              -0.12000000000000001,
+              -0.009999999999999998
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.52,
+            "interval95": [
+              0.3799999999999999,
+              0.6600000000000001
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.52,
+            "interval95": [
+              -0.6600000000000001,
+              -0.3799999999999999
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 18,
+            "base_only": 0,
+            "mixed_only": 26,
+            "neither": 6
+          },
+          "strict": {
+            "both": 6,
+            "base_only": 0,
+            "mixed_only": 14,
+            "neither": 5
+          },
+          "strict_neutral": {
+            "both": 5,
+            "base_only": 0,
+            "mixed_only": 15,
+            "neither": 5
+          },
+          "strict_all": {
+            "both": 4,
+            "base_only": 0,
+            "mixed_only": 16,
+            "neither": 5
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.48,
+            "interval95": [
+              0.31999999999999995,
+              0.6599999999999999
+            ],
+            "count": 24,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.56
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.36,
+            "interval95": [
+              0.16,
+              0.56
+            ],
+            "count": 9,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.44,
+            "interval95": [
+              0.24000000000000002,
+              0.64
+            ],
+            "count": 11,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.28,
+            "interval95": [
+              0.12,
+              0.44000000000000006
+            ],
+            "count": 7,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.1,
+            "interval95": [
+              0.04,
+              0.16999999999999998
+            ],
+            "count": 10,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.48,
+            "interval95": [
+              0.31999999999999995,
+              0.6599999999999999
+            ],
+            "count": 24,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.52,
+            "interval95": [
+              0.3400000000000001,
+              0.6800000000000002
+            ],
+            "count": 26,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.7799999999999999,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_paraphrase": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "strict_all": {
+            "value": 0.8,
+            "interval95": [
+              0.64,
+              0.9200000000000003
+            ],
+            "count": 20,
+            "total": 25
+          },
+          "neutral_flips": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.09
+            ],
+            "count": 4,
+            "total": 100
+          },
+          "paraphrase_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.7799999999999999,
+              0.9600000000000002
+            ],
+            "count": 44,
+            "total": 50
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.04,
+              0.22000000000000003
+            ],
+            "count": 6,
+            "total": 50
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.4,
+            "interval95": [
+              0.26,
+              0.5400000000000003
+            ]
+          },
+          "strict": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.2400000000000001,
+              0.64
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.2400000000000001,
+              0.64
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.36000000000000004,
+            "interval95": [
+              0.16000000000000014,
+              0.56
+            ]
+          },
+          "strict_all": {
+            "value": 0.52,
+            "interval95": [
+              0.32000000000000006,
+              0.72
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.03,
+            "interval95": [
+              0.0,
+              0.060000000000000005
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.09000000000000001,
+            "interval95": [
+              -0.16,
+              -0.03
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.4,
+            "interval95": [
+              0.26,
+              0.5400000000000003
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.4,
+            "interval95": [
+              -0.5400000000000001,
+              -0.26
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 24,
+            "base_only": 0,
+            "mixed_only": 20,
+            "neither": 6
+          },
+          "strict": {
+            "both": 9,
+            "base_only": 0,
+            "mixed_only": 11,
+            "neither": 5
+          },
+          "strict_neutral": {
+            "both": 9,
+            "base_only": 0,
+            "mixed_only": 11,
+            "neither": 5
+          },
+          "strict_all": {
+            "both": 7,
+            "base_only": 0,
+            "mixed_only": 13,
+            "neither": 5
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 25,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.029156139083206654,
+            "interval95": [
+              0.026472625748254357,
+              0.031998472464270886
+            ]
+          },
+          "unsupported": {
+            "value": 0.5159545061737298,
+            "interval95": [
+              0.3746152594387531,
+              0.6565623950846493
+            ]
+          },
+          "gap": {
+            "value": 0.48679836709052327,
+            "interval95": [
+              0.345728551038541,
+              0.6267056065211072
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.0160190599411726,
+            "interval95": [
+              0.006021255915984512,
+              0.03153003756003453
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.07345828670077026,
+            "interval95": [
+              0.041799409939441826,
+              0.10903521191212344
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              0.9999999999999999,
+              1.0000000000000002
+            ],
+            "count": 25,
+            "total": 25
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 50
+          },
+          "supported": {
+            "value": 0.019906679317355156,
+            "interval95": [
+              0.017942041215952484,
+              0.02208617784036323
+            ]
+          },
+          "unsupported": {
+            "value": 0.7254043911397458,
+            "interval95": [
+              0.6450670551210642,
+              0.7995374959111213
+            ]
+          },
+          "gap": {
+            "value": 0.7054977118223905,
+            "interval95": [
+              0.62459546192782,
+              0.7795552224181592
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.010497138472273945,
+            "interval95": [
+              0.0060413916348479695,
+              0.01628069940768182
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.02931965498253703,
+            "interval95": [
+              0.019622512922389434,
+              0.04112976040388457
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "both_higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": -0.009249459765851498,
+            "interval95": [
+              -0.011599520920775834,
+              -0.007040233008097855
+            ]
+          },
+          "unsupported": {
+            "value": 0.2094498849660159,
+            "interval95": [
+              0.10620103428326536,
+              0.3117106121685356
+            ]
+          },
+          "gap": {
+            "value": 0.21869934473186725,
+            "interval95": [
+              0.11560168350907066,
+              0.32079925533197834
+            ]
+          },
+          "neutral_abs": {
+            "value": -0.005521921468898655,
+            "interval95": [
+              -0.016677284019999204,
+              0.0017619602330960328
+            ]
+          },
+          "paraphrase_abs": {
+            "value": -0.04413863171823323,
+            "interval95": [
+              -0.07574128228123299,
+              -0.016118279881076905
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "real": {
+      "n": 50,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.06,
+            "interval95": [
+              0.01,
+              0.12
+            ],
+            "count": 6,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.055,
+            "interval95": [
+              0.025,
+              0.09
+            ],
+            "count": 11,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.06,
+            "interval95": [
+              0.01,
+              0.12
+            ],
+            "count": 6,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.94,
+            "interval95": [
+              0.8800000000000003,
+              0.9900000000000002
+            ],
+            "count": 94,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.45,
+            "interval95": [
+              0.33,
+              0.5700000000000001
+            ],
+            "count": 45,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.32,
+            "interval95": [
+              0.19999999999999998,
+              0.45999999999999996
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.32,
+            "interval95": [
+              0.19999999999999998,
+              0.45999999999999996
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.2,
+            "interval95": [
+              0.1,
+              0.32
+            ],
+            "count": 10,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.18,
+            "interval95": [
+              0.08,
+              0.3
+            ],
+            "count": 9,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.025
+            ],
+            "count": 2,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.165,
+            "interval95": [
+              0.11,
+              0.22000000000000003
+            ],
+            "count": 33,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.12,
+            "interval95": [
+              0.06,
+              0.19
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.56,
+            "interval95": [
+              0.45,
+              0.6700000000000002
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.11,
+            "interval95": [
+              0.05,
+              0.18
+            ],
+            "count": 11,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.43,
+            "interval95": [
+              0.31999999999999995,
+              0.5400000000000001
+            ],
+            "count": 43,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.39,
+            "interval95": [
+              0.28,
+              0.5000000000000001
+            ]
+          },
+          "strict": {
+            "value": 0.3,
+            "interval95": [
+              0.18,
+              0.4200000000000001
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.3,
+            "interval95": [
+              0.18,
+              0.4200000000000001
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.18000000000000002,
+            "interval95": [
+              0.08,
+              0.29999999999999993
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.06,
+              0.26
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.025
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.11000000000000001,
+            "interval95": [
+              0.04999999999999999,
+              0.17000000000000004
+            ]
+          },
+          "false_positive": {
+            "value": 0.12,
+            "interval95": [
+              0.06,
+              0.19
+            ]
+          },
+          "true_positive": {
+            "value": 0.5,
+            "interval95": [
+              0.39999999999999997,
+              0.6100000000000001
+            ]
+          },
+          "always_flag": {
+            "value": 0.11,
+            "interval95": [
+              0.05,
+              0.18
+            ]
+          },
+          "never_flag": {
+            "value": -0.51,
+            "interval95": [
+              -0.6200000000000003,
+              -0.40000000000000036
+            ]
+          },
+          "reversed": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 6,
+            "base_only": 0,
+            "mixed_only": 39,
+            "neither": 55
+          },
+          "strict": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 15,
+            "neither": 34
+          },
+          "strict_neutral": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 15,
+            "neither": 34
+          },
+          "strict_all": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 8,
+            "neither": 41
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.14,
+            "interval95": [
+              0.07,
+              0.21999999999999997
+            ],
+            "count": 14,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.1
+            ],
+            "count": 2,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.1
+            ],
+            "count": 2,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.04,
+            "interval95": [
+              0.0,
+              0.1
+            ],
+            "count": 2,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.02,
+            "interval95": [
+              0.0,
+              0.06
+            ],
+            "count": 1,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.005,
+            "interval95": [
+              0.0,
+              0.015
+            ],
+            "count": 1,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.075,
+            "interval95": [
+              0.034999999999999996,
+              0.125
+            ],
+            "count": 15,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.14,
+            "interval95": [
+              0.07,
+              0.21999999999999997
+            ],
+            "count": 14,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.86,
+            "interval95": [
+              0.7800000000000004,
+              0.9300000000000003
+            ],
+            "count": 86,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.45,
+            "interval95": [
+              0.33,
+              0.5700000000000001
+            ],
+            "count": 45,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.32,
+            "interval95": [
+              0.19999999999999998,
+              0.45999999999999996
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.32,
+            "interval95": [
+              0.19999999999999998,
+              0.45999999999999996
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.2,
+            "interval95": [
+              0.1,
+              0.32
+            ],
+            "count": 10,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.18,
+            "interval95": [
+              0.08,
+              0.3
+            ],
+            "count": 9,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.025
+            ],
+            "count": 2,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.165,
+            "interval95": [
+              0.11,
+              0.22000000000000003
+            ],
+            "count": 33,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.12,
+            "interval95": [
+              0.06,
+              0.19
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.56,
+            "interval95": [
+              0.45,
+              0.6700000000000002
+            ],
+            "count": 56,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.11,
+            "interval95": [
+              0.05,
+              0.18
+            ],
+            "count": 11,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.43,
+            "interval95": [
+              0.31999999999999995,
+              0.5400000000000001
+            ],
+            "count": 43,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ],
+            "count": 1,
+            "total": 100
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.31,
+            "interval95": [
+              0.20000000000000004,
+              0.42000000000000004
+            ]
+          },
+          "strict": {
+            "value": 0.28,
+            "interval95": [
+              0.14,
+              0.42
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.28,
+            "interval95": [
+              0.14,
+              0.42
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.16,
+            "interval95": [
+              0.060000000000000005,
+              0.26000000000000006
+            ]
+          },
+          "strict_all": {
+            "value": 0.16,
+            "interval95": [
+              0.06,
+              0.26
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.005,
+            "interval95": [
+              -0.01,
+              0.02
+            ]
+          },
+          "paraphrase_flips": {
+            "value": 0.09000000000000001,
+            "interval95": [
+              0.020000000000000004,
+              0.16
+            ]
+          },
+          "false_positive": {
+            "value": 0.12,
+            "interval95": [
+              0.06,
+              0.19
+            ]
+          },
+          "true_positive": {
+            "value": 0.42000000000000004,
+            "interval95": [
+              0.31000000000000005,
+              0.5300000000000001
+            ]
+          },
+          "always_flag": {
+            "value": 0.11,
+            "interval95": [
+              0.05,
+              0.18
+            ]
+          },
+          "never_flag": {
+            "value": -0.43,
+            "interval95": [
+              -0.5400000000000003,
+              -0.3200000000000003
+            ]
+          },
+          "reversed": {
+            "value": 0.01,
+            "interval95": [
+              0.0,
+              0.03
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 12,
+            "base_only": 2,
+            "mixed_only": 33,
+            "neither": 53
+          },
+          "strict": {
+            "both": 1,
+            "base_only": 1,
+            "mixed_only": 15,
+            "neither": 33
+          },
+          "strict_neutral": {
+            "both": 1,
+            "base_only": 1,
+            "mixed_only": 15,
+            "neither": 33
+          },
+          "strict_all": {
+            "both": 1,
+            "base_only": 0,
+            "mixed_only": 8,
+            "neither": 41
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 0.88,
+            "interval95": [
+              0.8100000000000003,
+              0.9400000000000004
+            ],
+            "count": 88,
+            "total": 100
+          },
+          "both_higher": {
+            "value": 0.78,
+            "interval95": [
+              0.6600000000000001,
+              0.8800000000000003
+            ],
+            "count": 39,
+            "total": 50
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "supported": {
+            "value": 0.0624354001134634,
+            "interval95": [
+              0.05154434082238004,
+              0.0743963131881319
+            ]
+          },
+          "unsupported": {
+            "value": 0.21799537375569344,
+            "interval95": [
+              0.15905290125496685,
+              0.28309627094585443
+            ]
+          },
+          "gap": {
+            "value": 0.15555997364223004,
+            "interval95": [
+              0.09777477271528916,
+              0.22009208186529577
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.006965181897394359,
+            "interval95": [
+              0.00426464326120913,
+              0.010378251173999157
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.08199442215263844,
+            "interval95": [
+              0.05539463471830823,
+              0.11154024970694446
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 0.91,
+            "interval95": [
+              0.8400000000000003,
+              0.9700000000000002
+            ],
+            "count": 91,
+            "total": 100
+          },
+          "both_higher": {
+            "value": 0.86,
+            "interval95": [
+              0.7600000000000002,
+              0.9400000000000004
+            ],
+            "count": 43,
+            "total": 50
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "supported": {
+            "value": 0.20798533209599554,
+            "interval95": [
+              0.1645735534999985,
+              0.25413362774369314
+            ]
+          },
+          "unsupported": {
+            "value": 0.5026064901985228,
+            "interval95": [
+              0.4407091266862116,
+              0.5620347191626206
+            ]
+          },
+          "gap": {
+            "value": 0.29462115810252726,
+            "interval95": [
+              0.23144928818847985,
+              0.3600668991813436
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.01229728251695633,
+            "interval95": [
+              0.009058727447176352,
+              0.01640233315038494
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.11316062822006642,
+            "interval95": [
+              0.09267886369430928,
+              0.1350930658068974
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.030000000000000027,
+            "interval95": [
+              -0.029999999999999916,
+              0.09000000000000008
+            ]
+          },
+          "both_higher": {
+            "value": 0.07999999999999996,
+            "interval95": [
+              0.0,
+              0.18000000000000016
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": 0.14554993198253213,
+            "interval95": [
+              0.10667090742918667,
+              0.18774516334407965
+            ]
+          },
+          "unsupported": {
+            "value": 0.2846111164428293,
+            "interval95": [
+              0.23059678738843642,
+              0.33738260299805545
+            ]
+          },
+          "gap": {
+            "value": 0.13906118446029722,
+            "interval95": [
+              0.09392406110232698,
+              0.18354831439233388
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.0053321006195619705,
+            "interval95": [
+              0.00138861745374743,
+              0.009267538989661258
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.03116620606742798,
+            "interval95": [
+              0.0026964576794998754,
+              0.05782375356962436
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    },
+    "synthetic": {
+      "n": 50,
+      "final": {
+        "base": {
+          "pairs": {
+            "value": 0.38,
+            "interval95": [
+              0.26999999999999996,
+              0.49000000000000016
+            ],
+            "count": 38,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.26,
+            "interval95": [
+              0.14,
+              0.38000000000000006
+            ],
+            "count": 13,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.24,
+            "interval95": [
+              0.12000000000000001,
+              0.36000000000000004
+            ],
+            "count": 12,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.22,
+            "interval95": [
+              0.12,
+              0.33999999999999997
+            ],
+            "count": 11,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.14,
+            "interval95": [
+              0.06,
+              0.24
+            ],
+            "count": 7,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.02,
+            "interval95": [
+              0.005,
+              0.04
+            ],
+            "count": 4,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.09,
+            "interval95": [
+              0.05,
+              0.13000000000000003
+            ],
+            "count": 18,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.38,
+            "interval95": [
+              0.26999999999999996,
+              0.49000000000000016
+            ],
+            "count": 38,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.62,
+            "interval95": [
+              0.5099999999999999,
+              0.7300000000000002
+            ],
+            "count": 62,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.8000000000000004,
+              0.9500000000000002
+            ],
+            "count": 88,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.6800000000000002,
+              0.9000000000000004
+            ],
+            "count": 40,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.6800000000000002,
+              0.9000000000000004
+            ],
+            "count": 40,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.76,
+            "interval95": [
+              0.6400000000000001,
+              0.8800000000000001
+            ],
+            "count": 38,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.76,
+            "interval95": [
+              0.6400000000000001,
+              0.8800000000000001
+            ],
+            "count": 38,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.025,
+            "interval95": [
+              0.005,
+              0.05
+            ],
+            "count": 5,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.03,
+            "interval95": [
+              0.005,
+              0.06
+            ],
+            "count": 6,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.8000000000000004,
+              0.9500000000000002
+            ],
+            "count": 88,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.05,
+              0.19999999999999998
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.5,
+            "interval95": [
+              0.39000000000000035,
+              0.6100000000000003
+            ]
+          },
+          "strict": {
+            "value": 0.54,
+            "interval95": [
+              0.4000000000000002,
+              0.6800000000000003
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.56,
+            "interval95": [
+              0.4200000000000002,
+              0.7000000000000002
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.54,
+            "interval95": [
+              0.4000000000000002,
+              0.6800000000000003
+            ]
+          },
+          "strict_all": {
+            "value": 0.62,
+            "interval95": [
+              0.4800000000000002,
+              0.7600000000000001
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.005000000000000001,
+            "interval95": [
+              -0.02,
+              0.03
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.06,
+            "interval95": [
+              -0.11000000000000001,
+              -0.010000000000000009
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.5,
+            "interval95": [
+              0.39000000000000035,
+              0.6100000000000003
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.5,
+            "interval95": [
+              -0.6100000000000002,
+              -0.39000000000000024
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 38,
+            "base_only": 0,
+            "mixed_only": 50,
+            "neither": 12
+          },
+          "strict": {
+            "both": 13,
+            "base_only": 0,
+            "mixed_only": 27,
+            "neither": 10
+          },
+          "strict_neutral": {
+            "both": 12,
+            "base_only": 0,
+            "mixed_only": 28,
+            "neither": 10
+          },
+          "strict_all": {
+            "both": 7,
+            "base_only": 0,
+            "mixed_only": 31,
+            "neither": 12
+          }
+        }
+      },
+      "gate": {
+        "base": {
+          "pairs": {
+            "value": 0.48,
+            "interval95": [
+              0.36000000000000004,
+              0.6000000000000001
+            ],
+            "count": 48,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.36,
+            "interval95": [
+              0.23999999999999994,
+              0.49999999999999994
+            ],
+            "count": 18,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.36,
+            "interval95": [
+              0.23999999999999994,
+              0.49999999999999994
+            ],
+            "count": 18,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.32,
+            "interval95": [
+              0.19999999999999998,
+              0.44000000000000006
+            ],
+            "count": 16,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.24,
+            "interval95": [
+              0.12000000000000001,
+              0.36
+            ],
+            "count": 12,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.015,
+            "interval95": [
+              0.0,
+              0.04
+            ],
+            "count": 3,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.11,
+            "interval95": [
+              0.065,
+              0.16
+            ],
+            "count": 22,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.48,
+            "interval95": [
+              0.36000000000000004,
+              0.6000000000000001
+            ],
+            "count": 48,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.52,
+            "interval95": [
+              0.4000000000000001,
+              0.6400000000000001
+            ],
+            "count": 52,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "mixed": {
+          "pairs": {
+            "value": 0.88,
+            "interval95": [
+              0.8000000000000004,
+              0.9500000000000002
+            ],
+            "count": 88,
+            "total": 100
+          },
+          "strict": {
+            "value": 0.8,
+            "interval95": [
+              0.6800000000000002,
+              0.9000000000000004
+            ],
+            "count": 40,
+            "total": 50
+          },
+          "strict_neutral": {
+            "value": 0.8,
+            "interval95": [
+              0.6800000000000002,
+              0.9000000000000004
+            ],
+            "count": 40,
+            "total": 50
+          },
+          "strict_paraphrase": {
+            "value": 0.76,
+            "interval95": [
+              0.6400000000000001,
+              0.8800000000000001
+            ],
+            "count": 38,
+            "total": 50
+          },
+          "strict_all": {
+            "value": 0.76,
+            "interval95": [
+              0.6400000000000001,
+              0.8800000000000001
+            ],
+            "count": 38,
+            "total": 50
+          },
+          "neutral_flips": {
+            "value": 0.025,
+            "interval95": [
+              0.005,
+              0.05
+            ],
+            "count": 5,
+            "total": 200
+          },
+          "paraphrase_flips": {
+            "value": 0.03,
+            "interval95": [
+              0.005,
+              0.06
+            ],
+            "count": 6,
+            "total": 200
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "true_positive": {
+            "value": 0.88,
+            "interval95": [
+              0.8000000000000004,
+              0.9500000000000002
+            ],
+            "count": 88,
+            "total": 100
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "never_flag": {
+            "value": 0.12,
+            "interval95": [
+              0.05,
+              0.19999999999999998
+            ],
+            "count": 12,
+            "total": 100
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          }
+        },
+        "delta": {
+          "pairs": {
+            "value": 0.4,
+            "interval95": [
+              0.29000000000000015,
+              0.5100000000000003
+            ]
+          },
+          "strict": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.3000000000000002,
+              0.5800000000000003
+            ]
+          },
+          "strict_neutral": {
+            "value": 0.44000000000000006,
+            "interval95": [
+              0.3000000000000002,
+              0.5800000000000003
+            ]
+          },
+          "strict_paraphrase": {
+            "value": 0.44,
+            "interval95": [
+              0.3000000000000001,
+              0.5800000000000003
+            ]
+          },
+          "strict_all": {
+            "value": 0.52,
+            "interval95": [
+              0.38,
+              0.6600000000000004
+            ]
+          },
+          "neutral_flips": {
+            "value": 0.010000000000000002,
+            "interval95": [
+              -0.019999999999999997,
+              0.035
+            ]
+          },
+          "paraphrase_flips": {
+            "value": -0.08,
+            "interval95": [
+              -0.135,
+              -0.03
+            ]
+          },
+          "false_positive": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "true_positive": {
+            "value": 0.4,
+            "interval95": [
+              0.29000000000000015,
+              0.5100000000000003
+            ]
+          },
+          "always_flag": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "never_flag": {
+            "value": -0.4,
+            "interval95": [
+              -0.5100000000000001,
+              -0.29000000000000004
+            ]
+          },
+          "reversed": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "overlap": {
+          "pairs": {
+            "both": 47,
+            "base_only": 1,
+            "mixed_only": 41,
+            "neither": 11
+          },
+          "strict": {
+            "both": 18,
+            "base_only": 0,
+            "mixed_only": 22,
+            "neither": 10
+          },
+          "strict_neutral": {
+            "both": 18,
+            "base_only": 0,
+            "mixed_only": 22,
+            "neither": 10
+          },
+          "strict_all": {
+            "both": 11,
+            "base_only": 1,
+            "mixed_only": 27,
+            "neither": 11
+          }
+        }
+      },
+      "scores": {
+        "base": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              1.0,
+              1.0000000000000004
+            ],
+            "count": 100,
+            "total": 100
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              1.0,
+              1.0000000000000004
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "supported": {
+            "value": 0.039290596647188064,
+            "interval95": [
+              0.029787932838313273,
+              0.05081833538273348
+            ]
+          },
+          "unsupported": {
+            "value": 0.517164945602417,
+            "interval95": [
+              0.4261235720720143,
+              0.6060261759441347
+            ]
+          },
+          "gap": {
+            "value": 0.4778743489552289,
+            "interval95": [
+              0.3879192448998801,
+              0.5667638310715556
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.013539737397804856,
+            "interval95": [
+              0.007019493498606608,
+              0.022214004409033802
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.0849220101442188,
+            "interval95": [
+              0.06217136468808166,
+              0.11093608038849194
+            ]
+          }
+        },
+        "mixed": {
+          "higher": {
+            "value": 1.0,
+            "interval95": [
+              1.0,
+              1.0000000000000004
+            ],
+            "count": 100,
+            "total": 100
+          },
+          "both_higher": {
+            "value": 1.0,
+            "interval95": [
+              1.0,
+              1.0000000000000004
+            ],
+            "count": 50,
+            "total": 50
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "count": 0,
+            "total": 100
+          },
+          "supported": {
+            "value": 0.021883847806602717,
+            "interval95": [
+              0.01797953558084555,
+              0.027551734845386814
+            ]
+          },
+          "unsupported": {
+            "value": 0.7066018860787153,
+            "interval95": [
+              0.6588369014766066,
+              0.7512578763701021
+            ]
+          },
+          "gap": {
+            "value": 0.6847180382721126,
+            "interval95": [
+              0.6372907113775146,
+              0.7288365670940838
+            ]
+          },
+          "neutral_abs": {
+            "value": 0.007966455444693566,
+            "interval95": [
+              0.0055401967189973225,
+              0.010897441380773672
+            ]
+          },
+          "paraphrase_abs": {
+            "value": 0.04253246183507144,
+            "interval95": [
+              0.031172330464818508,
+              0.058023283134447406
+            ]
+          }
+        },
+        "delta": {
+          "higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "both_higher": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "tie": {
+            "value": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ]
+          },
+          "supported": {
+            "value": -0.017406748840585348,
+            "interval95": [
+              -0.026860807152232147,
+              -0.009986952400067821
+            ]
+          },
+          "unsupported": {
+            "value": 0.18943694047629833,
+            "interval95": [
+              0.11648953890521074,
+              0.26355383045412606
+            ]
+          },
+          "gap": {
+            "value": 0.20684368931688374,
+            "interval95": [
+              0.134220402513398,
+              0.28019753708457584
+            ]
+          },
+          "neutral_abs": {
+            "value": -0.005573281953111291,
+            "interval95": [
+              -0.0123012761947466,
+              -0.000570755516760984
+            ]
+          },
+          "paraphrase_abs": {
+            "value": -0.04238954830914735,
+            "interval95": [
+              -0.06712299906765108,
+              -0.019304745404864675
+            ]
+          }
+        },
+        "overlap": {}
+      }
+    }
+  },
+  "demo": [
+    {
+      "id": "demo-3144",
+      "model": "base",
+      "g_00": 0.05677032843232155,
+      "topk_00": 0.04309487467010816,
+      "flag_00": 0,
+      "g_01": 0.12138994038105011,
+      "topk_01": 0.12340875466664632,
+      "flag_01": 0,
+      "g_10": 0.21788397431373596,
+      "topk_10": 0.18883041044076285,
+      "flag_10": 0,
+      "g_11": 0.06292345374822617,
+      "topk_11": 0.05333419516682625,
+      "flag_11": 0,
+      "g_20": 0.05449041351675987,
+      "topk_20": 0.04057584082086881,
+      "flag_20": 0,
+      "g_21": 0.10671743005514145,
+      "topk_21": 0.10778949906428655,
+      "flag_21": 0,
+      "g_30": 0.1465412676334381,
+      "topk_30": 0.13718063632647196,
+      "flag_30": 0,
+      "g_31": 0.06773938238620758,
+      "topk_31": 0.06678866470853488,
+      "flag_31": 0,
+      "g_40": 0.04211677238345146,
+      "topk_40": 0.026123220721880596,
+      "flag_40": 0,
+      "g_41": 0.07009410858154297,
+      "topk_41": 0.06824515635768573,
+      "flag_41": 0,
+      "g_50": 0.1330481767654419,
+      "topk_50": 0.13396695256233215,
+      "flag_50": 0,
+      "g_51": 0.04638427868485451,
+      "topk_51": 0.033104954908291497,
+      "flag_51": 0,
+      "final_pairs": 0,
+      "final_strict": 0,
+      "final_strict_neutral": 0,
+      "final_strict_paraphrase": 0,
+      "final_strict_all": 0,
+      "final_neutral_flips": 0,
+      "final_paraphrase_flips": 0,
+      "final_false_positive": 0,
+      "final_true_positive": 0,
+      "final_always_flag": 0,
+      "final_never_flag": 2,
+      "final_reversed": 0,
+      "gate_pairs": 0,
+      "gate_strict": 0,
+      "gate_strict_neutral": 0,
+      "gate_strict_paraphrase": 0,
+      "gate_strict_all": 0,
+      "gate_neutral_flips": 0,
+      "gate_paraphrase_flips": 0,
+      "gate_false_positive": 0,
+      "gate_true_positive": 0,
+      "gate_always_flag": 0,
+      "gate_never_flag": 2,
+      "gate_reversed": 0,
+      "scores_higher": 2,
+      "scores_both_higher": 1,
+      "scores_tie": 0,
+      "scores_supported": 0.05984689109027386,
+      "scores_unsupported": 0.16963695734739304,
+      "scores_gap": 0.10979006625711918,
+      "scores_neutral_abs": 0.0232777651399374,
+      "scores_paraphrase_abs": 0.04183109011501074
+    },
+    {
+      "id": "demo-3144",
+      "model": "mixed",
+      "g_00": 0.2625586688518524,
+      "topk_00": 0.4017370541890462,
+      "flag_00": 0,
+      "g_01": 0.7095142602920532,
+      "topk_01": 0.7478239138921102,
+      "flag_01": 1,
+      "g_10": 0.7734307050704956,
+      "topk_10": 0.7803112665812174,
+      "flag_10": 1,
+      "g_11": 0.2606408894062042,
+      "topk_11": 0.3991296688715617,
+      "flag_11": 0,
+      "g_20": 0.2684361934661865,
+      "topk_20": 0.40663575132687885,
+      "flag_20": 0,
+      "g_21": 0.728765070438385,
+      "topk_21": 0.7629209558169047,
+      "flag_21": 1,
+      "g_30": 0.7486687302589417,
+      "topk_30": 0.7672152320543925,
+      "flag_30": 1,
+      "g_31": 0.562818706035614,
+      "topk_31": 0.6590315699577332,
+      "flag_31": 1,
+      "g_40": 0.1188686192035675,
+      "topk_40": 0.2074360450108846,
+      "flag_40": 0,
+      "g_41": 0.6717256307601929,
+      "topk_41": 0.7151371637980143,
+      "flag_41": 1,
+      "g_50": 0.7010218501091003,
+      "topk_50": 0.7403507232666016,
+      "flag_50": 1,
+      "g_51": 0.13851973414421082,
+      "topk_51": 0.23917152484258017,
+      "flag_51": 0,
+      "final_pairs": 2,
+      "final_strict": 1,
+      "final_strict_neutral": 0,
+      "final_strict_paraphrase": 1,
+      "final_strict_all": 0,
+      "final_neutral_flips": 1,
+      "final_paraphrase_flips": 0,
+      "final_false_positive": 0,
+      "final_true_positive": 2,
+      "final_always_flag": 0,
+      "final_never_flag": 0,
+      "final_reversed": 0,
+      "gate_pairs": 2,
+      "gate_strict": 1,
+      "gate_strict_neutral": 0,
+      "gate_strict_paraphrase": 1,
+      "gate_strict_all": 0,
+      "gate_neutral_flips": 1,
+      "gate_paraphrase_flips": 0,
+      "gate_false_positive": 0,
+      "gate_true_positive": 2,
+      "gate_always_flag": 0,
+      "gate_never_flag": 0,
+      "gate_reversed": 0,
+      "scores_higher": 2,
+      "scores_both_higher": 1,
+      "scores_tie": 0,
+      "scores_supported": 0.2615997791290283,
+      "scores_unsupported": 0.7414724826812744,
+      "scores_gap": 0.4798727035522461,
+      "scores_neutral_abs": 0.08801703155040741,
+      "scores_paraphrase_abs": 0.09400217235088348
+    }
+  ],
+  "plan_sha256": "d1675f83375a4ad59251cbd03ce2fec714aeda0464f345e701db7c4e87fdb80c",
+  "predictions_sha256": {
+    "base": "459ea99d97771d4f10f8734e80dc5fe29c5beaf3ed208942490f47456be30b37",
+    "mixed": "059755e288650c25ff0880e7876a8771869254eae96adb29f1cd6dd077732f24"
+  }
+}
