@@ -1,4 +1,4 @@
-"""Rebuild the four zero-shot reports' complete Markdown tables from checked JSON."""
+"""Rebuild the four transfer tests' complete Markdown tables from checked JSON."""
 import argparse
 import hashlib
 import json
@@ -63,8 +63,8 @@ def verify(scores):
             and sum(m[k][k] for k in TYPES) == types["correct"], "Wrong type denominator")
 
 
-def load(slug, run):
-    raw = (BASE / f"{slug}.json").read_bytes()
+def load(slug, run, base=BASE):
+    raw = (base / f"{slug}.json").read_bytes()
     check = run["completed"][slug]
     require(hashlib.sha256(raw).hexdigest() == check["metrics_sha256"], f"Checksum mismatch: {slug}")
     d = json.loads(raw)
@@ -181,9 +181,9 @@ def typed(rows):
                  "Полнота с типом"], matrix)
 
 
-def sections(slug, rows):
+def sections(slug, rows, link=LINK):
     yield f"## {SETS[slug]}"
-    yield (f"[Исходные метрики]({LINK}/{slug}.json) · {len(rows)-1} срезов и весь набор. "
+    yield (f"[Исходные метрики]({link}/{slug}.json) · {len(rows)-1} срезов и весь набор. "
            + ("Единица локализации — спан." if slug == "rushallu"
               else "Единица локализации — предложение."))
     def block(title, columns, get):
@@ -222,14 +222,27 @@ def funnel(s):
             pct(hits / r["tp"] if r["tp"] else None), pct(hits / n if n else None)]
 
 
-def render():
-    run = json.loads((BASE / "run.json").read_text(encoding="utf-8"))
+def render(mixed=False):
+    base = BASE.with_name("mixed-test") if mixed else BASE
+    link = f"../../output/analysis/rag-datasets/{base.name}"
+    run = json.loads((base / "run.json").read_text(encoding="utf-8"))
     require(run["status"] == "complete" and not run["smoke"] and set(run["completed"]) == set(SETS),
             "Expected all four complete evaluations")
-    data = {slug: load(slug, run) for slug in SETS}
-    intro = """# Все таблицы переноса RAGTruth Echo без дообучения
+    data = {slug: load(slug, run, base) for slug in SETS}
+    if mixed:
+        training = json.loads((BASE.parent / "mix/complete.json").read_text(encoding="utf-8"))
+        require(run["spec"]["checkpoint"] == training["best_sha256"]
+                and run["spec"]["step"] == training["best_step"], "Unexpected mixed checkpoint")
+        intro = f"""# Все таблицы после смешанного дообучения
 
-[Разбор результатов](RESULTS.md) · [Краткая сводка](SUMMARY.md) · [Протокол](QUEUE.md) · [Журнал запуска](../../output/analysis/rag-datasets/baseline/run.json)
+[Выводы](RESULTS.md) · [Парные сравнения](COMPARISON.md) · [Протокол](README.md) · [Журнал запуска]({link}/run.json)
+
+Шаг {training['best_step']} выбран на dev. TechQA, CUAD и TRIVIA+ проверяют адаптацию на отложенных данных. RusHallu-RAG проверяет перенос за пределы обучающей смеси."""
+    else:
+        intro = """# Все таблицы переноса RAGTruth Echo без дообучения
+
+[Разбор результатов](RESULTS.md) · [Краткая сводка](SUMMARY.md) · [Протокол](QUEUE.md) · [Журнал запуска](../../output/analysis/rag-datasets/baseline/run.json)"""
+    intro += """
 
 [Пары](#пары-ответов) · [Интервалы](#доверительные-интервалы-gate) · [TechQA](#techqa) · [CUAD](#cuad) · [TRIVIA+](#trivia) · [RusHallu-RAG](#rushallu-rag)
 
@@ -246,25 +259,29 @@ def render():
 - **Контекст** измерен в токенах документов без вопроса и ответа. Позиция в RusHallu-RAG сохраняет исходное значение `rel_position_mod`. Для этого набора использованы только чистые ответы и ответы с целевыми категориями. Названия источников `ms_marco` и `msmarco` в TRIVIA+ сохранены раздельно. Расхождения в малых группах требуют проверки на дополнительных примерах."""
     blocks = [intro, *comparisons(data)]
     for slug, (_, rows) in data.items():
-        blocks.extend(sections(slug, rows))
+        blocks.extend(sections(slug, rows, link))
+    command = "python3 scripts/tables_rag_transfer.py" + (" --mixed" if mixed else "")
     blocks.append("""## Воспроизведение
 
 [Скрипт построения таблиц](../../scripts/tables_rag_transfer.py) использует только стандартную библиотеку Python. Из корня репозитория запустите `python3 scripts/tables_rag_transfer.py` для обновления или `python3 scripts/tables_rag_transfer.py --check` для проверки сохранённой версии. Скрипт сверяет контрольные суммы JSON, перечни показателей, число групп, суммы счётчиков и матрицы типов.""")
+    blocks[-1] = blocks[-1].replace("python3 scripts/tables_rag_transfer.py", command)
     return "\n\n".join(blocks) + "\n"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mixed", action="store_true", help="Render the mixed checkpoint tables")
     parser.add_argument("--check", action="store_true", help="Verify existing tables without modifying them")
     args = parser.parse_args()
-    text = render()
+    text = render(args.mixed)
+    out = ROOT/"docs/rag-mix/TEST_TABLES.md" if args.mixed else OUT
     if args.check:
-        if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
-            raise SystemExit(f"Run {Path(__file__).name} to refresh {OUT}")
+        if not out.exists() or out.read_text(encoding="utf-8") != text:
+            raise SystemExit(f"Run {Path(__file__).name} to refresh {out}")
     else:
-        OUT.parent.mkdir(exist_ok=True, parents=True)
-        OUT.write_text(text, encoding="utf-8")
-    print(f"{OUT.name}: 4 datasets, {sum(EXPECTED_SLICES.values())} slices, {len(BOOT)*len(SETS)} intervals")
+        out.parent.mkdir(exist_ok=True, parents=True)
+        out.write_text(text, encoding="utf-8")
+    print(f"{out.name}: 4 datasets, {sum(EXPECTED_SLICES.values())} slices, {len(BOOT)*len(SETS)} intervals")
 
 
 if __name__ == "__main__":

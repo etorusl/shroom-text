@@ -244,12 +244,14 @@ def mixed():
             table("Параметры|Смоук|Основное обучение",
                   ([k,format(v,".7g"),format(full[k],".7g")] for k,v in probe.items())),
             "## Ресурсы и ход запуска",
-            "Первая строка содержит результат всей технической проверки, вторая — [снимок обучения](../../output/analysis/rag-datasets/mix/progress-snapshot.json). "
-            "Пик относится к зарезервированной памяти PyTorch. Итоговые метрики качества на этом этапе отсутствовали."]
-    tiny, progress = load(base+"smoke"), load(base+"progress-snapshot")
+            "В таблице приведены смоук, [промежуточный снимок обучения](../../output/analysis/rag-datasets/mix/progress-snapshot.json) "
+            "и [результат полной эпохи](../../output/analysis/rag-datasets/mix/complete.json). Пик относится к зарезервированной памяти PyTorch. "
+            "Метрики всех четырёх проверок приведены в [таблицах dev](DEV.md)."]
+    tiny, progress, done = load(base+"smoke"), load(base+"progress-snapshot"), load(base+"complete")
     out += [table("Режим|Шаг|Ответов пройдено|Токенов train|Пик, ГиБ|Повторы OOM",
                   [["Смоук",tiny["steps"],tiny["n"],tiny["train_tokens"],tiny["peak_reserved_gib"],tiny["retries"]],
-                   ["Train",*vals(progress,"step count tokens peak_reserved_gib retries")]])]
+                   ["Train, снимок",*vals(progress,"step count tokens peak_reserved_gib retries")],
+                   ["Train, полная эпоха",*vals(done,"steps n train_tokens peak_reserved_gib retries")]])]
     return out
 
 

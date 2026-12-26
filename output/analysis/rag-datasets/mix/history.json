@@ -1,0 +1,1030 @@
+[
+  {
+    "step": 253,
+    "dev": {
+      "macro_localization_f1": 0.5459976839169175,
+      "datasets": {
+        "ragtruth": {
+          "gate": {
+            "n": 295,
+            "tp": 73,
+            "fp": 13,
+            "fn": 26,
+            "tn": 183,
+            "positive_rate": 0.33559322033898303,
+            "predicted_rate": 0.29152542372881357,
+            "accuracy": 0.8677966101694915,
+            "precision": 0.8488372093023255,
+            "recall": 0.7373737373737373,
+            "f1": 0.7891891891891892,
+            "auroc": 0.9257369614512472,
+            "average_precision": 0.8351488638735893,
+            "always_one_f1": 0.5025380710659898,
+            "delta_f1_vs_always_one": 0.28665111812319943
+          },
+          "localization": {
+            "predicted": 236,
+            "gold": 149,
+            "hit_predicted": 109,
+            "hit_gold": 85,
+            "precision": 0.461864406779661,
+            "recall": 0.5704697986577181,
+            "f1": 0.5104542574584721,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 19057,
+            "gold": 15047,
+            "hit_predicted": 9905,
+            "hit_gold": 9905,
+            "precision": 0.5197565199139423,
+            "recall": 0.6582707516448462,
+            "f1": 0.5808702791461412,
+            "highlighted_fraction": 0.08779519215707954
+          },
+          "response": {
+            "precision": 0.8985507246376812,
+            "recall": 0.6262626262626263,
+            "f1": 0.7380952380952381,
+            "tp": 62,
+            "fp": 7,
+            "fn": 37,
+            "tn": 189
+          }
+        },
+        "ragognize": {
+          "gate": {
+            "n": 712,
+            "tp": 150,
+            "fp": 17,
+            "fn": 59,
+            "tn": 486,
+            "positive_rate": 0.29353932584269665,
+            "predicted_rate": 0.2345505617977528,
+            "accuracy": 0.8932584269662921,
+            "precision": 0.8982035928143712,
+            "recall": 0.7177033492822966,
+            "f1": 0.7978723404255319,
+            "auroc": 0.9551494858599598,
+            "average_precision": 0.9275927756498381,
+            "always_one_f1": 0.4538545059717698,
+            "delta_f1_vs_always_one": 0.3440178344537621
+          },
+          "localization": {
+            "predicted": 398,
+            "gold": 288,
+            "hit_predicted": 256,
+            "hit_gold": 208,
+            "precision": 0.6432160804020101,
+            "recall": 0.7222222222222222,
+            "f1": 0.6804334491923942,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 42159,
+            "gold": 38979,
+            "hit_predicted": 29763,
+            "hit_gold": 29763,
+            "precision": 0.7059702554614673,
+            "recall": 0.7635649965365966,
+            "f1": 0.7336389854322266,
+            "highlighted_fraction": 0.19097815205229374
+          },
+          "response": {
+            "precision": 0.9407894736842105,
+            "recall": 0.6842105263157895,
+            "f1": 0.7922437673130194,
+            "tp": 143,
+            "fp": 9,
+            "fn": 66,
+            "tn": 494
+          }
+        },
+        "techqa": {
+          "gate": {
+            "n": 302,
+            "tp": 117,
+            "fp": 42,
+            "fn": 19,
+            "tn": 124,
+            "positive_rate": 0.4503311258278146,
+            "predicted_rate": 0.5264900662251656,
+            "accuracy": 0.7980132450331126,
+            "precision": 0.7358490566037735,
+            "recall": 0.8602941176470589,
+            "f1": 0.7932203389830509,
+            "auroc": 0.8783664068036854,
+            "average_precision": 0.8579854207980527,
+            "always_one_f1": 0.6210045662100456,
+            "delta_f1_vs_always_one": 0.17221577277300526
+          },
+          "localization": {
+            "predicted": 1237,
+            "gold": 904,
+            "hit_predicted": 749,
+            "hit_gold": 749,
+            "precision": 0.6054971705739692,
+            "recall": 0.8285398230088495,
+            "f1": 0.6996730499766465,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 141831,
+            "gold": 114511,
+            "hit_predicted": 90764,
+            "hit_gold": 90764,
+            "precision": 0.6399447229449133,
+            "recall": 0.7926225428124809,
+            "f1": 0.7081477089201145,
+            "highlighted_fraction": 0.41405191741790837
+          },
+          "response": {
+            "precision": 0.7730496453900709,
+            "recall": 0.8014705882352942,
+            "f1": 0.7870036101083032,
+            "tp": 109,
+            "fp": 32,
+            "fn": 27,
+            "tn": 134
+          }
+        },
+        "cuad": {
+          "gate": {
+            "n": 510,
+            "tp": 24,
+            "fp": 16,
+            "fn": 24,
+            "tn": 446,
+            "positive_rate": 0.09411764705882353,
+            "predicted_rate": 0.0784313725490196,
+            "accuracy": 0.9215686274509803,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1": 0.5454545454545454,
+            "auroc": 0.8706259018759018,
+            "average_precision": 0.5656454722916916,
+            "always_one_f1": 0.17204301075268819,
+            "delta_f1_vs_always_one": 0.37341153470185723
+          },
+          "localization": {
+            "predicted": 84,
+            "gold": 120,
+            "hit_predicted": 36,
+            "hit_gold": 36,
+            "precision": 0.42857142857142855,
+            "recall": 0.3,
+            "f1": 0.3529411764705882,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 11093,
+            "gold": 19636,
+            "hit_predicted": 5876,
+            "hit_gold": 5876,
+            "precision": 0.5297034165690074,
+            "recall": 0.2992462823385618,
+            "f1": 0.3824400403527612,
+            "highlighted_fraction": 0.028869977097647305
+          },
+          "response": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3333333333333333,
+            "f1": 0.4444444444444444,
+            "tp": 16,
+            "fp": 8,
+            "fn": 32,
+            "tn": 454
+          }
+        },
+        "trivia": {
+          "gate": {
+            "n": 310,
+            "tp": 52,
+            "fp": 19,
+            "fn": 69,
+            "tn": 170,
+            "positive_rate": 0.3903225806451613,
+            "predicted_rate": 0.22903225806451613,
+            "accuracy": 0.7161290322580646,
+            "precision": 0.7323943661971831,
+            "recall": 0.4297520661157025,
+            "f1": 0.5416666666666666,
+            "auroc": 0.8107481743845381,
+            "average_precision": 0.7101985393803525,
+            "always_one_f1": 0.5614849187935035,
+            "delta_f1_vs_always_one": -0.019818252126836855
+          },
+          "localization": {
+            "predicted": 61,
+            "gold": 124,
+            "hit_predicted": 45,
+            "hit_gold": 45,
+            "precision": 0.7377049180327869,
+            "recall": 0.3629032258064516,
+            "f1": 0.4864864864864865,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 2703,
+            "gold": 5490,
+            "hit_predicted": 1871,
+            "hit_gold": 1871,
+            "precision": 0.6921938586755457,
+            "recall": 0.3408014571948998,
+            "f1": 0.4567313560356402,
+            "highlighted_fraction": 0.13827501534683856
+          },
+          "response": {
+            "precision": 0.7678571428571429,
+            "recall": 0.35537190082644626,
+            "f1": 0.4858757062146893,
+            "tp": 43,
+            "fp": 13,
+            "fn": 78,
+            "tn": 176
+          }
+        }
+      }
+    },
+    "train_loss": {
+      "total": 0.7404030275939717,
+      "bce": 0.21881107710993927,
+      "tversky": 0.26967779485133325,
+      "ranking": 0.018912514677291263,
+      "gate": 0.30483005505069916,
+      "bio": 0.3602644144134088,
+      "consistency": 0.004532246035063573
+    }
+  },
+  {
+    "step": 505,
+    "dev": {
+      "macro_localization_f1": 0.5771670351757942,
+      "datasets": {
+        "ragtruth": {
+          "gate": {
+            "n": 295,
+            "tp": 65,
+            "fp": 9,
+            "fn": 34,
+            "tn": 187,
+            "positive_rate": 0.33559322033898303,
+            "predicted_rate": 0.25084745762711863,
+            "accuracy": 0.8542372881355932,
+            "precision": 0.8783783783783784,
+            "recall": 0.6565656565656566,
+            "f1": 0.7514450867052023,
+            "auroc": 0.9218202432488147,
+            "average_precision": 0.8367450134488803,
+            "always_one_f1": 0.5025380710659898,
+            "delta_f1_vs_always_one": 0.24890701563921247
+          },
+          "localization": {
+            "predicted": 172,
+            "gold": 149,
+            "hit_predicted": 103,
+            "hit_gold": 75,
+            "precision": 0.5988372093023255,
+            "recall": 0.5033557046979866,
+            "f1": 0.5469607391935427,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 13286,
+            "gold": 15047,
+            "hit_predicted": 7578,
+            "hit_gold": 7578,
+            "precision": 0.5703748306488032,
+            "recall": 0.5036219844487273,
+            "f1": 0.5349239402816504,
+            "highlighted_fraction": 0.061208318360652714
+          },
+          "response": {
+            "precision": 0.9,
+            "recall": 0.5454545454545454,
+            "f1": 0.6792452830188679,
+            "tp": 54,
+            "fp": 6,
+            "fn": 45,
+            "tn": 190
+          }
+        },
+        "ragognize": {
+          "gate": {
+            "n": 712,
+            "tp": 148,
+            "fp": 9,
+            "fn": 61,
+            "tn": 494,
+            "positive_rate": 0.29353932584269665,
+            "predicted_rate": 0.2205056179775281,
+            "accuracy": 0.901685393258427,
+            "precision": 0.9426751592356688,
+            "recall": 0.7081339712918661,
+            "f1": 0.8087431693989071,
+            "auroc": 0.9643193470754421,
+            "average_precision": 0.9353447000203635,
+            "always_one_f1": 0.4538545059717698,
+            "delta_f1_vs_always_one": 0.3548886634271373
+          },
+          "localization": {
+            "predicted": 353,
+            "gold": 288,
+            "hit_predicted": 261,
+            "hit_gold": 195,
+            "precision": 0.7393767705382436,
+            "recall": 0.6770833333333334,
+            "f1": 0.706860273744297,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 31875,
+            "gold": 38979,
+            "hit_predicted": 25396,
+            "hit_gold": 25396,
+            "precision": 0.7967372549019608,
+            "recall": 0.6515303111932066,
+            "f1": 0.716854376605414,
+            "highlighted_fraction": 0.144392148691071
+          },
+          "response": {
+            "precision": 0.9594594594594594,
+            "recall": 0.6794258373205742,
+            "f1": 0.7955182072829131,
+            "tp": 142,
+            "fp": 6,
+            "fn": 67,
+            "tn": 497
+          }
+        },
+        "techqa": {
+          "gate": {
+            "n": 302,
+            "tp": 104,
+            "fp": 26,
+            "fn": 32,
+            "tn": 140,
+            "positive_rate": 0.4503311258278146,
+            "predicted_rate": 0.4304635761589404,
+            "accuracy": 0.8079470198675497,
+            "precision": 0.8,
+            "recall": 0.7647058823529411,
+            "f1": 0.7819548872180451,
+            "auroc": 0.8959514528703048,
+            "average_precision": 0.870979090488749,
+            "always_one_f1": 0.6210045662100456,
+            "delta_f1_vs_always_one": 0.16095032100799944
+          },
+          "localization": {
+            "predicted": 894,
+            "gold": 904,
+            "hit_predicted": 619,
+            "hit_gold": 619,
+            "precision": 0.6923937360178971,
+            "recall": 0.6847345132743363,
+            "f1": 0.6885428253615129,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 98444,
+            "gold": 114511,
+            "hit_predicted": 72024,
+            "hit_gold": 72024,
+            "precision": 0.7316240705375645,
+            "recall": 0.6289701426063872,
+            "f1": 0.6764245967457914,
+            "highlighted_fraction": 0.28739081694614416
+          },
+          "response": {
+            "precision": 0.8518518518518519,
+            "recall": 0.6764705882352942,
+            "f1": 0.7540983606557377,
+            "tp": 92,
+            "fp": 16,
+            "fn": 44,
+            "tn": 150
+          }
+        },
+        "cuad": {
+          "gate": {
+            "n": 510,
+            "tp": 16,
+            "fp": 7,
+            "fn": 32,
+            "tn": 455,
+            "positive_rate": 0.09411764705882353,
+            "predicted_rate": 0.045098039215686274,
+            "accuracy": 0.9235294117647059,
+            "precision": 0.6956521739130435,
+            "recall": 0.3333333333333333,
+            "f1": 0.4507042253521127,
+            "auroc": 0.8724747474747475,
+            "average_precision": 0.5651273986183256,
+            "always_one_f1": 0.17204301075268819,
+            "delta_f1_vs_always_one": 0.2786612145994245
+          },
+          "localization": {
+            "predicted": 37,
+            "gold": 120,
+            "hit_predicted": 25,
+            "hit_gold": 25,
+            "precision": 0.6756756756756757,
+            "recall": 0.20833333333333334,
+            "f1": 0.3184713375796178,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 4318,
+            "gold": 19636,
+            "hit_predicted": 3101,
+            "hit_gold": 3101,
+            "precision": 0.7181565539601668,
+            "recall": 0.15792422081890406,
+            "f1": 0.25891291642314435,
+            "highlighted_fraction": 0.01123776806162815
+          },
+          "response": {
+            "precision": 0.7333333333333333,
+            "recall": 0.22916666666666666,
+            "f1": 0.3492063492063492,
+            "tp": 11,
+            "fp": 4,
+            "fn": 37,
+            "tn": 458
+          }
+        },
+        "trivia": {
+          "gate": {
+            "n": 310,
+            "tp": 83,
+            "fp": 29,
+            "fn": 38,
+            "tn": 160,
+            "positive_rate": 0.3903225806451613,
+            "predicted_rate": 0.36129032258064514,
+            "accuracy": 0.7838709677419354,
+            "precision": 0.7410714285714286,
+            "recall": 0.6859504132231405,
+            "f1": 0.7124463519313304,
+            "auroc": 0.8414884778521142,
+            "average_precision": 0.748812098789675,
+            "always_one_f1": 0.5614849187935035,
+            "delta_f1_vs_always_one": 0.15096143313782695
+          },
+          "localization": {
+            "predicted": 100,
+            "gold": 124,
+            "hit_predicted": 70,
+            "hit_gold": 70,
+            "precision": 0.7,
+            "recall": 0.5645161290322581,
+            "f1": 0.625,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 3535,
+            "gold": 5490,
+            "hit_predicted": 2354,
+            "hit_gold": 2354,
+            "precision": 0.6659123055162659,
+            "recall": 0.4287795992714025,
+            "f1": 0.5216620498614959,
+            "highlighted_fraction": 0.18083691426232862
+          },
+          "response": {
+            "precision": 0.71875,
+            "recall": 0.5702479338842975,
+            "f1": 0.6359447004608295,
+            "tp": 69,
+            "fp": 27,
+            "fn": 52,
+            "tn": 162
+          }
+        }
+      }
+    },
+    "train_loss": {
+      "total": 0.7201585293332539,
+      "bce": 0.21082003410758063,
+      "tversky": 0.2706373886823064,
+      "ranking": 0.01871133338730816,
+      "gate": 0.2967091075559654,
+      "bio": 0.3376233036934149,
+      "consistency": 0.00397320734071868
+    }
+  },
+  {
+    "step": 757,
+    "dev": {
+      "macro_localization_f1": 0.6042649668244351,
+      "datasets": {
+        "ragtruth": {
+          "gate": {
+            "n": 295,
+            "tp": 66,
+            "fp": 10,
+            "fn": 33,
+            "tn": 186,
+            "positive_rate": 0.33559322033898303,
+            "predicted_rate": 0.2576271186440678,
+            "accuracy": 0.8542372881355932,
+            "precision": 0.868421052631579,
+            "recall": 0.6666666666666666,
+            "f1": 0.7542857142857143,
+            "auroc": 0.9204803133374562,
+            "average_precision": 0.8304525016712426,
+            "always_one_f1": 0.5025380710659898,
+            "delta_f1_vs_always_one": 0.25174764321972454
+          },
+          "localization": {
+            "predicted": 211,
+            "gold": 149,
+            "hit_predicted": 115,
+            "hit_gold": 77,
+            "precision": 0.5450236966824644,
+            "recall": 0.5167785234899329,
+            "f1": 0.5305254328680127,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 15108,
+            "gold": 15047,
+            "hit_predicted": 8493,
+            "hit_gold": 8493,
+            "precision": 0.562152501985703,
+            "recall": 0.5644314481291952,
+            "f1": 0.5632896700381363,
+            "highlighted_fraction": 0.06960223346325013
+          },
+          "response": {
+            "precision": 0.875,
+            "recall": 0.5656565656565656,
+            "f1": 0.6871165644171779,
+            "tp": 56,
+            "fp": 8,
+            "fn": 43,
+            "tn": 188
+          }
+        },
+        "ragognize": {
+          "gate": {
+            "n": 712,
+            "tp": 164,
+            "fp": 20,
+            "fn": 45,
+            "tn": 483,
+            "positive_rate": 0.29353932584269665,
+            "predicted_rate": 0.25842696629213485,
+            "accuracy": 0.9087078651685393,
+            "precision": 0.8913043478260869,
+            "recall": 0.784688995215311,
+            "f1": 0.8346055979643766,
+            "auroc": 0.9660600987377173,
+            "average_precision": 0.9371033280198563,
+            "always_one_f1": 0.4538545059717698,
+            "delta_f1_vs_always_one": 0.3807510919926068
+          },
+          "localization": {
+            "predicted": 455,
+            "gold": 288,
+            "hit_predicted": 310,
+            "hit_gold": 224,
+            "precision": 0.6813186813186813,
+            "recall": 0.7777777777777778,
+            "f1": 0.7263598326359832,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 42301,
+            "gold": 38979,
+            "hit_predicted": 30655,
+            "hit_gold": 30655,
+            "precision": 0.724687359636888,
+            "recall": 0.7864491136252854,
+            "f1": 0.7543061023622046,
+            "highlighted_fraction": 0.19162140491861945
+          },
+          "response": {
+            "precision": 0.9235294117647059,
+            "recall": 0.7511961722488039,
+            "f1": 0.8284960422163589,
+            "tp": 157,
+            "fp": 13,
+            "fn": 52,
+            "tn": 490
+          }
+        },
+        "techqa": {
+          "gate": {
+            "n": 302,
+            "tp": 116,
+            "fp": 37,
+            "fn": 20,
+            "tn": 129,
+            "positive_rate": 0.4503311258278146,
+            "predicted_rate": 0.5066225165562914,
+            "accuracy": 0.8112582781456954,
+            "precision": 0.7581699346405228,
+            "recall": 0.8529411764705882,
+            "f1": 0.8027681660899654,
+            "auroc": 0.8932937632884479,
+            "average_precision": 0.8654815010607243,
+            "always_one_f1": 0.6210045662100456,
+            "delta_f1_vs_always_one": 0.18176359987991975
+          },
+          "localization": {
+            "predicted": 1197,
+            "gold": 904,
+            "hit_predicted": 741,
+            "hit_gold": 741,
+            "precision": 0.6190476190476191,
+            "recall": 0.8196902654867256,
+            "f1": 0.7053783912422655,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 140917,
+            "gold": 114511,
+            "hit_predicted": 91361,
+            "hit_gold": 91361,
+            "precision": 0.6483319968492091,
+            "recall": 0.797836015753945,
+            "f1": 0.7153561864791643,
+            "highlighted_fraction": 0.41138364706431874
+          },
+          "response": {
+            "precision": 0.7794117647058824,
+            "recall": 0.7794117647058824,
+            "f1": 0.7794117647058824,
+            "tp": 106,
+            "fp": 30,
+            "fn": 30,
+            "tn": 136
+          }
+        },
+        "cuad": {
+          "gate": {
+            "n": 510,
+            "tp": 21,
+            "fp": 9,
+            "fn": 27,
+            "tn": 453,
+            "positive_rate": 0.09411764705882353,
+            "predicted_rate": 0.058823529411764705,
+            "accuracy": 0.9294117647058824,
+            "precision": 0.7,
+            "recall": 0.4375,
+            "f1": 0.5384615384615384,
+            "auroc": 0.8874909812409812,
+            "average_precision": 0.5913626141997608,
+            "always_one_f1": 0.17204301075268819,
+            "delta_f1_vs_always_one": 0.36641852770885025
+          },
+          "localization": {
+            "predicted": 64,
+            "gold": 120,
+            "hit_predicted": 38,
+            "hit_gold": 38,
+            "precision": 0.59375,
+            "recall": 0.31666666666666665,
+            "f1": 0.41304347826086957,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 9228,
+            "gold": 19636,
+            "hit_predicted": 6049,
+            "hit_gold": 6049,
+            "precision": 0.655504984828782,
+            "recall": 0.3080566306783459,
+            "f1": 0.41913802660753874,
+            "highlighted_fraction": 0.02401623985009369
+          },
+          "response": {
+            "precision": 0.7619047619047619,
+            "recall": 0.3333333333333333,
+            "f1": 0.463768115942029,
+            "tp": 16,
+            "fp": 5,
+            "fn": 32,
+            "tn": 457
+          }
+        },
+        "trivia": {
+          "gate": {
+            "n": 310,
+            "tp": 85,
+            "fp": 26,
+            "fn": 36,
+            "tn": 163,
+            "positive_rate": 0.3903225806451613,
+            "predicted_rate": 0.3580645161290323,
+            "accuracy": 0.8,
+            "precision": 0.7657657657657657,
+            "recall": 0.7024793388429752,
+            "f1": 0.7327586206896551,
+            "auroc": 0.8463859372950282,
+            "average_precision": 0.7653169624566846,
+            "always_one_f1": 0.5614849187935035,
+            "delta_f1_vs_always_one": 0.17127370189615165
+          },
+          "localization": {
+            "predicted": 102,
+            "gold": 124,
+            "hit_predicted": 73,
+            "hit_gold": 73,
+            "precision": 0.7156862745098039,
+            "recall": 0.5887096774193549,
+            "f1": 0.6460176991150443,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 4084,
+            "gold": 5490,
+            "hit_predicted": 2868,
+            "hit_gold": 2868,
+            "precision": 0.702252693437806,
+            "recall": 0.5224043715846994,
+            "f1": 0.5991226237727177,
+            "highlighted_fraction": 0.20892162881113158
+          },
+          "response": {
+            "precision": 0.7319587628865979,
+            "recall": 0.5867768595041323,
+            "f1": 0.6513761467889908,
+            "tp": 71,
+            "fp": 26,
+            "fn": 50,
+            "tn": 163
+          }
+        }
+      }
+    },
+    "train_loss": {
+      "total": 0.6898286438090641,
+      "bce": 0.19871903827064516,
+      "tversky": 0.26731751998455866,
+      "ranking": 0.01806780935550376,
+      "gate": 0.280825203336293,
+      "bio": 0.3149284766605579,
+      "consistency": 0.003762997632922821
+    }
+  },
+  {
+    "step": 1009,
+    "dev": {
+      "macro_localization_f1": 0.6094791523839731,
+      "datasets": {
+        "ragtruth": {
+          "gate": {
+            "n": 295,
+            "tp": 69,
+            "fp": 11,
+            "fn": 30,
+            "tn": 185,
+            "positive_rate": 0.33559322033898303,
+            "predicted_rate": 0.2711864406779661,
+            "accuracy": 0.8610169491525423,
+            "precision": 0.8625,
+            "recall": 0.696969696969697,
+            "f1": 0.770949720670391,
+            "auroc": 0.9207379921665636,
+            "average_precision": 0.8339843906484266,
+            "always_one_f1": 0.5025380710659898,
+            "delta_f1_vs_always_one": 0.2684116496044012
+          },
+          "localization": {
+            "predicted": 197,
+            "gold": 149,
+            "hit_predicted": 111,
+            "hit_gold": 83,
+            "precision": 0.5634517766497462,
+            "recall": 0.5570469798657718,
+            "f1": 0.5602310732745516,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 17290,
+            "gold": 15047,
+            "hit_predicted": 9517,
+            "hit_gold": 9517,
+            "precision": 0.5504337767495662,
+            "recall": 0.6324848807071177,
+            "f1": 0.588613662368185,
+            "highlighted_fraction": 0.07965466088030149
+          },
+          "response": {
+            "precision": 0.8857142857142857,
+            "recall": 0.6262626262626263,
+            "f1": 0.7337278106508875,
+            "tp": 62,
+            "fp": 8,
+            "fn": 37,
+            "tn": 188
+          }
+        },
+        "ragognize": {
+          "gate": {
+            "n": 712,
+            "tp": 159,
+            "fp": 17,
+            "fn": 50,
+            "tn": 486,
+            "positive_rate": 0.29353932584269665,
+            "predicted_rate": 0.24719101123595505,
+            "accuracy": 0.9058988764044944,
+            "precision": 0.9034090909090909,
+            "recall": 0.7607655502392344,
+            "f1": 0.825974025974026,
+            "auroc": 0.9669447430251029,
+            "average_precision": 0.9383825818847189,
+            "always_one_f1": 0.4538545059717698,
+            "delta_f1_vs_always_one": 0.37211952000225623
+          },
+          "localization": {
+            "predicted": 388,
+            "gold": 288,
+            "hit_predicted": 267,
+            "hit_gold": 221,
+            "precision": 0.6881443298969072,
+            "recall": 0.7673611111111112,
+            "f1": 0.7255970094193452,
+            "mode": "span"
+          },
+          "char": {
+            "predicted": 41395,
+            "gold": 38979,
+            "hit_predicted": 30132,
+            "hit_gold": 30132,
+            "precision": 0.7279139992752748,
+            "recall": 0.7730316324174555,
+            "f1": 0.7497947097320028,
+            "highlighted_fraction": 0.18751727043347088
+          },
+          "response": {
+            "precision": 0.927710843373494,
+            "recall": 0.7368421052631579,
+            "f1": 0.8213333333333334,
+            "tp": 154,
+            "fp": 12,
+            "fn": 55,
+            "tn": 491
+          }
+        },
+        "techqa": {
+          "gate": {
+            "n": 302,
+            "tp": 113,
+            "fp": 35,
+            "fn": 23,
+            "tn": 131,
+            "positive_rate": 0.4503311258278146,
+            "predicted_rate": 0.4900662251655629,
+            "accuracy": 0.8079470198675497,
+            "precision": 0.7635135135135135,
+            "recall": 0.8308823529411765,
+            "f1": 0.795774647887324,
+            "auroc": 0.8916548547129696,
+            "average_precision": 0.8670563145268385,
+            "always_one_f1": 0.6210045662100456,
+            "delta_f1_vs_always_one": 0.17477008167727837
+          },
+          "localization": {
+            "predicted": 1231,
+            "gold": 904,
+            "hit_predicted": 754,
+            "hit_gold": 754,
+            "precision": 0.6125101543460602,
+            "recall": 0.834070796460177,
+            "f1": 0.7063231850117095,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 145553,
+            "gold": 114511,
+            "hit_predicted": 93587,
+            "hit_gold": 93587,
+            "precision": 0.6429754110186667,
+            "recall": 0.8172751962693541,
+            "f1": 0.7197228374553956,
+            "highlighted_fraction": 0.4249176748096595
+          },
+          "response": {
+            "precision": 0.7971014492753623,
+            "recall": 0.8088235294117647,
+            "f1": 0.8029197080291971,
+            "tp": 110,
+            "fp": 28,
+            "fn": 26,
+            "tn": 138
+          }
+        },
+        "cuad": {
+          "gate": {
+            "n": 510,
+            "tp": 22,
+            "fp": 11,
+            "fn": 26,
+            "tn": 451,
+            "positive_rate": 0.09411764705882353,
+            "predicted_rate": 0.06470588235294118,
+            "accuracy": 0.9274509803921569,
+            "precision": 0.6666666666666666,
+            "recall": 0.4583333333333333,
+            "f1": 0.5432098765432098,
+            "auroc": 0.8810876623376623,
+            "average_precision": 0.5700105008124902,
+            "always_one_f1": 0.17204301075268819,
+            "delta_f1_vs_always_one": 0.37116686579052166
+          },
+          "localization": {
+            "predicted": 68,
+            "gold": 120,
+            "hit_predicted": 39,
+            "hit_gold": 39,
+            "precision": 0.5735294117647058,
+            "recall": 0.325,
+            "f1": 0.41489361702127664,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 9759,
+            "gold": 19636,
+            "hit_predicted": 6175,
+            "hit_gold": 6175,
+            "precision": 0.6327492570960139,
+            "recall": 0.3144734161743736,
+            "f1": 0.4201394795033169,
+            "highlighted_fraction": 0.025398188632104933
+          },
+          "response": {
+            "precision": 0.6956521739130435,
+            "recall": 0.3333333333333333,
+            "f1": 0.4507042253521127,
+            "tp": 16,
+            "fp": 7,
+            "fn": 32,
+            "tn": 455
+          }
+        },
+        "trivia": {
+          "gate": {
+            "n": 310,
+            "tp": 83,
+            "fp": 28,
+            "fn": 38,
+            "tn": 161,
+            "positive_rate": 0.3903225806451613,
+            "predicted_rate": 0.3580645161290323,
+            "accuracy": 0.7870967741935484,
+            "precision": 0.7477477477477478,
+            "recall": 0.6859504132231405,
+            "f1": 0.7155172413793104,
+            "auroc": 0.8482662119025756,
+            "average_precision": 0.7720317625015647,
+            "always_one_f1": 0.5614849187935035,
+            "delta_f1_vs_always_one": 0.1540323225858069
+          },
+          "localization": {
+            "predicted": 104,
+            "gold": 124,
+            "hit_predicted": 73,
+            "hit_gold": 73,
+            "precision": 0.7019230769230769,
+            "recall": 0.5887096774193549,
+            "f1": 0.6403508771929826,
+            "mode": "sentence"
+          },
+          "char": {
+            "predicted": 4575,
+            "gold": 5490,
+            "hit_predicted": 3125,
+            "hit_gold": 3125,
+            "precision": 0.6830601092896175,
+            "recall": 0.569216757741348,
+            "f1": 0.6209637357178341,
+            "highlighted_fraction": 0.23403928790669123
+          },
+          "response": {
+            "precision": 0.7171717171717171,
+            "recall": 0.5867768595041323,
+            "f1": 0.6454545454545455,
+            "tp": 71,
+            "fp": 28,
+            "fn": 50,
+            "tn": 161
+          }
+        }
+      }
+    },
+    "train_loss": {
+      "total": 0.6749886536744438,
+      "bce": 0.1920221589298417,
+      "tversky": 0.2676476487018282,
+      "ranking": 0.017041473535203217,
+      "gate": 0.2730258291084212,
+      "bio": 0.3021549367637308,
+      "consistency": 0.003718244657941709
+    }
+  }
+]
