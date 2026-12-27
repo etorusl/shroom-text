@@ -1,0 +1,147 @@
+{
+  "version": "1.1.0",
+  "test_sha256": "89e8fa0e3b64261e5c4e425a5c02f225d5f6bb976aa0a483ffd9498bbe1c361f",
+  "splits": {
+    "validation": {
+      "answers": 1122,
+      "positive": 305,
+      "unique_pairs": 890,
+      "sha256": "3469277ff9d724c99c6f04bf5c8f15e49971a4b4caa82e2a1e6e96d736a27281",
+      "index_sha256": "4ca36bbc3f8bbe38f09b050dc6b20a7cf14f31b2889f212946005871e9e52e41",
+      "sources": {
+        "techqa": {
+          "filename": "techqa-validation.parquet",
+          "sha256": "0a0fe4de7152af123ff482035bd6e495e690cfff0a4843230e082127262599a6",
+          "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+          "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/techqa/validation-00000-of-00001.parquet",
+          "upstream_split": "validation",
+          "raw": 304,
+          "answers": 302,
+          "positive": 136,
+          "sentences": 2938,
+          "positive_sentences": 904,
+          "excluded": {
+            "test": 2
+          }
+        },
+        "cuad": {
+          "filename": "cuad-validation.parquet",
+          "sha256": "04c253f75337e3a93968f576af898997aa53a1597ce7b93a090f68220b941c89",
+          "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+          "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/cuad/validation-00000-of-00001.parquet",
+          "upstream_split": "validation",
+          "raw": 510,
+          "answers": 510,
+          "positive": 48,
+          "sentences": 2418,
+          "positive_sentences": 120,
+          "excluded": {}
+        },
+        "trivia": {
+          "filename": "triviaplus_dataset.parquet",
+          "sha256": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d",
+          "revision": "c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611",
+          "url": "https://raw.githubusercontent.com/amazon-science/hallucination-benchmark-trivialplus/c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611/triviaplus_dataset.parquet",
+          "upstream_split": "valid",
+          "raw": 316,
+          "answers": 310,
+          "positive": 121,
+          "sentences": 347,
+          "positive_sentences": 124,
+          "excluded": {
+            "test": 6
+          }
+        }
+      }
+    },
+    "train": {
+      "answers": 4888,
+      "positive": 1312,
+      "unique_pairs": 3692,
+      "sha256": "ee1dc59bc770981eeb00d4d645b0242f24cf669ecf250701c7e0886515de2e36",
+      "index_sha256": "5e2bc6f75c114194864dd32e154c2bb1130a84d141c846ccef98e8145717b229",
+      "sources": {
+        "techqa": {
+          "filename": "techqa-train.parquet",
+          "sha256": "4a729452c82aabbe14ea8658c43bd23afd6cb8db66f26f00f3aa780b93e12a66",
+          "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+          "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/techqa/train-00000-of-00001.parquet",
+          "upstream_split": "train",
+          "raw": 1192,
+          "answers": 1148,
+          "positive": 432,
+          "sentences": 10783,
+          "positive_sentences": 2796,
+          "excluded": {
+            "test": 18,
+            "dev": 26
+          }
+        },
+        "cuad": {
+          "filename": "cuad-train.parquet",
+          "sha256": "f31b9d0e2ac8e4c92aeaf6e40a68fd53468eedf714341176c710f3c09205026a",
+          "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+          "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/cuad/train-00000-of-00001.parquet",
+          "upstream_split": "train",
+          "raw": 1530,
+          "answers": 1525,
+          "positive": 128,
+          "sentences": 6994,
+          "positive_sentences": 350,
+          "excluded": {
+            "test": 5
+          }
+        },
+        "trivia": {
+          "filename": "triviaplus_dataset.parquet",
+          "sha256": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d",
+          "revision": "c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611",
+          "url": "https://raw.githubusercontent.com/amazon-science/hallucination-benchmark-trivialplus/c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611/triviaplus_dataset.parquet",
+          "upstream_split": "train",
+          "raw": 2263,
+          "answers": 2215,
+          "positive": 752,
+          "sentences": 2462,
+          "positive_sentences": 787,
+          "excluded": {
+            "dev": 17,
+            "test": 24,
+            "conflicting": 7
+          }
+        }
+      }
+    }
+  },
+  "mixed": {
+    "validation": {
+      "sha256": "9c5c25828fe18a4252f4c2e64547bfdfb0510bf4b8b5455097bec653790c8c41",
+      "n": 2129,
+      "positive": 613
+    },
+    "train": {
+      "sha256": "df5f727b7e5feab37e6da0b03cbb6ba4c024519ca21ae1375db62d932a15ad8d",
+      "n": 16141,
+      "positive": 4655
+    }
+  },
+  "auxiliary": {
+    "ragtruth_source": {
+      "filename": "source_info.jsonl",
+      "url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/c103204b9ce28d6bbad859304bf30de72b8ed8fe/dataset/source_info.jsonl",
+      "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+      "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    },
+    "ragtruth_response": {
+      "filename": "response.jsonl",
+      "url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/c103204b9ce28d6bbad859304bf30de72b8ed8fe/dataset/response.jsonl",
+      "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+      "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    },
+    "ragognize": {
+      "filename": "RAGognize_train.parquet",
+      "revision": "aab54518c2a7c0d25fff8bffbf5337d0321de142",
+      "url": "https://huggingface.co/datasets/F4biian/RAGognize/resolve/aab54518c2a7c0d25fff8bffbf5337d0321de142/data/train-00000-of-00001.parquet",
+      "sha256": "6ad56f84a06863b4dea28e86014cc16e37a64fefe8965c53902b370f51839a44"
+    }
+  }
+}
