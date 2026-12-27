@@ -1,0 +1,59 @@
+{
+  "name": "SHROOM Text Benchmark",
+  "version": "1.0.0",
+  "language": "en",
+  "split": "test",
+  "answers": 1469,
+  "positive": 393,
+  "negative": 1076,
+  "unique_pairs": 1124,
+  "positive_sentences": 1256,
+  "order": [
+    "techqa",
+    "cuad",
+    "trivia"
+  ],
+  "index_sha256": "f9d48b00b4e54e7f468b518e7947518ee20023b71a5b7c8723d61741143be782",
+  "sources": {
+    "techqa": {
+      "filename": "techqa.parquet",
+      "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/techqa/test-00000-of-00001.parquet",
+      "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+      "sha256": "426f360d12b5d3589b66293c3417d3686a9d69eba3e82938e93d3e1545681264",
+      "filter": "entire test shard",
+      "normalized_sha256": "0ba6b5cff4eb64c4bccf45471663675f9a5068390c2ab656b0c2143fc03026a8",
+      "answers": 314,
+      "positive": 131,
+      "sentences": 2823,
+      "positive_sentences": 918
+    },
+    "cuad": {
+      "filename": "cuad.parquet",
+      "url": "https://huggingface.co/datasets/galileo-ai/ragbench/resolve/97808f3e5fd16ede40bbff6c2949af8139b2eb7b/cuad/test-00000-of-00001.parquet",
+      "revision": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+      "sha256": "37c52fd2b9282b572289c2d42f66fd2fce2b7cf187fe8b3c22f2e90c4b866545",
+      "filter": "entire test shard",
+      "normalized_sha256": "fa2a5457c5ba12abfe077fa2a1d461df975bbe1082e41f8e6ad237bee44e7f5f",
+      "answers": 510,
+      "positive": 38,
+      "sentences": 2458,
+      "positive_sentences": 109
+    },
+    "trivia": {
+      "filename": "triviaplus_dataset.parquet",
+      "url": "https://raw.githubusercontent.com/amazon-science/hallucination-benchmark-trivialplus/c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611/triviaplus_dataset.parquet",
+      "revision": "c133bbf1fe751b7c0d04ea79f92cfbc9bef8f611",
+      "sha256": "fecd7a981778f6c09b35eb493f3fe76cddff81e268ae4a90711e4f2298fc383d",
+      "filter": "split == test",
+      "normalized_sha256": "1f26f5e6c35964b26d4cf494c4a528fc3a7c773941404ee5a2c233551bcb0a02",
+      "answers": 645,
+      "positive": 224,
+      "sentences": 694,
+      "positive_sentences": 229
+    }
+  },
+  "files": {
+    "test.jsonl": "89e8fa0e3b64261e5c4e425a5c02f225d5f6bb976aa0a483ffd9498bbe1c361f",
+    "inputs.jsonl": "d3d7454437855ec37e2f6b2674f0df69e0950a413b350e8bca09adc3c5a3d844"
+  }
+}
