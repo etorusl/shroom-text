@@ -1,0 +1,816 @@
+{
+  "baseline": {
+    "n": 875,
+    "n_dirty": 160,
+    "n_clean": 715,
+    "dirty_hits": 127,
+    "nonwhite_hits": 127,
+    "near_hits": 129,
+    "response": {
+      "tp": 132,
+      "fp": 54,
+      "fn": 28,
+      "support": 160,
+      "precision": 0.7096774193548387,
+      "recall": 0.825,
+      "f1": 0.7630057803468208,
+      "tn": 661
+    },
+    "char": {
+      "tp": 22978,
+      "fp": 17034,
+      "fn": 8357,
+      "support": 31335,
+      "precision": 0.5742777166849945,
+      "recall": 0.7333014201372268,
+      "f1": 0.6441195845655738
+    },
+    "span_overlap": {
+      "gold": 232,
+      "predicted": 420,
+      "matched_gold": 182,
+      "matched_pred": 205,
+      "precision": 0.4880952380952381,
+      "recall": 0.7844827586206896
+    },
+    "span_near": {
+      "gold": 232,
+      "predicted": 420,
+      "matched_gold": 187,
+      "matched_pred": 229,
+      "precision": 0.5452380952380952,
+      "recall": 0.8060344827586207
+    },
+    "iou": 0.855408515551072,
+    "dirty_iou": 0.5467653194199239,
+    "highlighted_fraction": 0.06862050691916013,
+    "false_positive_rate": 0.07552447552447553,
+    "dirty_hit_rate": 0.79375,
+    "nonwhite_hit_rate": 0.79375,
+    "near_hit_rate": 0.80625
+  },
+  "token": {
+    "n": 875,
+    "n_dirty": 160,
+    "n_clean": 715,
+    "dirty_hits": 133,
+    "nonwhite_hits": 133,
+    "near_hits": 133,
+    "response": {
+      "tp": 136,
+      "fp": 80,
+      "fn": 24,
+      "support": 160,
+      "precision": 0.6296296296296297,
+      "recall": 0.85,
+      "f1": 0.723404255319149,
+      "tn": 635
+    },
+    "char": {
+      "tp": 22130,
+      "fp": 14665,
+      "fn": 9205,
+      "support": 31335,
+      "precision": 0.6014404130996059,
+      "recall": 0.7062390298388384,
+      "f1": 0.6496403933656245
+    },
+    "span_overlap": {
+      "gold": 232,
+      "predicted": 422,
+      "matched_gold": 183,
+      "matched_pred": 202,
+      "precision": 0.4786729857819905,
+      "recall": 0.7887931034482759
+    },
+    "span_near": {
+      "gold": 232,
+      "predicted": 422,
+      "matched_gold": 187,
+      "matched_pred": 210,
+      "precision": 0.4976303317535545,
+      "recall": 0.8060344827586207
+    },
+    "iou": 0.8281989899262239,
+    "dirty_iou": 0.5604632261590369,
+    "highlighted_fraction": 0.06310335779492394,
+    "false_positive_rate": 0.11188811188811189,
+    "dirty_hit_rate": 0.83125,
+    "nonwhite_hit_rate": 0.83125,
+    "near_hit_rate": 0.83125
+  },
+  "delta": {
+    "iou": -0.02720952562484813,
+    "dirty_iou": 0.013697906739112975,
+    "highlighted_fraction": -0.00551714912423619,
+    "false_positive_rate": 0.03636363636363636,
+    "response_precision": -0.0800477897252091,
+    "response_recall": 0.025000000000000022,
+    "response_f1": -0.03960152502767178,
+    "char_precision": 0.027162696414611442,
+    "char_recall": -0.027062390298388417,
+    "char_f1": 0.0055208088000506805,
+    "dirty_hit_rate": 0.03750000000000009,
+    "nonwhite_hit_rate": 0.03750000000000009,
+    "near_hit_rate": 0.025000000000000022,
+    "span_overlap_precision": -0.009422252313247559,
+    "span_overlap_recall": 0.004310344827586299,
+    "span_near_precision": -0.04760776348454071,
+    "span_near_recall": 0.0
+  },
+  "bootstrap": {
+    "unit": "source_id",
+    "sources": 150,
+    "repeats": 5000,
+    "seed": 13,
+    "delta_interval95": {
+      "iou": [
+        -0.04354496316324251,
+        -0.010039139643445799
+      ],
+      "dirty_iou": [
+        -0.031333521131912845,
+        0.05601589099680348
+      ],
+      "highlighted_fraction": [
+        -0.010344170035222122,
+        -0.0008907697644544632
+      ],
+      "false_positive_rate": [
+        0.01788047918518141,
+        0.05449777146659428
+      ],
+      "response_precision": [
+        -0.12305866837007226,
+        -0.034655651256185714
+      ],
+      "response_recall": [
+        -0.019736842105263164,
+        0.0714392643284857
+      ],
+      "response_f1": [
+        -0.07458275363971573,
+        -0.002701642659207219
+      ],
+      "char_precision": [
+        -0.007025020678635854,
+        0.06790798752492885
+      ],
+      "char_recall": [
+        -0.07525447369794808,
+        0.02732996370148696
+      ],
+      "char_f1": [
+        -0.03231233084645414,
+        0.046669677365109546
+      ],
+      "dirty_hit_rate": [
+        -0.0062893081761006275,
+        0.08552631578947367
+      ],
+      "nonwhite_hit_rate": [
+        -0.0062893081761006275,
+        0.08552631578947367
+      ],
+      "near_hit_rate": [
+        -0.020003355704698002,
+        0.0723804025792958
+      ],
+      "span_overlap_precision": [
+        -0.06140334395351638,
+        0.042244701921496895
+      ],
+      "span_overlap_recall": [
+        -0.04081864564007425,
+        0.05164319248826288
+      ],
+      "span_near_precision": [
+        -0.0995363168707904,
+        0.004712269287266723
+      ],
+      "span_near_recall": [
+        -0.04237488007675087,
+        0.045454545454545414
+      ]
+    }
+  },
+  "per_generator": {
+    "gpt-3.5-turbo-0613": {
+      "baseline": {
+        "n": 141,
+        "n_dirty": 5,
+        "n_clean": 136,
+        "dirty_hits": 4,
+        "nonwhite_hits": 4,
+        "near_hits": 4,
+        "response": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 1,
+          "support": 5,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "tn": 135
+        },
+        "char": {
+          "tp": 607,
+          "fp": 290,
+          "fn": 75,
+          "support": 682,
+          "precision": 0.6767001114827201,
+          "recall": 0.8900293255131965,
+          "f1": 0.7688410386320456
+        },
+        "span_overlap": {
+          "gold": 8,
+          "predicted": 9,
+          "matched_gold": 7,
+          "matched_pred": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.875
+        },
+        "span_near": {
+          "gold": 8,
+          "predicted": 9,
+          "matched_gold": 7,
+          "matched_pred": 8,
+          "precision": 0.8888888888888888,
+          "recall": 0.875
+        },
+        "iou": 0.9761079276572663,
+        "dirty_iou": 0.526243559934909,
+        "highlighted_fraction": 0.015288904039543208,
+        "false_positive_rate": 0.007352941176470588,
+        "dirty_hit_rate": 0.8,
+        "nonwhite_hit_rate": 0.8,
+        "near_hit_rate": 0.8
+      },
+      "token": {
+        "n": 141,
+        "n_dirty": 5,
+        "n_clean": 136,
+        "dirty_hits": 5,
+        "nonwhite_hits": 5,
+        "near_hits": 5,
+        "response": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0,
+          "support": 5,
+          "precision": 0.5555555555555556,
+          "recall": 1.0,
+          "f1": 0.7142857142857143,
+          "tn": 132
+        },
+        "char": {
+          "tp": 511,
+          "fp": 289,
+          "fn": 171,
+          "support": 682,
+          "precision": 0.63875,
+          "recall": 0.749266862170088,
+          "f1": 0.689608636977058
+        },
+        "span_overlap": {
+          "gold": 8,
+          "predicted": 15,
+          "matched_gold": 7,
+          "matched_pred": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.875
+        },
+        "span_near": {
+          "gold": 8,
+          "predicted": 15,
+          "matched_gold": 8,
+          "matched_pred": 11,
+          "precision": 0.7333333333333333,
+          "recall": 1.0
+        },
+        "iou": 0.9592514611738906,
+        "dirty_iou": 0.6508912051037166,
+        "highlighted_fraction": 0.013635588886995058,
+        "false_positive_rate": 0.029411764705882353,
+        "dirty_hit_rate": 1.0,
+        "nonwhite_hit_rate": 1.0,
+        "near_hit_rate": 1.0
+      }
+    },
+    "gpt-4-0613": {
+      "baseline": {
+        "n": 150,
+        "n_dirty": 1,
+        "n_clean": 149,
+        "dirty_hits": 0,
+        "nonwhite_hits": 0,
+        "near_hits": 0,
+        "response": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 148
+        },
+        "char": {
+          "tp": 0,
+          "fp": 97,
+          "fn": 99,
+          "support": 99,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "span_overlap": {
+          "gold": 1,
+          "predicted": 2,
+          "matched_gold": 0,
+          "matched_pred": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "span_near": {
+          "gold": 1,
+          "predicted": 2,
+          "matched_gold": 0,
+          "matched_pred": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "iou": 0.9866666666666667,
+        "dirty_iou": 0.0,
+        "highlighted_fraction": 0.001157628413213672,
+        "false_positive_rate": 0.006711409395973154,
+        "dirty_hit_rate": 0.0,
+        "nonwhite_hit_rate": 0.0,
+        "near_hit_rate": 0.0
+      },
+      "token": {
+        "n": 150,
+        "n_dirty": 1,
+        "n_clean": 149,
+        "dirty_hits": 0,
+        "nonwhite_hits": 0,
+        "near_hits": 0,
+        "response": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 144
+        },
+        "char": {
+          "tp": 0,
+          "fp": 224,
+          "fn": 99,
+          "support": 99,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "span_overlap": {
+          "gold": 1,
+          "predicted": 5,
+          "matched_gold": 0,
+          "matched_pred": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "span_near": {
+          "gold": 1,
+          "predicted": 5,
+          "matched_gold": 0,
+          "matched_pred": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "iou": 0.96,
+        "dirty_iou": 0.0,
+        "highlighted_fraction": 0.002673286232575902,
+        "false_positive_rate": 0.03355704697986577,
+        "dirty_hit_rate": 0.0,
+        "nonwhite_hit_rate": 0.0,
+        "near_hit_rate": 0.0
+      }
+    },
+    "llama-2-13b-chat": {
+      "baseline": {
+        "n": 150,
+        "n_dirty": 36,
+        "n_clean": 114,
+        "dirty_hits": 26,
+        "nonwhite_hits": 26,
+        "near_hits": 27,
+        "response": {
+          "tp": 27,
+          "fp": 14,
+          "fn": 9,
+          "support": 36,
+          "precision": 0.6585365853658537,
+          "recall": 0.75,
+          "f1": 0.7012987012987013,
+          "tn": 100
+        },
+        "char": {
+          "tp": 4092,
+          "fp": 5006,
+          "fn": 2945,
+          "support": 7037,
+          "precision": 0.4497691800395691,
+          "recall": 0.5814977973568282,
+          "f1": 0.507220328478463
+        },
+        "span_overlap": {
+          "gold": 53,
+          "predicted": 98,
+          "matched_gold": 37,
+          "matched_pred": 40,
+          "precision": 0.40816326530612246,
+          "recall": 0.6981132075471698
+        },
+        "span_near": {
+          "gold": 53,
+          "predicted": 98,
+          "matched_gold": 39,
+          "matched_pred": 47,
+          "precision": 0.47959183673469385,
+          "recall": 0.7358490566037735
+        },
+        "iou": 0.7774111772016361,
+        "dirty_iou": 0.46143546056237217,
+        "highlighted_fraction": 0.07798664506561748,
+        "false_positive_rate": 0.12280701754385964,
+        "dirty_hit_rate": 0.7222222222222222,
+        "nonwhite_hit_rate": 0.7222222222222222,
+        "near_hit_rate": 0.75
+      },
+      "token": {
+        "n": 150,
+        "n_dirty": 36,
+        "n_clean": 114,
+        "dirty_hits": 31,
+        "nonwhite_hits": 31,
+        "near_hits": 31,
+        "response": {
+          "tp": 31,
+          "fp": 21,
+          "fn": 5,
+          "support": 36,
+          "precision": 0.5961538461538461,
+          "recall": 0.8611111111111112,
+          "f1": 0.7045454545454546,
+          "tn": 93
+        },
+        "char": {
+          "tp": 4366,
+          "fp": 4472,
+          "fn": 2671,
+          "support": 7037,
+          "precision": 0.4940031681375877,
+          "recall": 0.6204348443939178,
+          "f1": 0.5500472440944882
+        },
+        "span_overlap": {
+          "gold": 53,
+          "predicted": 101,
+          "matched_gold": 42,
+          "matched_pred": 45,
+          "precision": 0.44554455445544555,
+          "recall": 0.7924528301886793
+        },
+        "span_near": {
+          "gold": 53,
+          "predicted": 101,
+          "matched_gold": 42,
+          "matched_pred": 48,
+          "precision": 0.4752475247524752,
+          "recall": 0.7924528301886793
+        },
+        "iou": 0.7554440905250307,
+        "dirty_iou": 0.5643503771876278,
+        "highlighted_fraction": 0.07575796538689022,
+        "false_positive_rate": 0.18421052631578946,
+        "dirty_hit_rate": 0.8611111111111112,
+        "nonwhite_hit_rate": 0.8611111111111112,
+        "near_hit_rate": 0.8611111111111112
+      }
+    },
+    "llama-2-70b-chat": {
+      "baseline": {
+        "n": 149,
+        "n_dirty": 35,
+        "n_clean": 114,
+        "dirty_hits": 24,
+        "nonwhite_hits": 24,
+        "near_hits": 24,
+        "response": {
+          "tp": 26,
+          "fp": 12,
+          "fn": 9,
+          "support": 35,
+          "precision": 0.6842105263157895,
+          "recall": 0.7428571428571429,
+          "f1": 0.7123287671232876,
+          "tn": 102
+        },
+        "char": {
+          "tp": 6218,
+          "fp": 3326,
+          "fn": 1782,
+          "support": 8000,
+          "precision": 0.6515088013411567,
+          "recall": 0.77725,
+          "f1": 0.7088463292293662
+        },
+        "span_overlap": {
+          "gold": 46,
+          "predicted": 86,
+          "matched_gold": 33,
+          "matched_pred": 41,
+          "precision": 0.47674418604651164,
+          "recall": 0.717391304347826
+        },
+        "span_near": {
+          "gold": 46,
+          "predicted": 86,
+          "matched_gold": 33,
+          "matched_pred": 46,
+          "precision": 0.5348837209302325,
+          "recall": 0.717391304347826
+        },
+        "iou": 0.8040624169041863,
+        "dirty_iou": 0.5087228605349644,
+        "highlighted_fraction": 0.09020793950850661,
+        "false_positive_rate": 0.10526315789473684,
+        "dirty_hit_rate": 0.6857142857142857,
+        "nonwhite_hit_rate": 0.6857142857142857,
+        "near_hit_rate": 0.6857142857142857
+      },
+      "token": {
+        "n": 149,
+        "n_dirty": 35,
+        "n_clean": 114,
+        "dirty_hits": 25,
+        "nonwhite_hits": 25,
+        "near_hits": 25,
+        "response": {
+          "tp": 26,
+          "fp": 19,
+          "fn": 9,
+          "support": 35,
+          "precision": 0.5777777777777777,
+          "recall": 0.7428571428571429,
+          "f1": 0.65,
+          "tn": 95
+        },
+        "char": {
+          "tp": 6102,
+          "fp": 3656,
+          "fn": 1898,
+          "support": 8000,
+          "precision": 0.6253330600532896,
+          "recall": 0.76275,
+          "f1": 0.6872395540038293
+        },
+        "span_overlap": {
+          "gold": 46,
+          "predicted": 95,
+          "matched_gold": 33,
+          "matched_pred": 35,
+          "precision": 0.3684210526315789,
+          "recall": 0.717391304347826
+        },
+        "span_near": {
+          "gold": 46,
+          "predicted": 95,
+          "matched_gold": 33,
+          "matched_pred": 36,
+          "precision": 0.37894736842105264,
+          "recall": 0.717391304347826
+        },
+        "iou": 0.7482413496377918,
+        "dirty_iou": 0.47108460274374153,
+        "highlighted_fraction": 0.09223062381852552,
+        "false_positive_rate": 0.16666666666666666,
+        "dirty_hit_rate": 0.7142857142857143,
+        "nonwhite_hit_rate": 0.7142857142857143,
+        "near_hit_rate": 0.7142857142857143
+      }
+    },
+    "llama-2-7b-chat": {
+      "baseline": {
+        "n": 149,
+        "n_dirty": 52,
+        "n_clean": 97,
+        "dirty_hits": 43,
+        "nonwhite_hits": 43,
+        "near_hits": 44,
+        "response": {
+          "tp": 45,
+          "fp": 16,
+          "fn": 7,
+          "support": 52,
+          "precision": 0.7377049180327869,
+          "recall": 0.8653846153846154,
+          "f1": 0.7964601769911505,
+          "tn": 81
+        },
+        "char": {
+          "tp": 7936,
+          "fp": 6324,
+          "fn": 2344,
+          "support": 10280,
+          "precision": 0.5565217391304348,
+          "recall": 0.7719844357976654,
+          "f1": 0.6467807660961695
+        },
+        "span_overlap": {
+          "gold": 84,
+          "predicted": 158,
+          "matched_gold": 67,
+          "matched_pred": 78,
+          "precision": 0.4936708860759494,
+          "recall": 0.7976190476190477
+        },
+        "span_near": {
+          "gold": 84,
+          "predicted": 158,
+          "matched_gold": 70,
+          "matched_pred": 87,
+          "precision": 0.5506329113924051,
+          "recall": 0.8333333333333334
+        },
+        "iou": 0.7342023169803992,
+        "dirty_iou": 0.5460797159630673,
+        "highlighted_fraction": 0.10043880346816737,
+        "false_positive_rate": 0.16494845360824742,
+        "dirty_hit_rate": 0.8269230769230769,
+        "nonwhite_hit_rate": 0.8269230769230769,
+        "near_hit_rate": 0.8461538461538461
+      },
+      "token": {
+        "n": 149,
+        "n_dirty": 52,
+        "n_clean": 97,
+        "dirty_hits": 44,
+        "nonwhite_hits": 44,
+        "near_hits": 44,
+        "response": {
+          "tp": 45,
+          "fp": 19,
+          "fn": 7,
+          "support": 52,
+          "precision": 0.703125,
+          "recall": 0.8653846153846154,
+          "f1": 0.7758620689655172,
+          "tn": 78
+        },
+        "char": {
+          "tp": 7547,
+          "fp": 4483,
+          "fn": 2733,
+          "support": 10280,
+          "precision": 0.6273482959268496,
+          "recall": 0.7341439688715953,
+          "f1": 0.6765575974899148
+        },
+        "span_overlap": {
+          "gold": 84,
+          "predicted": 141,
+          "matched_gold": 67,
+          "matched_pred": 79,
+          "precision": 0.5602836879432624,
+          "recall": 0.7976190476190477
+        },
+        "span_near": {
+          "gold": 84,
+          "predicted": 141,
+          "matched_gold": 69,
+          "matched_pred": 81,
+          "precision": 0.574468085106383,
+          "recall": 0.8214285714285714
+        },
+        "iou": 0.7144077019540186,
+        "dirty_iou": 0.5470528382913227,
+        "highlighted_fraction": 0.08473203406185509,
+        "false_positive_rate": 0.1958762886597938,
+        "dirty_hit_rate": 0.8461538461538461,
+        "nonwhite_hit_rate": 0.8461538461538461,
+        "near_hit_rate": 0.8461538461538461
+      }
+    },
+    "mistral-7B-instruct": {
+      "baseline": {
+        "n": 136,
+        "n_dirty": 31,
+        "n_clean": 105,
+        "dirty_hits": 30,
+        "nonwhite_hits": 30,
+        "near_hits": 30,
+        "response": {
+          "tp": 30,
+          "fp": 10,
+          "fn": 1,
+          "support": 31,
+          "precision": 0.75,
+          "recall": 0.967741935483871,
+          "f1": 0.8450704225352113,
+          "tn": 95
+        },
+        "char": {
+          "tp": 4125,
+          "fp": 1991,
+          "fn": 1112,
+          "support": 5237,
+          "precision": 0.6744604316546763,
+          "recall": 0.7876646935268283,
+          "f1": 0.7266801726415926
+        },
+        "span_overlap": {
+          "gold": 40,
+          "predicted": 67,
+          "matched_gold": 38,
+          "matched_pred": 40,
+          "precision": 0.5970149253731343,
+          "recall": 0.95
+        },
+        "span_near": {
+          "gold": 40,
+          "predicted": 67,
+          "matched_gold": 38,
+          "matched_pred": 41,
+          "precision": 0.6119402985074627,
+          "recall": 0.95
+        },
+        "iou": 0.8605743483710636,
+        "dirty_iou": 0.7109068186601497,
+        "highlighted_fraction": 0.08027194813035661,
+        "false_positive_rate": 0.09523809523809523,
+        "dirty_hit_rate": 0.967741935483871,
+        "nonwhite_hit_rate": 0.967741935483871,
+        "near_hit_rate": 0.967741935483871
+      },
+      "token": {
+        "n": 136,
+        "n_dirty": 31,
+        "n_clean": 105,
+        "dirty_hits": 28,
+        "nonwhite_hits": 28,
+        "near_hits": 28,
+        "response": {
+          "tp": 29,
+          "fp": 12,
+          "fn": 2,
+          "support": 31,
+          "precision": 0.7073170731707317,
+          "recall": 0.9354838709677419,
+          "f1": 0.8055555555555556,
+          "tn": 93
+        },
+        "char": {
+          "tp": 3604,
+          "fp": 1541,
+          "fn": 1633,
+          "support": 5237,
+          "precision": 0.7004859086491739,
+          "recall": 0.6881802558716823,
+          "f1": 0.6942785590445001
+        },
+        "span_overlap": {
+          "gold": 40,
+          "predicted": 65,
+          "matched_gold": 34,
+          "matched_pred": 33,
+          "precision": 0.5076923076923077,
+          "recall": 0.85
+        },
+        "span_near": {
+          "gold": 40,
+          "predicted": 65,
+          "matched_gold": 35,
+          "matched_pred": 34,
+          "precision": 0.5230769230769231,
+          "recall": 0.875
+        },
+        "iou": 0.8394730727499481,
+        "dirty_iou": 0.682849609483643,
+        "highlighted_fraction": 0.06752766074733237,
+        "false_positive_rate": 0.11428571428571428,
+        "dirty_hit_rate": 0.9032258064516129,
+        "nonwhite_hit_rate": 0.9032258064516129,
+        "near_hit_rate": 0.9032258064516129
+      }
+    }
+  },
+  "sha256": {
+    "test": "7c4ef27c1dd036332d531b884fba9b1cc476e4f151ceeb4edc10315b5f358e61",
+    "baseline": "428cc0786217b2861bd6a15a25267f549f1480c323577dc56f8a93d04dea1d57",
+    "token": "4a8dde1de0b0f96605df37ba754e5702c44d6456963256560ecfa0d6dbe186ef"
+  }
+}

@@ -51,7 +51,7 @@ TechQA covers technical support, CUAD focuses on contracts and TRIVIA+ covers re
 
 ## Quick start
 
-Use Python 3.10+ and a fresh output directory. Review the [split builder](build_splits.py), [test builder](materialize.py), [training manifest](splits.json) and [test manifest](manifest.json) before running.
+Use Python 3.10+ and a fresh output directory. Review the [split builder](build_splits.py), [test builder](../v1/materialize.py), [training manifest](splits.json) and [test manifest](../v1/manifest.json) before running.
 
 ```bash
 python -m pip install "pyarrow>=17" "huggingface_hub>=1"
@@ -117,7 +117,7 @@ python "$snapshot/score.py" --verify-v1 --gold ./shroom-data/test.jsonl \
   --predictions ./predictions.jsonl --out ./metrics.json
 ```
 
-`--verify-v1` checks the exact test file against the release. The [scorer](score.py) rejects missing, duplicate or extra IDs, invalid spans and predictions marked as truncated. Report overall scores and each source separately. All F1 scores pool counts before computing precision and recall.
+`--verify-v1` checks the exact test file against the release. The [scorer](../v1/score.py) rejects missing, duplicate or extra IDs, invalid spans and predictions marked as truncated. Report overall scores and each source separately. All F1 scores pool counts before computing precision and recall.
 
 | Metric | What counts |
 | --- | --- |
@@ -128,7 +128,7 @@ python "$snapshot/score.py" --verify-v1 --gold ./shroom-data/test.jsonl \
 
 ## Reference runs
 
-Both runs use Gemma 4 12B IT with a BiGRU localization head. The RAGTruth checkpoint was selected at epoch 4. Mixed continued from this checkpoint on RAGTruth QA, RAGognize, TechQA, CUAD and TRIVIA+ training examples. Step 1,009 was selected on development data. Both decoding thresholds (Gate and top-k) were fixed at 0.5. Numbers below are percentages. [Full counts and per-source results](reference_metrics.json) were recomputed from the saved predictions.
+Both runs use Gemma 4 12B IT with a BiGRU localization head. The RAGTruth checkpoint was selected at epoch 4. Mixed continued from this checkpoint on RAGTruth QA, RAGognize, TechQA, CUAD and TRIVIA+ training examples. Step 1,009 was selected on development data. Both decoding thresholds (Gate and top-k) were fixed at 0.5. Numbers below are percentages. [Full counts and per-source results](../v1/reference_metrics.json) were recomputed from the saved predictions.
 
 | Detector | Sentence F1 | Response F1 | Character F1 | Gate AUROC |
 | --- | ---: | ---: | ---: | ---: |
@@ -170,7 +170,7 @@ assert {name: len(split) for name, split in index.items()} == {
 - Answers sharing evidence are correlated. For paired confidence intervals resample whole groups within each source. TechQA contributes 918 of the 1,256 positive sentences, so also examine per-source scores.
 - Only 135 positive answers contain both clean and erroneous sentences. Sentence F1 alone cannot establish that a detector finds the precise wrong word or reasons about causality.
 - The test rows were held out for these reference runs. Mixed saw training data from the same tasks. The labels are public and the test has been inspected repeatedly. Use development data for tuning and a fresh held-out evaluation for stronger generalization claims.
-- Cite revision `v1.1.0` for the training splits and the unchanged v1 test. The row list, source revisions, normalization and scoring rules are frozen together. Changes to any of them require a new version. [SHA256SUMS](SHA256SUMS) covers the release files.
+- Cite revision `v1.1.0` for the training splits and the unchanged v1 test. The row list, source revisions, normalization and scoring rules are frozen together. Changes to any of them require a new version. [SHA256SUMS](https://huggingface.co/datasets/ruslann00/shroom-text-benchmark-v1/blob/v1.1.0/SHA256SUMS) covers the release files.
 
 ## Sources and terms
 

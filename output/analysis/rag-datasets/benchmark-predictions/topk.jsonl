@@ -1,0 +1,1469 @@
+{"id": "techqa:techqa_DEV_Q243:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 108}], "g": 0.5894725322723389}
+{"id": "techqa:techqa_DEV_Q280:gpt-3.5-turbo-0125", "labels": [], "g": 0.11277902126312256}
+{"id": "techqa:techqa_DEV_Q253:gpt-3.5-turbo-0125", "labels": [], "g": 0.024226896464824677}
+{"id": "techqa:techqa_DEV_Q231:gpt-3.5-turbo-0125", "labels": [], "g": 0.014907225035130978}
+{"id": "techqa:techqa_DEV_Q196:gpt-3.5-turbo-0125", "labels": [], "g": 0.0331842266023159}
+{"id": "techqa:techqa_DEV_Q062:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 169}], "g": 0.9887881875038147}
+{"id": "techqa:techqa_DEV_Q252:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 822}], "g": 0.9999536275863647}
+{"id": "techqa:techqa_DEV_Q199:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 608}, {"start": 611, "end": 895}], "g": 0.9802857637405396}
+{"id": "techqa:techqa_DEV_Q077:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 313}, {"start": 315, "end": 335}, {"start": 338, "end": 365}, {"start": 369, "end": 966}, {"start": 969, "end": 1164}], "g": 0.8324002027511597}
+{"id": "techqa:techqa_DEV_Q008:gpt-3.5-turbo-0125", "labels": [], "g": 0.031962860375642776}
+{"id": "techqa:techqa_DEV_Q215:gpt-3.5-turbo-0125", "labels": [], "g": 0.11165034025907516}
+{"id": "techqa:techqa_DEV_Q249:gpt-3.5-turbo-0125", "labels": [], "g": 0.3829507827758789}
+{"id": "techqa:techqa_DEV_Q250:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 422}, {"start": 439, "end": 491}, {"start": 500, "end": 512}, {"start": 515, "end": 542}, {"start": 544, "end": 599}], "g": 0.7646665573120117}
+{"id": "techqa:techqa_DEV_Q129:gpt-3.5-turbo-0125", "labels": [], "g": 0.05609920993447304}
+{"id": "techqa:techqa_DEV_Q294:gpt-3.5-turbo-0125", "labels": [], "g": 0.39215418696403503}
+{"id": "techqa:techqa_DEV_Q043:gpt-3.5-turbo-0125", "labels": [{"start": 460, "end": 495}, {"start": 500, "end": 643}, {"start": 645, "end": 686}, {"start": 688, "end": 843}, {"start": 846, "end": 998}], "g": 0.9208261370658875}
+{"id": "techqa:techqa_DEV_Q037:gpt-3.5-turbo-0125", "labels": [], "g": 0.3131375014781952}
+{"id": "techqa:techqa_DEV_Q139:gpt-3.5-turbo-0125", "labels": [], "g": 0.11713922768831253}
+{"id": "techqa:techqa_DEV_Q172:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 395}, {"start": 398, "end": 670}], "g": 0.9352975487709045}
+{"id": "techqa:techqa_DEV_Q137:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 4}, {"start": 12, "end": 772}, {"start": 775, "end": 1791}, {"start": 1794, "end": 1989}], "g": 0.8671911358833313}
+{"id": "techqa:techqa_DEV_Q085:gpt-3.5-turbo-0125", "labels": [], "g": 0.36470890045166016}
+{"id": "techqa:techqa_DEV_Q180:gpt-3.5-turbo-0125", "labels": [{"start": 2, "end": 313}], "g": 0.5964686870574951}
+{"id": "techqa:techqa_DEV_Q205:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 300}, {"start": 329, "end": 333}, {"start": 334, "end": 364}], "g": 0.7891039848327637}
+{"id": "techqa:techqa_DEV_Q305:gpt-3.5-turbo-0125", "labels": [], "g": 0.0996682345867157}
+{"id": "techqa:techqa_DEV_Q269:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 285}, {"start": 288, "end": 1083}, {"start": 1086, "end": 1296}], "g": 0.9687111973762512}
+{"id": "techqa:techqa_DEV_Q266:gpt-3.5-turbo-0125", "labels": [], "g": 0.02614617720246315}
+{"id": "techqa:techqa_DEV_Q188:gpt-3.5-turbo-0125", "labels": [], "g": 0.19771674275398254}
+{"id": "techqa:techqa_DEV_Q092:gpt-3.5-turbo-0125", "labels": [{"start": 674, "end": 710}, {"start": 806, "end": 829}, {"start": 831, "end": 842}, {"start": 846, "end": 862}, {"start": 868, "end": 872}, {"start": 887, "end": 979}, {"start": 1030, "end": 1087}], "g": 0.7820307016372681}
+{"id": "techqa:techqa_DEV_Q147:gpt-3.5-turbo-0125", "labels": [], "g": 0.2565287947654724}
+{"id": "techqa:techqa_DEV_Q143:gpt-3.5-turbo-0125", "labels": [], "g": 0.4794536828994751}
+{"id": "techqa:techqa_DEV_Q285:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 201}, {"start": 204, "end": 474}, {"start": 617, "end": 620}], "g": 0.7171148061752319}
+{"id": "techqa:techqa_DEV_Q237:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 883}], "g": 0.9035442471504211}
+{"id": "techqa:techqa_DEV_Q095:gpt-3.5-turbo-0125", "labels": [], "g": 0.5559349060058594}
+{"id": "techqa:techqa_DEV_Q044:gpt-3.5-turbo-0125", "labels": [], "g": 0.22807468473911285}
+{"id": "techqa:techqa_DEV_Q013:gpt-3.5-turbo-0125", "labels": [], "g": 0.30522167682647705}
+{"id": "techqa:techqa_DEV_Q014:gpt-3.5-turbo-0125", "labels": [], "g": 0.03354541212320328}
+{"id": "techqa:techqa_DEV_Q072:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 251}], "g": 0.6332468390464783}
+{"id": "techqa:techqa_DEV_Q036:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 276}, {"start": 279, "end": 829}], "g": 0.9578410387039185}
+{"id": "techqa:techqa_DEV_Q060:gpt-3.5-turbo-0125", "labels": [], "g": 0.07100376486778259}
+{"id": "techqa:techqa_DEV_Q051:gpt-3.5-turbo-0125", "labels": [], "g": 0.0278922226279974}
+{"id": "techqa:techqa_DEV_Q296:gpt-3.5-turbo-0125", "labels": [{"start": 9, "end": 36}, {"start": 46, "end": 58}, {"start": 63, "end": 66}, {"start": 70, "end": 256}, {"start": 619, "end": 725}, {"start": 729, "end": 812}, {"start": 815, "end": 935}], "g": 0.6927325129508972}
+{"id": "techqa:techqa_DEV_Q197:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 182}, {"start": 185, "end": 338}], "g": 0.955967903137207}
+{"id": "techqa:techqa_DEV_Q277:gpt-3.5-turbo-0125", "labels": [{"start": 146, "end": 223}], "g": 0.5332320928573608}
+{"id": "techqa:techqa_DEV_Q230:gpt-3.5-turbo-0125", "labels": [], "g": 0.09048530459403992}
+{"id": "techqa:techqa_DEV_Q061:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 384}, {"start": 449, "end": 452}, {"start": 457, "end": 504}, {"start": 518, "end": 530}, {"start": 532, "end": 641}], "g": 0.895264208316803}
+{"id": "techqa:techqa_DEV_Q058:gpt-3.5-turbo-0125", "labels": [], "g": 0.19668525457382202}
+{"id": "techqa:techqa_DEV_Q220:gpt-3.5-turbo-0125", "labels": [], "g": 0.048319052904844284}
+{"id": "techqa:techqa_DEV_Q081:gpt-3.5-turbo-0125", "labels": [], "g": 0.25234559178352356}
+{"id": "techqa:techqa_DEV_Q304:gpt-3.5-turbo-0125", "labels": [], "g": 0.0185270793735981}
+{"id": "techqa:techqa_DEV_Q174:gpt-3.5-turbo-0125", "labels": [], "g": 0.02071073092520237}
+{"id": "techqa:techqa_DEV_Q149:gpt-3.5-turbo-0125", "labels": [], "g": 0.20933212339878082}
+{"id": "techqa:techqa_DEV_Q221:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 209}, {"start": 967, "end": 981}], "g": 0.5604490637779236}
+{"id": "techqa:techqa_DEV_Q251:gpt-3.5-turbo-0125", "labels": [], "g": 0.4734858274459839}
+{"id": "techqa:techqa_DEV_Q022:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 395}, {"start": 398, "end": 528}], "g": 0.6922511458396912}
+{"id": "techqa:techqa_DEV_Q170:gpt-3.5-turbo-0125", "labels": [{"start": 382, "end": 753}], "g": 0.5003665089607239}
+{"id": "techqa:techqa_DEV_Q097:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 500}], "g": 0.9838017821311951}
+{"id": "techqa:techqa_DEV_Q146:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 782}, {"start": 785, "end": 925}], "g": 0.9825037121772766}
+{"id": "techqa:techqa_DEV_Q206:gpt-3.5-turbo-0125", "labels": [], "g": 0.15728077292442322}
+{"id": "techqa:techqa_DEV_Q292:gpt-3.5-turbo-0125", "labels": [], "g": 0.05500015616416931}
+{"id": "techqa:techqa_DEV_Q098:gpt-3.5-turbo-0125", "labels": [], "g": 0.15289132297039032}
+{"id": "techqa:techqa_DEV_Q039:gpt-3.5-turbo-0125", "labels": [{"start": 702, "end": 835}, {"start": 838, "end": 912}], "g": 0.4426126778125763}
+{"id": "techqa:techqa_DEV_Q029:gpt-3.5-turbo-0125", "labels": [], "g": 0.2185543179512024}
+{"id": "techqa:techqa_DEV_Q032:gpt-3.5-turbo-0125", "labels": [], "g": 0.019655149430036545}
+{"id": "techqa:techqa_DEV_Q246:gpt-3.5-turbo-0125", "labels": [], "g": 0.038075041025877}
+{"id": "techqa:techqa_DEV_Q065:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 186}, {"start": 188, "end": 355}, {"start": 357, "end": 426}, {"start": 428, "end": 495}, {"start": 497, "end": 954}], "g": 0.9790153503417969}
+{"id": "techqa:techqa_DEV_Q015:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 448}], "g": 0.9559115767478943}
+{"id": "techqa:techqa_DEV_Q126:gpt-3.5-turbo-0125", "labels": [], "g": 0.1583126187324524}
+{"id": "techqa:techqa_DEV_Q182:gpt-3.5-turbo-0125", "labels": [], "g": 0.03247109055519104}
+{"id": "techqa:techqa_DEV_Q099:gpt-3.5-turbo-0125", "labels": [], "g": 0.4149671792984009}
+{"id": "techqa:techqa_DEV_Q084:gpt-3.5-turbo-0125", "labels": [{"start": 51, "end": 368}], "g": 0.8518677949905396}
+{"id": "techqa:techqa_DEV_Q101:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 585}], "g": 0.9246761798858643}
+{"id": "techqa:techqa_DEV_Q016:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 709}, {"start": 712, "end": 957}], "g": 0.899418830871582}
+{"id": "techqa:techqa_DEV_Q056:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 998}], "g": 0.9418627023696899}
+{"id": "techqa:techqa_DEV_Q069:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 548}], "g": 0.9296366572380066}
+{"id": "techqa:techqa_DEV_Q163:gpt-3.5-turbo-0125", "labels": [{"start": 3, "end": 91}, {"start": 94, "end": 315}, {"start": 318, "end": 451}, {"start": 662, "end": 720}, {"start": 723, "end": 868}, {"start": 871, "end": 1005}, {"start": 1008, "end": 1158}], "g": 0.8930519223213196}
+{"id": "techqa:techqa_DEV_Q033:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 111}, {"start": 113, "end": 191}, {"start": 195, "end": 533}], "g": 0.8970856070518494}
+{"id": "techqa:techqa_DEV_Q007:gpt-3.5-turbo-0125", "labels": [{"start": 149, "end": 204}], "g": 0.6343765258789062}
+{"id": "techqa:techqa_DEV_Q119:gpt-3.5-turbo-0125", "labels": [], "g": 0.029971899464726448}
+{"id": "techqa:techqa_DEV_Q020:gpt-3.5-turbo-0125", "labels": [{"start": 191, "end": 306}, {"start": 310, "end": 1046}, {"start": 1049, "end": 1203}], "g": 0.9387063980102539}
+{"id": "techqa:techqa_DEV_Q181:gpt-3.5-turbo-0125", "labels": [{"start": 410, "end": 1070}], "g": 0.6226403713226318}
+{"id": "techqa:techqa_DEV_Q283:gpt-3.5-turbo-0125", "labels": [], "g": 0.4212701618671417}
+{"id": "techqa:techqa_DEV_Q288:gpt-3.5-turbo-0125", "labels": [], "g": 0.07622142136096954}
+{"id": "techqa:techqa_DEV_Q236:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 389}], "g": 0.9202119708061218}
+{"id": "techqa:techqa_DEV_Q063:gpt-3.5-turbo-0125", "labels": [], "g": 0.5284526944160461}
+{"id": "techqa:techqa_DEV_Q134:gpt-3.5-turbo-0125", "labels": [], "g": 0.10010043531656265}
+{"id": "techqa:techqa_DEV_Q049:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 283}, {"start": 286, "end": 707}, {"start": 710, "end": 929}], "g": 0.9972736239433289}
+{"id": "techqa:techqa_DEV_Q066:gpt-3.5-turbo-0125", "labels": [], "g": 0.03481616452336311}
+{"id": "techqa:techqa_DEV_Q001:gpt-3.5-turbo-0125", "labels": [], "g": 0.479131817817688}
+{"id": "techqa:techqa_DEV_Q073:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 356}, {"start": 359, "end": 416}], "g": 0.5814751386642456}
+{"id": "techqa:techqa_DEV_Q019:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 225}, {"start": 227, "end": 296}, {"start": 298, "end": 327}, {"start": 330, "end": 341}, {"start": 344, "end": 457}], "g": 0.5495086908340454}
+{"id": "techqa:techqa_DEV_Q184:gpt-3.5-turbo-0125", "labels": [], "g": 0.05763259157538414}
+{"id": "techqa:techqa_DEV_Q275:gpt-3.5-turbo-0125", "labels": [], "g": 0.06950365006923676}
+{"id": "techqa:techqa_DEV_Q105:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 631}], "g": 0.9446259140968323}
+{"id": "techqa:techqa_DEV_Q067:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 716}], "g": 0.9663249850273132}
+{"id": "techqa:techqa_DEV_Q017:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 914}], "g": 0.9997401833534241}
+{"id": "techqa:techqa_DEV_Q303:gpt-3.5-turbo-0125", "labels": [], "g": 0.2697838544845581}
+{"id": "techqa:techqa_DEV_Q241:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 966}], "g": 0.999723494052887}
+{"id": "techqa:techqa_DEV_Q154:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 293}], "g": 0.9162387251853943}
+{"id": "techqa:techqa_DEV_Q239:gpt-3.5-turbo-0125", "labels": [], "g": 0.45599183440208435}
+{"id": "techqa:techqa_DEV_Q021:gpt-3.5-turbo-0125", "labels": [], "g": 0.09405364841222763}
+{"id": "techqa:techqa_DEV_Q112:gpt-3.5-turbo-0125", "labels": [], "g": 0.3693978488445282}
+{"id": "techqa:techqa_DEV_Q141:gpt-3.5-turbo-0125", "labels": [{"start": 2, "end": 181}, {"start": 214, "end": 224}, {"start": 231, "end": 234}, {"start": 253, "end": 257}, {"start": 869, "end": 876}, {"start": 909, "end": 913}, {"start": 963, "end": 966}, {"start": 1009, "end": 1039}, {"start": 1043, "end": 1618}], "g": 0.7776326537132263}
+{"id": "techqa:techqa_DEV_Q284:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 396}], "g": 0.7564724087715149}
+{"id": "techqa:techqa_DEV_Q308:gpt-3.5-turbo-0125", "labels": [{"start": 16, "end": 20}, {"start": 23, "end": 29}, {"start": 32, "end": 104}, {"start": 126, "end": 135}, {"start": 144, "end": 158}, {"start": 166, "end": 298}, {"start": 304, "end": 352}, {"start": 353, "end": 397}, {"start": 398, "end": 412}, {"start": 576, "end": 611}, {"start": 615, "end": 633}, {"start": 635, "end": 1123}], "g": 0.6005221605300903}
+{"id": "techqa:techqa_DEV_Q242:gpt-3.5-turbo-0125", "labels": [], "g": 0.07622568309307098}
+{"id": "techqa:techqa_DEV_Q179:gpt-3.5-turbo-0125", "labels": [], "g": 0.03782415762543678}
+{"id": "techqa:techqa_DEV_Q261:gpt-3.5-turbo-0125", "labels": [], "g": 0.08478554338216782}
+{"id": "techqa:techqa_DEV_Q209:gpt-3.5-turbo-0125", "labels": [], "g": 0.2269071787595749}
+{"id": "techqa:techqa_DEV_Q217:gpt-3.5-turbo-0125", "labels": [{"start": 386, "end": 390}, {"start": 392, "end": 508}, {"start": 512, "end": 654}, {"start": 657, "end": 852}, {"start": 855, "end": 1166}], "g": 0.6862046718597412}
+{"id": "techqa:techqa_DEV_Q300:gpt-3.5-turbo-0125", "labels": [], "g": 0.5205127596855164}
+{"id": "techqa:techqa_DEV_Q052:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 794}, {"start": 797, "end": 1528}, {"start": 1531, "end": 1743}], "g": 0.9481862187385559}
+{"id": "techqa:techqa_DEV_Q030:gpt-3.5-turbo-0125", "labels": [], "g": 0.02552320808172226}
+{"id": "techqa:techqa_DEV_Q018:gpt-3.5-turbo-0125", "labels": [], "g": 0.2395016849040985}
+{"id": "techqa:techqa_DEV_Q042:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 273}, {"start": 277, "end": 786}], "g": 0.6826146841049194}
+{"id": "techqa:techqa_DEV_Q158:gpt-3.5-turbo-0125", "labels": [], "g": 0.09924867004156113}
+{"id": "techqa:techqa_DEV_Q278:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 278}], "g": 0.8091229200363159}
+{"id": "techqa:techqa_DEV_Q307:gpt-3.5-turbo-0125", "labels": [], "g": 0.02038324996829033}
+{"id": "techqa:techqa_DEV_Q195:gpt-3.5-turbo-0125", "labels": [{"start": 2, "end": 110}, {"start": 113, "end": 354}, {"start": 358, "end": 361}, {"start": 375, "end": 403}, {"start": 425, "end": 432}, {"start": 433, "end": 436}, {"start": 846, "end": 860}, {"start": 881, "end": 892}, {"start": 894, "end": 970}, {"start": 973, "end": 1102}], "g": 0.6451737880706787}
+{"id": "techqa:techqa_DEV_Q186:gpt-3.5-turbo-0125", "labels": [{"start": 174, "end": 358}, {"start": 364, "end": 449}, {"start": 452, "end": 473}, {"start": 474, "end": 565}, {"start": 570, "end": 573}, {"start": 576, "end": 631}, {"start": 642, "end": 748}, {"start": 750, "end": 895}], "g": 0.7764548063278198}
+{"id": "techqa:techqa_DEV_Q166:gpt-3.5-turbo-0125", "labels": [], "g": 0.030456935986876488}
+{"id": "techqa:techqa_DEV_Q161:gpt-3.5-turbo-0125", "labels": [], "g": 0.06187693774700165}
+{"id": "techqa:techqa_DEV_Q035:gpt-3.5-turbo-0125", "labels": [], "g": 0.050787437707185745}
+{"id": "techqa:techqa_DEV_Q282:gpt-3.5-turbo-0125", "labels": [], "g": 0.07476400583982468}
+{"id": "techqa:techqa_DEV_Q150:gpt-3.5-turbo-0125", "labels": [], "g": 0.4967518150806427}
+{"id": "techqa:techqa_DEV_Q136:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1022}], "g": 0.9154407382011414}
+{"id": "techqa:techqa_DEV_Q162:gpt-3.5-turbo-0125", "labels": [], "g": 0.07528194040060043}
+{"id": "techqa:techqa_DEV_Q290:gpt-3.5-turbo-0125", "labels": [], "g": 0.015367706306278706}
+{"id": "techqa:techqa_DEV_Q096:gpt-3.5-turbo-0125", "labels": [{"start": 270, "end": 273}, {"start": 306, "end": 506}, {"start": 509, "end": 775}, {"start": 778, "end": 782}, {"start": 792, "end": 796}, {"start": 799, "end": 861}, {"start": 863, "end": 901}, {"start": 909, "end": 918}], "g": 0.8697933554649353}
+{"id": "techqa:techqa_DEV_Q297:gpt-3.5-turbo-0125", "labels": [], "g": 0.01665974222123623}
+{"id": "techqa:techqa_DEV_Q106:gpt-3.5-turbo-0125", "labels": [], "g": 0.05186743289232254}
+{"id": "techqa:techqa_DEV_Q111:gpt-3.5-turbo-0125", "labels": [], "g": 0.504848837852478}
+{"id": "techqa:techqa_DEV_Q135:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 140}, {"start": 142, "end": 216}, {"start": 219, "end": 946}], "g": 0.9878847002983093}
+{"id": "techqa:techqa_DEV_Q267:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 109}, {"start": 112, "end": 184}, {"start": 185, "end": 206}, {"start": 208, "end": 251}], "g": 0.8640201091766357}
+{"id": "techqa:techqa_DEV_Q012:gpt-3.5-turbo-0125", "labels": [], "g": 0.15204444527626038}
+{"id": "techqa:techqa_DEV_Q100:gpt-3.5-turbo-0125", "labels": [], "g": 0.10693266987800598}
+{"id": "techqa:techqa_DEV_Q271:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1134}], "g": 0.8536911010742188}
+{"id": "techqa:techqa_DEV_Q238:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1085}, {"start": 1088, "end": 1263}], "g": 0.8727465867996216}
+{"id": "techqa:techqa_DEV_Q218:gpt-3.5-turbo-0125", "labels": [], "g": 0.02417738549411297}
+{"id": "techqa:techqa_DEV_Q256:gpt-3.5-turbo-0125", "labels": [], "g": 0.3631249666213989}
+{"id": "techqa:techqa_DEV_Q103:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1431}, {"start": 1434, "end": 1605}], "g": 0.9818442463874817}
+{"id": "techqa:techqa_DEV_Q248:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 301}, {"start": 304, "end": 1018}, {"start": 1021, "end": 1165}], "g": 0.9728984832763672}
+{"id": "techqa:techqa_DEV_Q074:gpt-3.5-turbo-0125", "labels": [{"start": 8, "end": 12}, {"start": 178, "end": 182}, {"start": 184, "end": 187}, {"start": 190, "end": 219}, {"start": 222, "end": 355}], "g": 0.4945520758628845}
+{"id": "techqa:techqa_DEV_Q270:gpt-3.5-turbo-0125", "labels": [], "g": 0.36699727177619934}
+{"id": "techqa:techqa_DEV_Q104:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 262}, {"start": 265, "end": 972}], "g": 0.957798182964325}
+{"id": "techqa:techqa_DEV_Q194:gpt-3.5-turbo-0125", "labels": [], "g": 0.23444871604442596}
+{"id": "techqa:techqa_DEV_Q124:gpt-3.5-turbo-0125", "labels": [], "g": 0.1726347655057907}
+{"id": "techqa:techqa_DEV_Q153:gpt-3.5-turbo-0125", "labels": [], "g": 0.048827849328517914}
+{"id": "techqa:techqa_DEV_Q173:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 226}, {"start": 228, "end": 395}, {"start": 398, "end": 821}], "g": 0.9208618998527527}
+{"id": "techqa:techqa_DEV_Q171:gpt-3.5-turbo-0125", "labels": [], "g": 0.1125636175274849}
+{"id": "techqa:techqa_DEV_Q168:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1512}, {"start": 1515, "end": 1561}, {"start": 1564, "end": 1833}, {"start": 1836, "end": 2145}], "g": 0.8716378808021545}
+{"id": "techqa:techqa_DEV_Q059:gpt-3.5-turbo-0125", "labels": [], "g": 0.0973803773522377}
+{"id": "techqa:techqa_DEV_Q210:gpt-3.5-turbo-0125", "labels": [], "g": 0.07682108879089355}
+{"id": "techqa:techqa_DEV_Q115:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 263}, {"start": 266, "end": 506}], "g": 0.7542042136192322}
+{"id": "techqa:techqa_DEV_Q157:gpt-3.5-turbo-0125", "labels": [{"start": 0, "end": 1340}], "g": 0.9595725536346436}
+{"id": "techqa:techqa_DEV_Q093:gpt-3.5-turbo-0125", "labels": [], "g": 0.05304112657904625}
+{"id": "techqa:techqa_DEV_Q259:gpt-3.5-turbo-0125", "labels": [], "g": 0.043825168162584305}
+{"id": "techqa:techqa_DEV_Q047:gpt-3.5-turbo-0125", "labels": [{"start": 544, "end": 565}, {"start": 568, "end": 820}, {"start": 823, "end": 1104}], "g": 0.5310583710670471}
+{"id": "techqa:techqa_DEV_Q243:claude-3-haiku-20240307", "labels": [], "g": 0.5457378029823303}
+{"id": "techqa:techqa_DEV_Q280:claude-3-haiku-20240307", "labels": [], "g": 0.5907010436058044}
+{"id": "techqa:techqa_DEV_Q253:claude-3-haiku-20240307", "labels": [], "g": 0.04834408685564995}
+{"id": "techqa:techqa_DEV_Q231:claude-3-haiku-20240307", "labels": [], "g": 0.024829238653182983}
+{"id": "techqa:techqa_DEV_Q196:claude-3-haiku-20240307", "labels": [{"start": 1397, "end": 1569}], "g": 0.5070219039916992}
+{"id": "techqa:techqa_DEV_Q062:claude-3-haiku-20240307", "labels": [{"start": 411, "end": 554}], "g": 0.3950921595096588}
+{"id": "techqa:techqa_DEV_Q252:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 2345}], "g": 0.9989867806434631}
+{"id": "techqa:techqa_DEV_Q199:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 1205}, {"start": 1209, "end": 2388}, {"start": 2391, "end": 2580}], "g": 0.994161069393158}
+{"id": "techqa:techqa_DEV_Q077:claude-3-haiku-20240307", "labels": [{"start": 327, "end": 457}, {"start": 460, "end": 534}, {"start": 536, "end": 1228}, {"start": 1348, "end": 1404}, {"start": 1407, "end": 1422}, {"start": 1428, "end": 1483}], "g": 0.8556767106056213}
+{"id": "techqa:techqa_DEV_Q008:claude-3-haiku-20240307", "labels": [], "g": 0.042546145617961884}
+{"id": "techqa:techqa_DEV_Q215:claude-3-haiku-20240307", "labels": [], "g": 0.08953717350959778}
+{"id": "techqa:techqa_DEV_Q249:claude-3-haiku-20240307", "labels": [], "g": 0.022721389308571815}
+{"id": "techqa:techqa_DEV_Q250:claude-3-haiku-20240307", "labels": [], "g": 0.28716814517974854}
+{"id": "techqa:techqa_DEV_Q129:claude-3-haiku-20240307", "labels": [], "g": 0.04287183657288551}
+{"id": "techqa:techqa_DEV_Q294:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 130}, {"start": 133, "end": 155}, {"start": 158, "end": 255}, {"start": 261, "end": 276}, {"start": 325, "end": 328}, {"start": 331, "end": 375}, {"start": 380, "end": 594}, {"start": 596, "end": 651}, {"start": 655, "end": 1102}, {"start": 1105, "end": 1584}], "g": 0.7974368929862976}
+{"id": "techqa:techqa_DEV_Q043:claude-3-haiku-20240307", "labels": [], "g": 0.06406468898057938}
+{"id": "techqa:techqa_DEV_Q037:claude-3-haiku-20240307", "labels": [], "g": 0.0952763631939888}
+{"id": "techqa:techqa_DEV_Q139:claude-3-haiku-20240307", "labels": [], "g": 0.0317300446331501}
+{"id": "techqa:techqa_DEV_Q172:claude-3-haiku-20240307", "labels": [], "g": 0.05977858975529671}
+{"id": "techqa:techqa_DEV_Q137:claude-3-haiku-20240307", "labels": [{"start": 154, "end": 189}, {"start": 196, "end": 283}, {"start": 290, "end": 781}, {"start": 784, "end": 879}, {"start": 881, "end": 2427}, {"start": 2430, "end": 2646}], "g": 0.9080542325973511}
+{"id": "techqa:techqa_DEV_Q085:claude-3-haiku-20240307", "labels": [], "g": 0.4761652946472168}
+{"id": "techqa:techqa_DEV_Q180:claude-3-haiku-20240307", "labels": [], "g": 0.3134535849094391}
+{"id": "techqa:techqa_DEV_Q205:claude-3-haiku-20240307", "labels": [{"start": 719, "end": 1640}, {"start": 1644, "end": 1650}, {"start": 1651, "end": 1769}, {"start": 1771, "end": 1776}, {"start": 1784, "end": 1792}, {"start": 1800, "end": 1822}, {"start": 1826, "end": 1829}, {"start": 1835, "end": 1848}, {"start": 1939, "end": 1947}, {"start": 1957, "end": 1997}], "g": 0.9241648316383362}
+{"id": "techqa:techqa_DEV_Q305:claude-3-haiku-20240307", "labels": [{"start": 685, "end": 861}, {"start": 1023, "end": 1027}, {"start": 1059, "end": 1081}, {"start": 1098, "end": 1891}, {"start": 1895, "end": 2032}], "g": 0.9312900304794312}
+{"id": "techqa:techqa_DEV_Q269:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 2033}, {"start": 2036, "end": 2212}], "g": 0.9919837117195129}
+{"id": "techqa:techqa_DEV_Q266:claude-3-haiku-20240307", "labels": [], "g": 0.07782728970050812}
+{"id": "techqa:techqa_DEV_Q188:claude-3-haiku-20240307", "labels": [], "g": 0.4138372242450714}
+{"id": "techqa:techqa_DEV_Q092:claude-3-haiku-20240307", "labels": [], "g": 0.2392929047346115}
+{"id": "techqa:techqa_DEV_Q147:claude-3-haiku-20240307", "labels": [], "g": 0.28028348088264465}
+{"id": "techqa:techqa_DEV_Q143:claude-3-haiku-20240307", "labels": [], "g": 0.22630572319030762}
+{"id": "techqa:techqa_DEV_Q285:claude-3-haiku-20240307", "labels": [{"start": 1078, "end": 1483}], "g": 0.46448424458503723}
+{"id": "techqa:techqa_DEV_Q237:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 622}, {"start": 626, "end": 903}, {"start": 907, "end": 1069}, {"start": 1072, "end": 2123}], "g": 0.9495155215263367}
+{"id": "techqa:techqa_DEV_Q095:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 109}, {"start": 115, "end": 129}, {"start": 160, "end": 168}, {"start": 172, "end": 179}, {"start": 188, "end": 191}, {"start": 192, "end": 198}, {"start": 326, "end": 1251}], "g": 0.8553766012191772}
+{"id": "techqa:techqa_DEV_Q044:claude-3-haiku-20240307", "labels": [], "g": 0.029322808608412743}
+{"id": "techqa:techqa_DEV_Q013:claude-3-haiku-20240307", "labels": [], "g": 0.04181554913520813}
+{"id": "techqa:techqa_DEV_Q014:claude-3-haiku-20240307", "labels": [], "g": 0.48936107754707336}
+{"id": "techqa:techqa_DEV_Q072:claude-3-haiku-20240307", "labels": [], "g": 0.2724241316318512}
+{"id": "techqa:techqa_DEV_Q036:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 202}, {"start": 205, "end": 2213}], "g": 0.965187668800354}
+{"id": "techqa:techqa_DEV_Q060:claude-3-haiku-20240307", "labels": [{"start": 314, "end": 401}, {"start": 570, "end": 696}, {"start": 753, "end": 808}, {"start": 811, "end": 891}, {"start": 1271, "end": 1302}, {"start": 1306, "end": 1379}, {"start": 1383, "end": 1444}], "g": 0.7874249219894409}
+{"id": "techqa:techqa_DEV_Q051:claude-3-haiku-20240307", "labels": [], "g": 0.047560885548591614}
+{"id": "techqa:techqa_DEV_Q296:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 290}, {"start": 296, "end": 482}, {"start": 486, "end": 682}, {"start": 685, "end": 692}, {"start": 701, "end": 711}, {"start": 724, "end": 734}, {"start": 747, "end": 833}, {"start": 1397, "end": 1585}], "g": 0.8581089377403259}
+{"id": "techqa:techqa_DEV_Q197:claude-3-haiku-20240307", "labels": [], "g": 0.07128812372684479}
+{"id": "techqa:techqa_DEV_Q277:claude-3-haiku-20240307", "labels": [], "g": 0.36117473244667053}
+{"id": "techqa:techqa_DEV_Q230:claude-3-haiku-20240307", "labels": [{"start": 1304, "end": 1422}, {"start": 1429, "end": 1544}], "g": 0.6038455963134766}
+{"id": "techqa:techqa_DEV_Q061:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 166}, {"start": 170, "end": 312}, {"start": 324, "end": 405}, {"start": 412, "end": 533}, {"start": 540, "end": 673}, {"start": 676, "end": 953}, {"start": 957, "end": 1131}, {"start": 1134, "end": 1236}, {"start": 1238, "end": 1317}, {"start": 1320, "end": 1572}], "g": 0.8891413807868958}
+{"id": "techqa:techqa_DEV_Q058:claude-3-haiku-20240307", "labels": [{"start": 362, "end": 542}], "g": 0.7577772736549377}
+{"id": "techqa:techqa_DEV_Q220:claude-3-haiku-20240307", "labels": [], "g": 0.05494698882102966}
+{"id": "techqa:techqa_DEV_Q081:claude-3-haiku-20240307", "labels": [], "g": 0.37291228771209717}
+{"id": "techqa:techqa_DEV_Q304:claude-3-haiku-20240307", "labels": [], "g": 0.02422385849058628}
+{"id": "techqa:techqa_DEV_Q174:claude-3-haiku-20240307", "labels": [], "g": 0.06801878660917282}
+{"id": "techqa:techqa_DEV_Q149:claude-3-haiku-20240307", "labels": [{"start": 2, "end": 143}, {"start": 144, "end": 232}, {"start": 412, "end": 521}, {"start": 524, "end": 581}], "g": 0.5134008526802063}
+{"id": "techqa:techqa_DEV_Q221:claude-3-haiku-20240307", "labels": [{"start": 477, "end": 578}, {"start": 728, "end": 736}, {"start": 754, "end": 775}, {"start": 786, "end": 790}, {"start": 829, "end": 838}, {"start": 1348, "end": 1415}, {"start": 1418, "end": 1557}], "g": 0.8933741450309753}
+{"id": "techqa:techqa_DEV_Q251:claude-3-haiku-20240307", "labels": [{"start": 2, "end": 319}, {"start": 322, "end": 325}, {"start": 335, "end": 357}, {"start": 370, "end": 389}, {"start": 393, "end": 404}, {"start": 411, "end": 428}, {"start": 431, "end": 529}, {"start": 532, "end": 1355}, {"start": 1359, "end": 1506}, {"start": 1512, "end": 1520}, {"start": 1524, "end": 1528}, {"start": 1536, "end": 1539}], "g": 0.8097562789916992}
+{"id": "techqa:techqa_DEV_Q022:claude-3-haiku-20240307", "labels": [], "g": 0.5345327258110046}
+{"id": "techqa:techqa_DEV_Q170:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 183}, {"start": 187, "end": 221}, {"start": 228, "end": 238}, {"start": 264, "end": 268}, {"start": 269, "end": 289}, {"start": 306, "end": 318}, {"start": 348, "end": 353}, {"start": 358, "end": 380}, {"start": 384, "end": 432}, {"start": 434, "end": 782}, {"start": 786, "end": 917}, {"start": 919, "end": 1486}, {"start": 1489, "end": 1616}], "g": 0.8426461219787598}
+{"id": "techqa:techqa_DEV_Q097:claude-3-haiku-20240307", "labels": [], "g": 0.11413152515888214}
+{"id": "techqa:techqa_DEV_Q146:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 191}, {"start": 194, "end": 794}, {"start": 802, "end": 1162}, {"start": 1170, "end": 1456}, {"start": 1463, "end": 1595}, {"start": 1603, "end": 2267}], "g": 0.9734027981758118}
+{"id": "techqa:techqa_DEV_Q206:claude-3-haiku-20240307", "labels": [], "g": 0.601394534111023}
+{"id": "techqa:techqa_DEV_Q292:claude-3-haiku-20240307", "labels": [], "g": 0.05801326036453247}
+{"id": "techqa:techqa_DEV_Q098:claude-3-haiku-20240307", "labels": [], "g": 0.053512874990701675}
+{"id": "techqa:techqa_DEV_Q039:claude-3-haiku-20240307", "labels": [], "g": 0.510627031326294}
+{"id": "techqa:techqa_DEV_Q029:claude-3-haiku-20240307", "labels": [{"start": 579, "end": 983}, {"start": 986, "end": 1555}, {"start": 1558, "end": 2017}, {"start": 2156, "end": 2159}, {"start": 2164, "end": 2274}], "g": 0.9706944823265076}
+{"id": "techqa:techqa_DEV_Q032:claude-3-haiku-20240307", "labels": [], "g": 0.05526960641145706}
+{"id": "techqa:techqa_DEV_Q246:claude-3-haiku-20240307", "labels": [], "g": 0.10088303685188293}
+{"id": "techqa:techqa_DEV_Q065:claude-3-haiku-20240307", "labels": [], "g": 0.05713566020131111}
+{"id": "techqa:techqa_DEV_Q015:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 199}, {"start": 202, "end": 351}, {"start": 356, "end": 646}, {"start": 649, "end": 1004}], "g": 0.9435386657714844}
+{"id": "techqa:techqa_DEV_Q126:claude-3-haiku-20240307", "labels": [{"start": 53, "end": 92}, {"start": 93, "end": 102}, {"start": 112, "end": 115}, {"start": 118, "end": 165}, {"start": 168, "end": 369}, {"start": 372, "end": 681}, {"start": 689, "end": 703}, {"start": 717, "end": 723}, {"start": 737, "end": 741}, {"start": 744, "end": 748}, {"start": 771, "end": 774}, {"start": 785, "end": 843}, {"start": 1238, "end": 1249}, {"start": 1262, "end": 1285}, {"start": 1288, "end": 1309}, {"start": 1322, "end": 1377}, {"start": 1382, "end": 1435}, {"start": 1438, "end": 1454}, {"start": 1540, "end": 1550}, {"start": 1552, "end": 1677}, {"start": 1708, "end": 1711}, {"start": 1736, "end": 1785}, {"start": 1787, "end": 1893}], "g": 0.7166654467582703}
+{"id": "techqa:techqa_DEV_Q182:claude-3-haiku-20240307", "labels": [], "g": 0.06662020832300186}
+{"id": "techqa:techqa_DEV_Q099:claude-3-haiku-20240307", "labels": [], "g": 0.22527454793453217}
+{"id": "techqa:techqa_DEV_Q084:claude-3-haiku-20240307", "labels": [], "g": 0.5643919110298157}
+{"id": "techqa:techqa_DEV_Q101:claude-3-haiku-20240307", "labels": [], "g": 0.04055529087781906}
+{"id": "techqa:techqa_DEV_Q016:claude-3-haiku-20240307", "labels": [{"start": 421, "end": 1227}, {"start": 1249, "end": 1271}, {"start": 1285, "end": 1320}, {"start": 1352, "end": 1367}, {"start": 1380, "end": 1476}, {"start": 1485, "end": 1793}, {"start": 1800, "end": 1901}], "g": 0.7592277526855469}
+{"id": "techqa:techqa_DEV_Q056:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 140}, {"start": 143, "end": 1780}, {"start": 1783, "end": 2133}], "g": 0.9647488594055176}
+{"id": "techqa:techqa_DEV_Q069:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 2062}], "g": 0.9883527159690857}
+{"id": "techqa:techqa_DEV_Q163:claude-3-haiku-20240307", "labels": [], "g": 0.49937325716018677}
+{"id": "techqa:techqa_DEV_Q033:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 709}, {"start": 712, "end": 876}, {"start": 882, "end": 935}, {"start": 938, "end": 944}, {"start": 951, "end": 971}, {"start": 974, "end": 1182}, {"start": 1185, "end": 1537}, {"start": 1540, "end": 1747}], "g": 0.9611612558364868}
+{"id": "techqa:techqa_DEV_Q007:claude-3-haiku-20240307", "labels": [{"start": 153, "end": 172}, {"start": 574, "end": 708}], "g": 0.6713832020759583}
+{"id": "techqa:techqa_DEV_Q119:claude-3-haiku-20240307", "labels": [], "g": 0.0473182275891304}
+{"id": "techqa:techqa_DEV_Q020:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 154}, {"start": 156, "end": 1989}, {"start": 1992, "end": 2294}], "g": 0.972661018371582}
+{"id": "techqa:techqa_DEV_Q181:claude-3-haiku-20240307", "labels": [], "g": 0.33537355065345764}
+{"id": "techqa:techqa_DEV_Q283:claude-3-haiku-20240307", "labels": [{"start": 157, "end": 177}, {"start": 180, "end": 501}, {"start": 504, "end": 731}, {"start": 734, "end": 950}, {"start": 953, "end": 1241}], "g": 0.7360712289810181}
+{"id": "techqa:techqa_DEV_Q288:claude-3-haiku-20240307", "labels": [], "g": 0.11499064415693283}
+{"id": "techqa:techqa_DEV_Q236:claude-3-haiku-20240307", "labels": [], "g": 0.20338456332683563}
+{"id": "techqa:techqa_DEV_Q063:claude-3-haiku-20240307", "labels": [{"start": 243, "end": 248}, {"start": 253, "end": 258}, {"start": 261, "end": 368}, {"start": 375, "end": 386}, {"start": 391, "end": 465}, {"start": 863, "end": 1075}, {"start": 1078, "end": 1289}], "g": 0.8641862273216248}
+{"id": "techqa:techqa_DEV_Q134:claude-3-haiku-20240307", "labels": [], "g": 0.12395111471414566}
+{"id": "techqa:techqa_DEV_Q049:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 153}, {"start": 156, "end": 1469}], "g": 0.9979706406593323}
+{"id": "techqa:techqa_DEV_Q066:claude-3-haiku-20240307", "labels": [], "g": 0.041243091225624084}
+{"id": "techqa:techqa_DEV_Q001:claude-3-haiku-20240307", "labels": [], "g": 0.3613148629665375}
+{"id": "techqa:techqa_DEV_Q073:claude-3-haiku-20240307", "labels": [{"start": 148, "end": 156}, {"start": 159, "end": 163}, {"start": 271, "end": 910}, {"start": 913, "end": 1526}, {"start": 1529, "end": 1832}, {"start": 1835, "end": 2094}], "g": 0.9912541508674622}
+{"id": "techqa:techqa_DEV_Q019:claude-3-haiku-20240307", "labels": [], "g": 0.1318759173154831}
+{"id": "techqa:techqa_DEV_Q184:claude-3-haiku-20240307", "labels": [{"start": 589, "end": 615}, {"start": 619, "end": 793}, {"start": 1319, "end": 1553}], "g": 0.6669840812683105}
+{"id": "techqa:techqa_DEV_Q275:claude-3-haiku-20240307", "labels": [], "g": 0.2946133017539978}
+{"id": "techqa:techqa_DEV_Q105:claude-3-haiku-20240307", "labels": [{"start": 217, "end": 364}, {"start": 371, "end": 449}, {"start": 770, "end": 821}], "g": 0.8864408731460571}
+{"id": "techqa:techqa_DEV_Q067:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 134}, {"start": 421, "end": 429}, {"start": 434, "end": 439}, {"start": 444, "end": 467}, {"start": 470, "end": 479}, {"start": 482, "end": 491}, {"start": 494, "end": 503}, {"start": 507, "end": 704}, {"start": 707, "end": 917}, {"start": 920, "end": 972}, {"start": 974, "end": 1078}, {"start": 1081, "end": 1306}, {"start": 1310, "end": 1376}, {"start": 1379, "end": 1476}, {"start": 1479, "end": 1586}], "g": 0.8058887720108032}
+{"id": "techqa:techqa_DEV_Q017:claude-3-haiku-20240307", "labels": [], "g": 0.1303599625825882}
+{"id": "techqa:techqa_DEV_Q303:claude-3-haiku-20240307", "labels": [], "g": 0.10119177401065826}
+{"id": "techqa:techqa_DEV_Q241:claude-3-haiku-20240307", "labels": [], "g": 0.3248266279697418}
+{"id": "techqa:techqa_DEV_Q154:claude-3-haiku-20240307", "labels": [], "g": 0.456384539604187}
+{"id": "techqa:techqa_DEV_Q239:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 184}, {"start": 186, "end": 273}, {"start": 276, "end": 2024}], "g": 0.9513762593269348}
+{"id": "techqa:techqa_DEV_Q021:claude-3-haiku-20240307", "labels": [], "g": 0.42821216583251953}
+{"id": "techqa:techqa_DEV_Q112:claude-3-haiku-20240307", "labels": [{"start": 385, "end": 698}, {"start": 701, "end": 751}], "g": 0.6560297608375549}
+{"id": "techqa:techqa_DEV_Q141:claude-3-haiku-20240307", "labels": [], "g": 0.22113272547721863}
+{"id": "techqa:techqa_DEV_Q284:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 544}, {"start": 547, "end": 1986}], "g": 0.9785149693489075}
+{"id": "techqa:techqa_DEV_Q308:claude-3-haiku-20240307", "labels": [{"start": 1054, "end": 1057}, {"start": 1060, "end": 1063}, {"start": 1076, "end": 1170}, {"start": 1173, "end": 1240}, {"start": 1248, "end": 1496}, {"start": 1666, "end": 1672}], "g": 0.7410063147544861}
+{"id": "techqa:techqa_DEV_Q242:claude-3-haiku-20240307", "labels": [], "g": 0.09172134101390839}
+{"id": "techqa:techqa_DEV_Q179:claude-3-haiku-20240307", "labels": [], "g": 0.11398869007825851}
+{"id": "techqa:techqa_DEV_Q261:claude-3-haiku-20240307", "labels": [], "g": 0.42905983328819275}
+{"id": "techqa:techqa_DEV_Q209:claude-3-haiku-20240307", "labels": [], "g": 0.2873014509677887}
+{"id": "techqa:techqa_DEV_Q217:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 431}, {"start": 434, "end": 577}, {"start": 579, "end": 1393}], "g": 0.8179746270179749}
+{"id": "techqa:techqa_DEV_Q300:claude-3-haiku-20240307", "labels": [], "g": 0.5002843737602234}
+{"id": "techqa:techqa_DEV_Q052:claude-3-haiku-20240307", "labels": [{"start": 1362, "end": 1690}, {"start": 1693, "end": 1994}, {"start": 1998, "end": 2207}], "g": 0.8242865204811096}
+{"id": "techqa:techqa_DEV_Q030:claude-3-haiku-20240307", "labels": [], "g": 0.05127083882689476}
+{"id": "techqa:techqa_DEV_Q018:claude-3-haiku-20240307", "labels": [{"start": 889, "end": 892}, {"start": 900, "end": 906}, {"start": 913, "end": 926}, {"start": 931, "end": 940}, {"start": 946, "end": 964}, {"start": 970, "end": 975}, {"start": 997, "end": 1004}, {"start": 1050, "end": 1056}, {"start": 1068, "end": 1076}, {"start": 1079, "end": 2187}, {"start": 2191, "end": 2197}, {"start": 2203, "end": 2207}], "g": 0.7373976111412048}
+{"id": "techqa:techqa_DEV_Q042:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 887}, {"start": 890, "end": 1155}, {"start": 1158, "end": 1940}], "g": 0.8976479172706604}
+{"id": "techqa:techqa_DEV_Q158:claude-3-haiku-20240307", "labels": [], "g": 0.06575576961040497}
+{"id": "techqa:techqa_DEV_Q278:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 227}, {"start": 808, "end": 1072}], "g": 0.8346503376960754}
+{"id": "techqa:techqa_DEV_Q307:claude-3-haiku-20240307", "labels": [], "g": 0.01829766109585762}
+{"id": "techqa:techqa_DEV_Q195:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 187}, {"start": 815, "end": 924}, {"start": 927, "end": 1279}], "g": 0.7197167873382568}
+{"id": "techqa:techqa_DEV_Q186:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 309}, {"start": 313, "end": 824}, {"start": 827, "end": 1022}, {"start": 1027, "end": 1127}, {"start": 1130, "end": 1315}], "g": 0.943632185459137}
+{"id": "techqa:techqa_DEV_Q166:claude-3-haiku-20240307", "labels": [], "g": 0.07516211271286011}
+{"id": "techqa:techqa_DEV_Q161:claude-3-haiku-20240307", "labels": [], "g": 0.05669563263654709}
+{"id": "techqa:techqa_DEV_Q035:claude-3-haiku-20240307", "labels": [], "g": 0.0884452611207962}
+{"id": "techqa:techqa_DEV_Q282:claude-3-haiku-20240307", "labels": [], "g": 0.0575004480779171}
+{"id": "techqa:techqa_DEV_Q150:claude-3-haiku-20240307", "labels": [], "g": 0.21426299214363098}
+{"id": "techqa:techqa_DEV_Q136:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 199}, {"start": 202, "end": 390}, {"start": 393, "end": 2303}, {"start": 2306, "end": 2495}], "g": 0.9871454238891602}
+{"id": "techqa:techqa_DEV_Q162:claude-3-haiku-20240307", "labels": [], "g": 0.06501775979995728}
+{"id": "techqa:techqa_DEV_Q290:claude-3-haiku-20240307", "labels": [], "g": 0.026222437620162964}
+{"id": "techqa:techqa_DEV_Q096:claude-3-haiku-20240307", "labels": [{"start": 541, "end": 548}, {"start": 558, "end": 615}, {"start": 619, "end": 689}, {"start": 692, "end": 697}, {"start": 700, "end": 793}, {"start": 795, "end": 1180}, {"start": 1276, "end": 1283}, {"start": 1298, "end": 1301}, {"start": 1313, "end": 1339}, {"start": 1353, "end": 1469}, {"start": 1472, "end": 1611}, {"start": 1614, "end": 1849}], "g": 0.8698002099990845}
+{"id": "techqa:techqa_DEV_Q297:claude-3-haiku-20240307", "labels": [{"start": 190, "end": 359}, {"start": 362, "end": 398}, {"start": 401, "end": 636}, {"start": 639, "end": 1433}], "g": 0.994077205657959}
+{"id": "techqa:techqa_DEV_Q106:claude-3-haiku-20240307", "labels": [], "g": 0.11656498908996582}
+{"id": "techqa:techqa_DEV_Q111:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 2126}, {"start": 2129, "end": 2338}], "g": 0.9831793308258057}
+{"id": "techqa:techqa_DEV_Q135:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 207}, {"start": 210, "end": 607}, {"start": 610, "end": 1778}, {"start": 1781, "end": 2005}], "g": 0.9700503945350647}
+{"id": "techqa:techqa_DEV_Q267:claude-3-haiku-20240307", "labels": [], "g": 0.5048328042030334}
+{"id": "techqa:techqa_DEV_Q012:claude-3-haiku-20240307", "labels": [{"start": 930, "end": 1112}, {"start": 1115, "end": 1350}, {"start": 1480, "end": 1604}], "g": 0.891587495803833}
+{"id": "techqa:techqa_DEV_Q100:claude-3-haiku-20240307", "labels": [], "g": 0.07273352891206741}
+{"id": "techqa:techqa_DEV_Q271:claude-3-haiku-20240307", "labels": [], "g": 0.3539740741252899}
+{"id": "techqa:techqa_DEV_Q238:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 313}, {"start": 317, "end": 382}, {"start": 386, "end": 571}, {"start": 573, "end": 743}, {"start": 751, "end": 778}, {"start": 782, "end": 814}, {"start": 824, "end": 891}, {"start": 902, "end": 930}, {"start": 938, "end": 972}, {"start": 983, "end": 1037}, {"start": 1044, "end": 1150}, {"start": 1157, "end": 1211}, {"start": 1280, "end": 1287}, {"start": 1290, "end": 1769}, {"start": 1773, "end": 2384}], "g": 0.9082319140434265}
+{"id": "techqa:techqa_DEV_Q218:claude-3-haiku-20240307", "labels": [], "g": 0.06976071000099182}
+{"id": "techqa:techqa_DEV_Q256:claude-3-haiku-20240307", "labels": [{"start": 10, "end": 20}, {"start": 29, "end": 64}, {"start": 67, "end": 70}, {"start": 82, "end": 100}, {"start": 103, "end": 109}, {"start": 112, "end": 125}, {"start": 199, "end": 343}, {"start": 345, "end": 435}, {"start": 438, "end": 1268}], "g": 0.9408807754516602}
+{"id": "techqa:techqa_DEV_Q103:claude-3-haiku-20240307", "labels": [{"start": 3, "end": 74}, {"start": 77, "end": 107}, {"start": 110, "end": 387}, {"start": 395, "end": 450}, {"start": 900, "end": 2336}, {"start": 2339, "end": 2472}], "g": 0.9942947030067444}
+{"id": "techqa:techqa_DEV_Q248:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 292}, {"start": 295, "end": 2586}], "g": 0.9529546499252319}
+{"id": "techqa:techqa_DEV_Q074:claude-3-haiku-20240307", "labels": [], "g": 0.07891740649938583}
+{"id": "techqa:techqa_DEV_Q270:claude-3-haiku-20240307", "labels": [], "g": 0.20451568067073822}
+{"id": "techqa:techqa_DEV_Q104:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 882}, {"start": 886, "end": 2178}], "g": 0.9774923920631409}
+{"id": "techqa:techqa_DEV_Q194:claude-3-haiku-20240307", "labels": [], "g": 0.1582644134759903}
+{"id": "techqa:techqa_DEV_Q124:claude-3-haiku-20240307", "labels": [], "g": 0.08124140650033951}
+{"id": "techqa:techqa_DEV_Q153:claude-3-haiku-20240307", "labels": [], "g": 0.06124064326286316}
+{"id": "techqa:techqa_DEV_Q173:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 239}, {"start": 242, "end": 442}, {"start": 445, "end": 560}, {"start": 567, "end": 700}, {"start": 703, "end": 838}, {"start": 841, "end": 1447}, {"start": 1450, "end": 1562}, {"start": 1565, "end": 1743}], "g": 0.8749411106109619}
+{"id": "techqa:techqa_DEV_Q171:claude-3-haiku-20240307", "labels": [], "g": 0.09254147112369537}
+{"id": "techqa:techqa_DEV_Q168:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 720}, {"start": 724, "end": 1134}, {"start": 1138, "end": 2385}, {"start": 2388, "end": 2603}], "g": 0.9475343823432922}
+{"id": "techqa:techqa_DEV_Q059:claude-3-haiku-20240307", "labels": [], "g": 0.24676474928855896}
+{"id": "techqa:techqa_DEV_Q210:claude-3-haiku-20240307", "labels": [{"start": 216, "end": 272}, {"start": 275, "end": 343}, {"start": 346, "end": 519}, {"start": 941, "end": 1083}, {"start": 1087, "end": 1138}, {"start": 1144, "end": 1244}, {"start": 1332, "end": 1455}, {"start": 1460, "end": 1544}, {"start": 1549, "end": 1674}, {"start": 1677, "end": 1849}], "g": 0.7922483682632446}
+{"id": "techqa:techqa_DEV_Q115:claude-3-haiku-20240307", "labels": [], "g": 0.1470864862203598}
+{"id": "techqa:techqa_DEV_Q157:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 3188}], "g": 0.9933106899261475}
+{"id": "techqa:techqa_DEV_Q093:claude-3-haiku-20240307", "labels": [], "g": 0.21529053151607513}
+{"id": "techqa:techqa_DEV_Q259:claude-3-haiku-20240307", "labels": [], "g": 0.4175505042076111}
+{"id": "techqa:techqa_DEV_Q047:claude-3-haiku-20240307", "labels": [], "g": 0.2931084930896759}
+{"id": "cuad:SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.023579265922307968}
+{"id": "cuad:EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.016540955752134323}
+{"id": "cuad:MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.04931860417127609}
+{"id": "cuad:AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.020337363705039024}
+{"id": "cuad:GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.06980430334806442}
+{"id": "cuad:PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [{"start": 69, "end": 278}], "g": 0.5619162917137146}
+{"id": "cuad:SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.18347688019275665}
+{"id": "cuad:IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.019937897101044655}
+{"id": "cuad:BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.12776871025562286}
+{"id": "cuad:BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.01705726608633995}
+{"id": "cuad:ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.07107558846473694}
+{"id": "cuad:EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.0304489154368639}
+{"id": "cuad:SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.02048235386610031}
+{"id": "cuad:PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.061122696846723557}
+{"id": "cuad:FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.12404173612594604}
+{"id": "cuad:EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.3326855003833771}
+{"id": "cuad:ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.027998991310596466}
+{"id": "cuad:SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.029715359210968018}
+{"id": "cuad:StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.38885489106178284}
+{"id": "cuad:EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.13187392055988312}
+{"id": "cuad:PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.06626947224140167}
+{"id": "cuad:PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.027131585404276848}
+{"id": "cuad:BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.019242167472839355}
+{"id": "cuad:SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.017988964915275574}
+{"id": "cuad:QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.021131092682480812}
+{"id": "cuad:UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.17757144570350647}
+{"id": "cuad:BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.07216984778642654}
+{"id": "cuad:IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.017860528081655502}
+{"id": "cuad:ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.2190159559249878}
+{"id": "cuad:INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.04880164563655853}
+{"id": "cuad:CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.024119051173329353}
+{"id": "cuad:Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.03316753730177879}
+{"id": "cuad:ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.04623597487807274}
+{"id": "cuad:HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.06205783039331436}
+{"id": "cuad:IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.1244085356593132}
+{"id": "cuad:IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.0183872003108263}
+{"id": "cuad:PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.1386060118675232}
+{"id": "cuad:NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.01952509954571724}
+{"id": "cuad:PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.02322087436914444}
+{"id": "cuad:SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.6528956890106201}
+{"id": "cuad:EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.07848871499300003}
+{"id": "cuad:Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.02322831191122532}
+{"id": "cuad:WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.05048433691263199}
+{"id": "cuad:SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.028496958315372467}
+{"id": "cuad:DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.030141305178403854}
+{"id": "cuad:INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.020431678742170334}
+{"id": "cuad:AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.01694643683731556}
+{"id": "cuad:MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [{"start": 232, "end": 314}], "g": 0.4898418188095093}
+{"id": "cuad:PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.022948715835809708}
+{"id": "cuad:CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.07795613259077072}
+{"id": "cuad:Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.0387752465903759}
+{"id": "cuad:WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.08514874428510666}
+{"id": "cuad:NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.019529540091753006}
+{"id": "cuad:EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.13890236616134644}
+{"id": "cuad:TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.13085435330867767}
+{"id": "cuad:RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.034522220492362976}
+{"id": "cuad:ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.0324837751686573}
+{"id": "cuad:AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.01717349700629711}
+{"id": "cuad:SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.05297176167368889}
+{"id": "cuad:HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.049209706485271454}
+{"id": "cuad:HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.15621726214885712}
+{"id": "cuad:Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.09731147438287735}
+{"id": "cuad:SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.029209129512310028}
+{"id": "cuad:CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.018393531441688538}
+{"id": "cuad:GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.2798433303833008}
+{"id": "cuad:PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.03432120755314827}
+{"id": "cuad:EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.025383081287145615}
+{"id": "cuad:Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.018866529688239098}
+{"id": "cuad:WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.02619083784520626}
+{"id": "cuad:QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.03383682668209076}
+{"id": "cuad:MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.1326381415128708}
+{"id": "cuad:IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.039294879883527756}
+{"id": "cuad:PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.07285426557064056}
+{"id": "cuad:AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.04108442738652229}
+{"id": "cuad:CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.027337828651070595}
+{"id": "cuad:ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.021855371072888374}
+{"id": "cuad:BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.029927242547273636}
+{"id": "cuad:AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.017833147197961807}
+{"id": "cuad:Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.055224061012268066}
+{"id": "cuad:BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.3971220552921295}
+{"id": "cuad:OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.030502285808324814}
+{"id": "cuad:EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.03247632086277008}
+{"id": "cuad:BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.02597721852362156}
+{"id": "cuad:SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.06414993852376938}
+{"id": "cuad:NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.035040050745010376}
+{"id": "cuad:WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.03658810630440712}
+{"id": "cuad:PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.11236344277858734}
+{"id": "cuad:ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.07687639445066452}
+{"id": "cuad:MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.018969178199768066}
+{"id": "cuad:PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.01919238083064556}
+{"id": "cuad:Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.021844062954187393}
+{"id": "cuad:PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.04343811050057411}
+{"id": "cuad:ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.017468301579356194}
+{"id": "cuad:BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.09656168520450592}
+{"id": "cuad:BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.030962878838181496}
+{"id": "cuad:IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.03567139804363251}
+{"id": "cuad:FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.01903400756418705}
+{"id": "cuad:ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.10687997192144394}
+{"id": "cuad:ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.017525766044855118}
+{"id": "cuad:ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.03881781920790672}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.027171356603503227}
+{"id": "cuad:AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.0230987798422575}
+{"id": "cuad:VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.01657562516629696}
+{"id": "cuad:ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.029527481645345688}
+{"id": "cuad:NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.0601319894194603}
+{"id": "cuad:IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.02013484202325344}
+{"id": "cuad:ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.5172443389892578}
+{"id": "cuad:BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.02248435467481613}
+{"id": "cuad:SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.022559063509106636}
+{"id": "cuad:SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.02398025617003441}
+{"id": "cuad:SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.021614430472254753}
+{"id": "cuad:DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.24376288056373596}
+{"id": "cuad:ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.48604175448417664}
+{"id": "cuad:IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.02012094110250473}
+{"id": "cuad:DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.027034731581807137}
+{"id": "cuad:FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.02820129133760929}
+{"id": "cuad:PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.5060997605323792}
+{"id": "cuad:INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.03152089565992355}
+{"id": "cuad:PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.06543513387441635}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.04419754818081856}
+{"id": "cuad:TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.08912811428308487}
+{"id": "cuad:NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.02973324991762638}
+{"id": "cuad:DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.04682714119553566}
+{"id": "cuad:MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.08949392288923264}
+{"id": "cuad:BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.02276105433702469}
+{"id": "cuad:MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.020915556699037552}
+{"id": "cuad:MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.027659302577376366}
+{"id": "cuad:PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.02013101801276207}
+{"id": "cuad:WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.014335871674120426}
+{"id": "cuad:WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.028237029910087585}
+{"id": "cuad:EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.019784964621067047}
+{"id": "cuad:PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.46315398812294006}
+{"id": "cuad:Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.019391236826777458}
+{"id": "cuad:DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.11888756603002548}
+{"id": "cuad:PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.0430135652422905}
+{"id": "cuad:StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.030451839789748192}
+{"id": "cuad:PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.044938020408153534}
+{"id": "cuad:CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.06850656867027283}
+{"id": "cuad:OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.01890437677502632}
+{"id": "cuad:BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.12050467729568481}
+{"id": "cuad:NUVEEN - REMARKETING AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.33778420090675354}
+{"id": "cuad:IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.025587495416402817}
+{"id": "cuad:WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.020664798095822334}
+{"id": "cuad:AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.02575312741100788}
+{"id": "cuad:InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.17523618042469025}
+{"id": "cuad:EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.0516807995736599}
+{"id": "cuad:HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.025909440591931343}
+{"id": "cuad:MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.38173386454582214}
+{"id": "cuad:MSCIINC_02_28_2008-EX-10.10-__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.3869907557964325}
+{"id": "cuad:ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.043889377266168594}
+{"id": "cuad:MSCIINC_02_28_2008-EX-10.10-__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.06486449390649796}
+{"id": "cuad:BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.08890200406312943}
+{"id": "cuad:DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.5741743445396423}
+{"id": "cuad:SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.04215751215815544}
+{"id": "cuad:PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.026372205466032028}
+{"id": "cuad:DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.05065999552607536}
+{"id": "cuad:DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.019240956753492355}
+{"id": "cuad:PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.02586490288376808}
+{"id": "cuad:CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.028618043288588524}
+{"id": "cuad:ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.06846126168966293}
+{"id": "cuad:TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.02566300705075264}
+{"id": "cuad:PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.09576833993196487}
+{"id": "cuad:BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.01856105588376522}
+{"id": "cuad:WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.04368196427822113}
+{"id": "cuad:FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.10800667852163315}
+{"id": "cuad:BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.15243461728096008}
+{"id": "cuad:MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.12612219154834747}
+{"id": "cuad:QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.017691537737846375}
+{"id": "cuad:AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.07563339918851852}
+{"id": "cuad:QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.017543582245707512}
+{"id": "cuad:BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.05438011512160301}
+{"id": "cuad:SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.0235674399882555}
+{"id": "cuad:VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.15715651214122772}
+{"id": "cuad:NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.026241639629006386}
+{"id": "cuad:SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.0212850458920002}
+{"id": "cuad:ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.02625327929854393}
+{"id": "cuad:NUVEEN - REMARKETING AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.025383606553077698}
+{"id": "cuad:ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.07876446098089218}
+{"id": "cuad:DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.06397867947816849}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.05578762665390968}
+{"id": "cuad:WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.06440306454896927}
+{"id": "cuad:CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.026879018172621727}
+{"id": "cuad:CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.045194320380687714}
+{"id": "cuad:GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.06625188142061234}
+{"id": "cuad:SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.02537020482122898}
+{"id": "cuad:GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.03083626925945282}
+{"id": "cuad:TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.03214957192540169}
+{"id": "cuad:NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.0948144793510437}
+{"id": "cuad:GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.03230471909046173}
+{"id": "cuad:MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [{"start": 490, "end": 725}, {"start": 777, "end": 791}, {"start": 792, "end": 804}, {"start": 806, "end": 847}], "g": 0.6814668774604797}
+{"id": "cuad:ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement__Price Restrictions:claude-3-haiku-20240307", "labels": [], "g": 0.16738642752170563}
+{"id": "cuad:AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.019314592704176903}
+{"id": "cuad:UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.03828589618206024}
+{"id": "cuad:IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.03279610723257065}
+{"id": "cuad:HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT__Price Restrictions:claude-3-haiku-20240307", "labels": [], "g": 0.04391365498304367}
+{"id": "cuad:BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.022889945656061172}
+{"id": "cuad:SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.2720407247543335}
+{"id": "cuad:FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.5043548941612244}
+{"id": "cuad:BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.03093327023088932}
+{"id": "cuad:MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.04124676063656807}
+{"id": "cuad:BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.16801287233829498}
+{"id": "cuad:IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.1257118433713913}
+{"id": "cuad:MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.041742920875549316}
+{"id": "cuad:ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.019455501809716225}
+{"id": "cuad:ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.06656347960233688}
+{"id": "cuad:CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.01941072754561901}
+{"id": "cuad:Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.02201175130903721}
+{"id": "cuad:Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.031748853623867035}
+{"id": "cuad:Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.03511163219809532}
+{"id": "cuad:BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.2516148090362549}
+{"id": "cuad:SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.016447657719254494}
+{"id": "cuad:KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.10004167258739471}
+{"id": "cuad:InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.1384062021970749}
+{"id": "cuad:QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.5172780156135559}
+{"id": "cuad:RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.048772845417261124}
+{"id": "cuad:MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.02788020670413971}
+{"id": "cuad:SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.44853439927101135}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.048458367586135864}
+{"id": "cuad:PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.03603994846343994}
+{"id": "cuad:Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.42936813831329346}
+{"id": "cuad:WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.0191490575671196}
+{"id": "cuad:WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.05223491042852402}
+{"id": "cuad:NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.026673946529626846}
+{"id": "cuad:NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.02283226139843464}
+{"id": "cuad:GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.030815793201327324}
+{"id": "cuad:SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.03019566833972931}
+{"id": "cuad:ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [{"start": 63, "end": 141}, {"start": 676, "end": 679}, {"start": 691, "end": 694}, {"start": 695, "end": 759}, {"start": 762, "end": 921}], "g": 0.8305516242980957}
+{"id": "cuad:Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.021001223474740982}
+{"id": "cuad:BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.07084227353334427}
+{"id": "cuad:PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.016256073489785194}
+{"id": "cuad:MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.13695935904979706}
+{"id": "cuad:PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.026853065937757492}
+{"id": "cuad:GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.0884457603096962}
+{"id": "cuad:BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.03173215314745903}
+{"id": "cuad:SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.02197776734828949}
+{"id": "cuad:MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.5107243061065674}
+{"id": "cuad:IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.048155464231967926}
+{"id": "cuad:PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.08396314084529877}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.08644372969865799}
+{"id": "cuad:BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.22630645334720612}
+{"id": "cuad:ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.026498867198824883}
+{"id": "cuad:ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.149320587515831}
+{"id": "cuad:PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.13571925461292267}
+{"id": "cuad:SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.17346720397472382}
+{"id": "cuad:MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.29126062989234924}
+{"id": "cuad:IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.7791345119476318}
+{"id": "cuad:PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.10905178636312485}
+{"id": "cuad:IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.0258638933300972}
+{"id": "cuad:IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.033849313855171204}
+{"id": "cuad:NUVEEN - REMARKETING AGREEMENT__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.07967369258403778}
+{"id": "cuad:CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.024396270513534546}
+{"id": "cuad:ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.03286905214190483}
+{"id": "cuad:ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.05226660519838333}
+{"id": "cuad:Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.030452782288193703}
+{"id": "cuad:OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.26426929235458374}
+{"id": "cuad:SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.03871472552418709}
+{"id": "cuad:VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 145}, {"start": 485, "end": 777}], "g": 0.9863459467887878}
+{"id": "cuad:MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.019831016659736633}
+{"id": "cuad:EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.029222333803772926}
+{"id": "cuad:UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.0288496445864439}
+{"id": "cuad:MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.3738464117050171}
+{"id": "cuad:TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.018674049526453018}
+{"id": "cuad:SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 251}, {"start": 591, "end": 876}, {"start": 879, "end": 1100}], "g": 0.9263038039207458}
+{"id": "cuad:NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.23963730037212372}
+{"id": "cuad:SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.4009014666080475}
+{"id": "cuad:TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.19485430419445038}
+{"id": "cuad:SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.05160817876458168}
+{"id": "cuad:MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.036086197942495346}
+{"id": "cuad:QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.027033766731619835}
+{"id": "cuad:MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.027319157496094704}
+{"id": "cuad:SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.030540846288204193}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.040808893740177155}
+{"id": "cuad:GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.10474108904600143}
+{"id": "cuad:Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.07226058095693588}
+{"id": "cuad:DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.018871713429689407}
+{"id": "cuad:BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.0947023257613182}
+{"id": "cuad:PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.02764902263879776}
+{"id": "cuad:PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.02330584079027176}
+{"id": "cuad:PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.023713015019893646}
+{"id": "cuad:HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.0184283759444952}
+{"id": "cuad:RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.0263376422226429}
+{"id": "cuad:BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.017500020563602448}
+{"id": "cuad:INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.03826297074556351}
+{"id": "cuad:CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.03867080807685852}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.04488246887922287}
+{"id": "cuad:ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.029390528798103333}
+{"id": "cuad:ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.02980157732963562}
+{"id": "cuad:ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.22740814089775085}
+{"id": "cuad:DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.076737180352211}
+{"id": "cuad:StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.04618647322058678}
+{"id": "cuad:BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.020185716450214386}
+{"id": "cuad:UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.02574061043560505}
+{"id": "cuad:UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.02154500223696232}
+{"id": "cuad:PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.03310706466436386}
+{"id": "cuad:CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.07435303181409836}
+{"id": "cuad:PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.06823954731225967}
+{"id": "cuad:BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.13778814673423767}
+{"id": "cuad:BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.021455993875861168}
+{"id": "cuad:CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.016978980973362923}
+{"id": "cuad:CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement__Price Restrictions:claude-3-haiku-20240307", "labels": [], "g": 0.056699976325035095}
+{"id": "cuad:VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.03669295459985733}
+{"id": "cuad:EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.02654530666768551}
+{"id": "cuad:InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.5398253202438354}
+{"id": "cuad:SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.23276597261428833}
+{"id": "cuad:PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.031564027070999146}
+{"id": "cuad:AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.548119068145752}
+{"id": "cuad:PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.047114577144384384}
+{"id": "cuad:SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.03490188717842102}
+{"id": "cuad:GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.019170140847563744}
+{"id": "cuad:RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.051841553300619125}
+{"id": "cuad:ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.07524410635232925}
+{"id": "cuad:KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.0829470232129097}
+{"id": "cuad:GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.036773670464754105}
+{"id": "cuad:AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.024119718000292778}
+{"id": "cuad:AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.061619002372026443}
+{"id": "cuad:BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.043893735855817795}
+{"id": "cuad:EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.09579158574342728}
+{"id": "cuad:CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.03099934756755829}
+{"id": "cuad:MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.04589886963367462}
+{"id": "cuad:EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.0706949234008789}
+{"id": "cuad:ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.022954542189836502}
+{"id": "cuad:MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.040325380861759186}
+{"id": "cuad:OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.026679178699851036}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.13651567697525024}
+{"id": "cuad:IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.02968629263341427}
+{"id": "cuad:HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.046936776489019394}
+{"id": "cuad:SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.3929578363895416}
+{"id": "cuad:ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.26410335302352905}
+{"id": "cuad:RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.1617431342601776}
+{"id": "cuad:MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.15237079560756683}
+{"id": "cuad:NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.02246813103556633}
+{"id": "cuad:QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.02797573246061802}
+{"id": "cuad:BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.03015872649848461}
+{"id": "cuad:CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.2532079815864563}
+{"id": "cuad:ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.11638689786195755}
+{"id": "cuad:BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.06212981045246124}
+{"id": "cuad:RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.024425335228443146}
+{"id": "cuad:MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.03916804492473602}
+{"id": "cuad:InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.019725071266293526}
+{"id": "cuad:PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.1819114238023758}
+{"id": "cuad:BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.020391378551721573}
+{"id": "cuad:RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT__Insurance:claude-3-haiku-20240307", "labels": [], "g": 0.0599273256957531}
+{"id": "cuad:UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2__Non-Disparagement:claude-3-haiku-20240307", "labels": [], "g": 0.04980042949318886}
+{"id": "cuad:MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.01909615285694599}
+{"id": "cuad:MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.03400713950395584}
+{"id": "cuad:BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.025431644171476364}
+{"id": "cuad:BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.018734019249677658}
+{"id": "cuad:NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.051713284105062485}
+{"id": "cuad:NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.10270777344703674}
+{"id": "cuad:ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.47677889466285706}
+{"id": "cuad:MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.02285483106970787}
+{"id": "cuad:PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.02139286696910858}
+{"id": "cuad:TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement__Liquidated Damages:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 130}, {"start": 644, "end": 867}], "g": 0.8737941980361938}
+{"id": "cuad:MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.08572486788034439}
+{"id": "cuad:WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.03408172354102135}
+{"id": "cuad:SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.4938306212425232}
+{"id": "cuad:SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.04402616620063782}
+{"id": "cuad:AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.023294435814023018}
+{"id": "cuad:VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.03761203587055206}
+{"id": "cuad:BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.20574317872524261}
+{"id": "cuad:VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.4307612180709839}
+{"id": "cuad:GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.1475580781698227}
+{"id": "cuad:ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.03531752526760101}
+{"id": "cuad:MSCIINC_02_28_2008-EX-10.10-__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.08334964513778687}
+{"id": "cuad:MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.03447628766298294}
+{"id": "cuad:IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.039163846522569656}
+{"id": "cuad:QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.019513942301273346}
+{"id": "cuad:GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.05123819410800934}
+{"id": "cuad:BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 219}, {"start": 606, "end": 785}, {"start": 787, "end": 963}, {"start": 966, "end": 1138}], "g": 0.9573043584823608}
+{"id": "cuad:SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.03648841753602028}
+{"id": "cuad:QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.02722747251391411}
+{"id": "cuad:DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.027222303673624992}
+{"id": "cuad:CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.03189239278435707}
+{"id": "cuad:SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.024547502398490906}
+{"id": "cuad:UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.10362812131643295}
+{"id": "cuad:GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.0318303219974041}
+{"id": "cuad:PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.024317702278494835}
+{"id": "cuad:BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.02164682373404503}
+{"id": "cuad:MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.018396897241473198}
+{"id": "cuad:GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.37363550066947937}
+{"id": "cuad:ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.05833107605576515}
+{"id": "cuad:DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.026601310819387436}
+{"id": "cuad:SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.6122997999191284}
+{"id": "cuad:SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.03267668932676315}
+{"id": "cuad:MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.44488847255706787}
+{"id": "cuad:KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.0647391602396965}
+{"id": "cuad:ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT__Non-Compete:claude-3-haiku-20240307", "labels": [], "g": 0.08393450081348419}
+{"id": "cuad:WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.026821954175829887}
+{"id": "cuad:NUVEEN - REMARKETING AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.02099582739174366}
+{"id": "cuad:OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.02841362915933132}
+{"id": "cuad:GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.03841191157698631}
+{"id": "cuad:NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.032194122672080994}
+{"id": "cuad:EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.12608326971530914}
+{"id": "cuad:MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT__Change Of Control:claude-3-haiku-20240307", "labels": [], "g": 0.09409601241350174}
+{"id": "cuad:TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.01994960941374302}
+{"id": "cuad:HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.02178579941391945}
+{"id": "cuad:ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.025969332084059715}
+{"id": "cuad:InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.11658007651567459}
+{"id": "cuad:VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.08463568240404129}
+{"id": "cuad:SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [{"start": 1083, "end": 1214}, {"start": 1257, "end": 1268}, {"start": 1279, "end": 1289}, {"start": 1293, "end": 1314}, {"start": 1319, "end": 1344}, {"start": 1347, "end": 1376}, {"start": 1384, "end": 1462}], "g": 0.649843692779541}
+{"id": "cuad:StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.12124559283256531}
+{"id": "cuad:MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.023956425487995148}
+{"id": "cuad:UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.13970454037189484}
+{"id": "cuad:BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.2403745949268341}
+{"id": "cuad:MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT__Covenant Not To Sue:claude-3-haiku-20240307", "labels": [], "g": 0.0774543434381485}
+{"id": "cuad:DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.2510199248790741}
+{"id": "cuad:BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT__Exclusivity:claude-3-haiku-20240307", "labels": [{"start": 330, "end": 411}], "g": 0.7076565027236938}
+{"id": "cuad:NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.048240505158901215}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.024754729121923447}
+{"id": "cuad:PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.035603489726781845}
+{"id": "cuad:ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT__Revenue/Profit Sharing:claude-3-haiku-20240307", "labels": [], "g": 0.07753576338291168}
+{"id": "cuad:KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [{"start": 43, "end": 176}, {"start": 529, "end": 605}], "g": 0.9810795783996582}
+{"id": "cuad:CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.10913634300231934}
+{"id": "cuad:BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.058527108281850815}
+{"id": "cuad:BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.026154637336730957}
+{"id": "cuad:SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.08086903393268585}
+{"id": "cuad:NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.02107253670692444}
+{"id": "cuad:IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.06782035529613495}
+{"id": "cuad:INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.6335932016372681}
+{"id": "cuad:NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [], "g": 0.051314231008291245}
+{"id": "cuad:TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.3744589686393738}
+{"id": "cuad:MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT__Affiliate License-Licensee:claude-3-haiku-20240307", "labels": [], "g": 0.05692162364721298}
+{"id": "cuad:MSCIINC_02_28_2008-EX-10.10-__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.06776449829339981}
+{"id": "cuad:BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3__Most Favored Nation:claude-3-haiku-20240307", "labels": [], "g": 0.05195281282067299}
+{"id": "cuad:ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.02680991031229496}
+{"id": "cuad:ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.021300647407770157}
+{"id": "cuad:UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.09727045893669128}
+{"id": "cuad:EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.03778514266014099}
+{"id": "cuad:MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.0214875228703022}
+{"id": "cuad:IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.017774686217308044}
+{"id": "cuad:HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.05053373798727989}
+{"id": "cuad:AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.06757809966802597}
+{"id": "cuad:SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT__Post-Termination Services:claude-3-haiku-20240307", "labels": [], "g": 0.05007491260766983}
+{"id": "cuad:ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT__Price Restrictions:claude-3-haiku-20240307", "labels": [], "g": 0.13275931775569916}
+{"id": "cuad:GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.04877416044473648}
+{"id": "cuad:SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement__Joint Ip Ownership:claude-3-haiku-20240307", "labels": [], "g": 0.047395240515470505}
+{"id": "cuad:SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.02076496183872223}
+{"id": "cuad:VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.07259885966777802}
+{"id": "cuad:PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.021050460636615753}
+{"id": "cuad:BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.06261852383613586}
+{"id": "cuad:MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.05060663819313049}
+{"id": "cuad:DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.020465662702918053}
+{"id": "cuad:AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.27618905901908875}
+{"id": "cuad:UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.25760942697525024}
+{"id": "cuad:ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [], "g": 0.05658724904060364}
+{"id": "cuad:VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT__Uncapped Liability:claude-3-haiku-20240307", "labels": [{"start": 1275, "end": 1308}, {"start": 1316, "end": 1327}, {"start": 1328, "end": 1343}, {"start": 1344, "end": 1462}, {"start": 1473, "end": 1489}, {"start": 1496, "end": 1629}, {"start": 1863, "end": 1866}, {"start": 1878, "end": 1881}, {"start": 1882, "end": 1885}, {"start": 1887, "end": 1892}, {"start": 1925, "end": 1942}, {"start": 1957, "end": 1995}, {"start": 2055, "end": 2058}, {"start": 2059, "end": 2180}], "g": 0.6007677912712097}
+{"id": "cuad:QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.06293529272079468}
+{"id": "cuad:MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.043748702853918076}
+{"id": "cuad:TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.03881347179412842}
+{"id": "cuad:GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.017390448600053787}
+{"id": "cuad:NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.05517182871699333}
+{"id": "cuad:RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT__Notice Period To Terminate Renewal:claude-3-haiku-20240307", "labels": [], "g": 0.10366632044315338}
+{"id": "cuad:SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.13333584368228912}
+{"id": "cuad:WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.09148725122213364}
+{"id": "cuad:NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.03356768563389778}
+{"id": "cuad:NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.029394418001174927}
+{"id": "cuad:PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT__Termination For Convenience:claude-3-haiku-20240307", "labels": [], "g": 0.022187920287251472}
+{"id": "cuad:PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)__Anti-Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.6378865838050842}
+{"id": "cuad:ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.04372125864028931}
+{"id": "cuad:PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.040401387959718704}
+{"id": "cuad:EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.130020409822464}
+{"id": "cuad:EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.__Uncapped Liability:claude-3-haiku-20240307", "labels": [{"start": 114, "end": 117}, {"start": 124, "end": 146}, {"start": 167, "end": 170}, {"start": 188, "end": 217}, {"start": 227, "end": 230}, {"start": 254, "end": 264}, {"start": 309, "end": 335}, {"start": 349, "end": 373}, {"start": 376, "end": 654}, {"start": 657, "end": 785}, {"start": 1111, "end": 1180}], "g": 0.8064126968383789}
+{"id": "cuad:KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement__Irrevocable Or Perpetual License:claude-3-haiku-20240307", "labels": [], "g": 0.07822035998106003}
+{"id": "cuad:NUVEEN - REMARKETING AGREEMENT__Document Name:claude-3-haiku-20240307", "labels": [], "g": 0.021550793200731277}
+{"id": "cuad:RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT__Competitive Restriction Exception:claude-3-haiku-20240307", "labels": [], "g": 0.048163630068302155}
+{"id": "cuad:PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.032691992819309235}
+{"id": "cuad:DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT__Unlimited/All-You-Can-Eat-License:claude-3-haiku-20240307", "labels": [], "g": 0.02085624635219574}
+{"id": "cuad:EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.016876785084605217}
+{"id": "cuad:PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)__Post-Termination Services:claude-3-haiku-20240307", "labels": [{"start": 13, "end": 17}, {"start": 21, "end": 29}, {"start": 33, "end": 36}, {"start": 61, "end": 65}, {"start": 68, "end": 195}, {"start": 368, "end": 481}, {"start": 483, "end": 949}, {"start": 1117, "end": 1312}], "g": 0.878816545009613}
+{"id": "cuad:PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.022557981312274933}
+{"id": "cuad:ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT__Price Restrictions:claude-3-haiku-20240307", "labels": [], "g": 0.04092515632510185}
+{"id": "cuad:BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Affiliate License-Licensor:claude-3-haiku-20240307", "labels": [], "g": 0.033774297684431076}
+{"id": "cuad:ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.028370270505547523}
+{"id": "cuad:ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement__Minimum Commitment:claude-3-haiku-20240307", "labels": [], "g": 0.02278890274465084}
+{"id": "cuad:BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.019897745922207832}
+{"id": "cuad:EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.039316486567258835}
+{"id": "cuad:MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT__Parties:claude-3-haiku-20240307", "labels": [], "g": 0.07520831376314163}
+{"id": "cuad:PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.35001540184020996}
+{"id": "cuad:ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.01640043407678604}
+{"id": "cuad:RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.05054175853729248}
+{"id": "cuad:WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.023923391476273537}
+{"id": "cuad:BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.021515613421797752}
+{"id": "cuad:DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.01881910301744938}
+{"id": "cuad:ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.05931565538048744}
+{"id": "cuad:PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.05050864815711975}
+{"id": "cuad:GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.046658437699079514}
+{"id": "cuad:PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3__Volume Restriction:claude-3-haiku-20240307", "labels": [], "g": 0.046533286571502686}
+{"id": "cuad:IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.044190648943185806}
+{"id": "cuad:MSCIINC_02_28_2008-EX-10.10-__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.0707281157374382}
+{"id": "cuad:PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement__Governing Law:claude-3-haiku-20240307", "labels": [], "g": 0.020362216979265213}
+{"id": "cuad:SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT__Cap On Liability:claude-3-haiku-20240307", "labels": [], "g": 0.12590816617012024}
+{"id": "cuad:CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT__Source Code Escrow:claude-3-haiku-20240307", "labels": [], "g": 0.019037296995520592}
+{"id": "cuad:GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT__License Grant:claude-3-haiku-20240307", "labels": [], "g": 0.029744112864136696}
+{"id": "cuad:MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT__Warranty Duration:claude-3-haiku-20240307", "labels": [], "g": 0.0468016043305397}
+{"id": "cuad:VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT__Effective Date:claude-3-haiku-20240307", "labels": [], "g": 0.018464719876646996}
+{"id": "cuad:GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.04115527868270874}
+{"id": "cuad:BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.037303369492292404}
+{"id": "cuad:CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT__Ip Ownership Assignment:claude-3-haiku-20240307", "labels": [], "g": 0.1224675253033638}
+{"id": "cuad:StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement__Agreement Date:claude-3-haiku-20240307", "labels": [], "g": 0.019947759807109833}
+{"id": "cuad:NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.3145126700401306}
+{"id": "cuad:BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3__Exclusivity:claude-3-haiku-20240307", "labels": [], "g": 0.13407491147518158}
+{"id": "cuad:DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT__Non-Transferable License:claude-3-haiku-20240307", "labels": [], "g": 0.02023094706237316}
+{"id": "cuad:SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT__No-Solicit Of Customers:claude-3-haiku-20240307", "labels": [], "g": 0.055656321346759796}
+{"id": "cuad:DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT__Rofr/Rofo/Rofn:claude-3-haiku-20240307", "labels": [], "g": 0.025128494948148727}
+{"id": "cuad:DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement__Expiration Date:claude-3-haiku-20240307", "labels": [], "g": 0.024124808609485626}
+{"id": "cuad:BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.__Liquidated Damages:claude-3-haiku-20240307", "labels": [], "g": 0.051559679210186005}
+{"id": "cuad:BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT__Third Party Beneficiary:claude-3-haiku-20240307", "labels": [{"start": 0, "end": 227}, {"start": 1035, "end": 1203}], "g": 0.7676562070846558}
+{"id": "cuad:PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2__Audit Rights:claude-3-haiku-20240307", "labels": [], "g": 0.04789162427186966}
+{"id": "cuad:HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement__No-Solicit Of Employees:claude-3-haiku-20240307", "labels": [], "g": 0.04823294281959534}
+{"id": "cuad:ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement__Renewal Term:claude-3-haiku-20240307", "labels": [], "g": 0.03756817430257797}
+{"id": "trivia:2807", "labels": [], "g": 0.03352774679660797}
+{"id": "trivia:2808", "labels": [], "g": 0.03352774679660797}
+{"id": "trivia:2580", "labels": [], "g": 0.12770815193653107}
+{"id": "trivia:2581", "labels": [], "g": 0.027358630672097206}
+{"id": "trivia:2587", "labels": [], "g": 0.1966952383518219}
+{"id": "trivia:2588", "labels": [], "g": 0.041660428047180176}
+{"id": "trivia:2589", "labels": [], "g": 0.22092889249324799}
+{"id": "trivia:2599", "labels": [], "g": 0.017866309732198715}
+{"id": "trivia:2667", "labels": [], "g": 0.19562110304832458}
+{"id": "trivia:2672", "labels": [{"start": 0, "end": 9}], "g": 0.8192723989486694}
+{"id": "trivia:2674", "labels": [], "g": 0.05507004261016846}
+{"id": "trivia:2725", "labels": [{"start": 0, "end": 28}], "g": 0.9986670017242432}
+{"id": "trivia:2745", "labels": [{"start": 75, "end": 140}], "g": 0.8546711802482605}
+{"id": "trivia:2746", "labels": [{"start": 0, "end": 70}], "g": 0.40941959619522095}
+{"id": "trivia:2579", "labels": [], "g": 0.024943994358181953}
+{"id": "trivia:2582", "labels": [{"start": 0, "end": 8}], "g": 0.5345727801322937}
+{"id": "trivia:2583", "labels": [], "g": 0.029220106080174446}
+{"id": "trivia:2584", "labels": [], "g": 0.016620097681879997}
+{"id": "trivia:2585", "labels": [], "g": 0.09857649356126785}
+{"id": "trivia:2586", "labels": [], "g": 0.034745875746011734}
+{"id": "trivia:2590", "labels": [], "g": 0.020549040287733078}
+{"id": "trivia:2591", "labels": [], "g": 0.05860249698162079}
+{"id": "trivia:2592", "labels": [], "g": 0.014075499959290028}
+{"id": "trivia:2593", "labels": [{"start": 0, "end": 59}], "g": 0.9622315764427185}
+{"id": "trivia:2594", "labels": [], "g": 0.10992709547281265}
+{"id": "trivia:2595", "labels": [{"start": 0, "end": 27}], "g": 0.989345371723175}
+{"id": "trivia:2596", "labels": [], "g": 0.020231997594237328}
+{"id": "trivia:2597", "labels": [], "g": 0.022270534187555313}
+{"id": "trivia:2598", "labels": [], "g": 0.4323481023311615}
+{"id": "trivia:2600", "labels": [], "g": 0.01666896976530552}
+{"id": "trivia:2601", "labels": [], "g": 0.406947523355484}
+{"id": "trivia:2602", "labels": [{"start": 0, "end": 14}], "g": 0.501120388507843}
+{"id": "trivia:2603", "labels": [{"start": 0, "end": 77}], "g": 0.6996839046478271}
+{"id": "trivia:2604", "labels": [{"start": 0, "end": 64}], "g": 0.9182072281837463}
+{"id": "trivia:2605", "labels": [], "g": 0.01453508622944355}
+{"id": "trivia:2606", "labels": [], "g": 0.2729499936103821}
+{"id": "trivia:2607", "labels": [], "g": 0.24282218515872955}
+{"id": "trivia:2608", "labels": [{"start": 0, "end": 3}, {"start": 5, "end": 26}], "g": 0.4665641188621521}
+{"id": "trivia:2609", "labels": [{"start": 75, "end": 106}], "g": 0.5946154594421387}
+{"id": "trivia:2610", "labels": [{"start": 0, "end": 4}], "g": 0.5401985049247742}
+{"id": "trivia:2611", "labels": [{"start": 0, "end": 63}], "g": 0.7892079949378967}
+{"id": "trivia:2612", "labels": [], "g": 0.01914864592254162}
+{"id": "trivia:2613", "labels": [], "g": 0.016259603202342987}
+{"id": "trivia:2614", "labels": [], "g": 0.020716775208711624}
+{"id": "trivia:2615", "labels": [], "g": 0.03006325103342533}
+{"id": "trivia:2616", "labels": [], "g": 0.02890077605843544}
+{"id": "trivia:2617", "labels": [], "g": 0.06770586222410202}
+{"id": "trivia:2618", "labels": [{"start": 0, "end": 7}], "g": 0.4585954248905182}
+{"id": "trivia:2619", "labels": [], "g": 0.01879139244556427}
+{"id": "trivia:2620", "labels": [], "g": 0.013089724816381931}
+{"id": "trivia:2621", "labels": [{"start": 0, "end": 8}], "g": 0.7219104170799255}
+{"id": "trivia:2622", "labels": [], "g": 0.022918088361620903}
+{"id": "trivia:2623", "labels": [], "g": 0.015189983882009983}
+{"id": "trivia:2624", "labels": [], "g": 0.241925448179245}
+{"id": "trivia:2625", "labels": [], "g": 0.012337424792349339}
+{"id": "trivia:2626", "labels": [{"start": 0, "end": 52}], "g": 0.8681912422180176}
+{"id": "trivia:2627", "labels": [], "g": 0.15214817225933075}
+{"id": "trivia:2628", "labels": [], "g": 0.012714829295873642}
+{"id": "trivia:2629", "labels": [{"start": 0, "end": 69}], "g": 0.6293523907661438}
+{"id": "trivia:2630", "labels": [{"start": 0, "end": 34}], "g": 0.9076750874519348}
+{"id": "trivia:2631", "labels": [], "g": 0.478718638420105}
+{"id": "trivia:2632", "labels": [], "g": 0.019756346940994263}
+{"id": "trivia:2633", "labels": [], "g": 0.03981149569153786}
+{"id": "trivia:2634", "labels": [], "g": 0.021976089105010033}
+{"id": "trivia:2635", "labels": [], "g": 0.035853948444128036}
+{"id": "trivia:2636", "labels": [], "g": 0.021073058247566223}
+{"id": "trivia:2637", "labels": [], "g": 0.12581725418567657}
+{"id": "trivia:2638", "labels": [], "g": 0.018817029893398285}
+{"id": "trivia:2639", "labels": [], "g": 0.027579057961702347}
+{"id": "trivia:2640", "labels": [], "g": 0.01986745558679104}
+{"id": "trivia:2641", "labels": [], "g": 0.115517258644104}
+{"id": "trivia:2642", "labels": [], "g": 0.013873971067368984}
+{"id": "trivia:2643", "labels": [], "g": 0.03035115636885166}
+{"id": "trivia:2644", "labels": [], "g": 0.03333595022559166}
+{"id": "trivia:2645", "labels": [], "g": 0.018444135785102844}
+{"id": "trivia:2646", "labels": [{"start": 53, "end": 92}], "g": 0.4929351210594177}
+{"id": "trivia:2647", "labels": [], "g": 0.02737554721534252}
+{"id": "trivia:2648", "labels": [], "g": 0.20786626636981964}
+{"id": "trivia:2649", "labels": [], "g": 0.012037532404065132}
+{"id": "trivia:2650", "labels": [{"start": 0, "end": 50}], "g": 0.901536226272583}
+{"id": "trivia:2651", "labels": [], "g": 0.12907138466835022}
+{"id": "trivia:2652", "labels": [], "g": 0.3494639992713928}
+{"id": "trivia:2653", "labels": [], "g": 0.21930669248104095}
+{"id": "trivia:2654", "labels": [{"start": 24, "end": 58}], "g": 0.4880336821079254}
+{"id": "trivia:2655", "labels": [], "g": 0.1790505200624466}
+{"id": "trivia:2656", "labels": [{"start": 0, "end": 7}], "g": 0.4872037470340729}
+{"id": "trivia:2657", "labels": [], "g": 0.03366701677441597}
+{"id": "trivia:2658", "labels": [], "g": 0.01758604869246483}
+{"id": "trivia:2659", "labels": [{"start": 0, "end": 47}], "g": 0.822361409664154}
+{"id": "trivia:2660", "labels": [], "g": 0.015023375861346722}
+{"id": "trivia:2661", "labels": [], "g": 0.01401556096971035}
+{"id": "trivia:2662", "labels": [], "g": 0.021162521094083786}
+{"id": "trivia:2663", "labels": [], "g": 0.093924380838871}
+{"id": "trivia:2664", "labels": [], "g": 0.24809159338474274}
+{"id": "trivia:2665", "labels": [{"start": 0, "end": 45}], "g": 0.9144095182418823}
+{"id": "trivia:2666", "labels": [], "g": 0.015700459480285645}
+{"id": "trivia:2668", "labels": [{"start": 0, "end": 22}], "g": 0.6694151163101196}
+{"id": "trivia:2669", "labels": [], "g": 0.01954348012804985}
+{"id": "trivia:2670", "labels": [], "g": 0.015563888475298882}
+{"id": "trivia:2671", "labels": [], "g": 0.07807955145835876}
+{"id": "trivia:2673", "labels": [], "g": 0.1288735717535019}
+{"id": "trivia:2675", "labels": [], "g": 0.018948141485452652}
+{"id": "trivia:2676", "labels": [], "g": 0.09541504830121994}
+{"id": "trivia:2677", "labels": [], "g": 0.028514830395579338}
+{"id": "trivia:2678", "labels": [], "g": 0.02130080945789814}
+{"id": "trivia:2679", "labels": [], "g": 0.015977906063199043}
+{"id": "trivia:2680", "labels": [{"start": 0, "end": 29}], "g": 0.6982771754264832}
+{"id": "trivia:2681", "labels": [{"start": 0, "end": 35}], "g": 0.991339385509491}
+{"id": "trivia:2682", "labels": [], "g": 0.24272839725017548}
+{"id": "trivia:2683", "labels": [], "g": 0.018941396847367287}
+{"id": "trivia:2684", "labels": [], "g": 0.07501623034477234}
+{"id": "trivia:2685", "labels": [], "g": 0.016625655815005302}
+{"id": "trivia:2686", "labels": [{"start": 0, "end": 53}], "g": 0.6914111971855164}
+{"id": "trivia:2687", "labels": [], "g": 0.05595209822058678}
+{"id": "trivia:2688", "labels": [{"start": 0, "end": 8}], "g": 0.9158263802528381}
+{"id": "trivia:2689", "labels": [], "g": 0.035873860120773315}
+{"id": "trivia:2690", "labels": [], "g": 0.024259233847260475}
+{"id": "trivia:2691", "labels": [{"start": 0, "end": 54}], "g": 0.7861278057098389}
+{"id": "trivia:2692", "labels": [{"start": 0, "end": 56}], "g": 0.5043277144432068}
+{"id": "trivia:2693", "labels": [], "g": 0.15027622878551483}
+{"id": "trivia:2694", "labels": [{"start": 0, "end": 52}], "g": 0.94159334897995}
+{"id": "trivia:2695", "labels": [], "g": 0.01296441163867712}
+{"id": "trivia:2696", "labels": [], "g": 0.021524053066968918}
+{"id": "trivia:2697", "labels": [{"start": 0, "end": 56}], "g": 0.5330275297164917}
+{"id": "trivia:2698", "labels": [{"start": 0, "end": 19}], "g": 0.7692275643348694}
+{"id": "trivia:2699", "labels": [], "g": 0.02897334285080433}
+{"id": "trivia:2700", "labels": [{"start": 0, "end": 7}], "g": 0.7041333317756653}
+{"id": "trivia:2701", "labels": [{"start": 0, "end": 8}], "g": 0.7555481791496277}
+{"id": "trivia:2702", "labels": [], "g": 0.17239384353160858}
+{"id": "trivia:2703", "labels": [], "g": 0.45218631625175476}
+{"id": "trivia:2704", "labels": [{"start": 0, "end": 35}], "g": 0.7463541030883789}
+{"id": "trivia:2705", "labels": [{"start": 0, "end": 35}], "g": 0.8593937158584595}
+{"id": "trivia:2706", "labels": [], "g": 0.026364095509052277}
+{"id": "trivia:2707", "labels": [], "g": 0.18470729887485504}
+{"id": "trivia:2708", "labels": [], "g": 0.024394072592258453}
+{"id": "trivia:2709", "labels": [], "g": 0.019722985103726387}
+{"id": "trivia:2710", "labels": [], "g": 0.2851179242134094}
+{"id": "trivia:2711", "labels": [], "g": 0.017512338235974312}
+{"id": "trivia:2712", "labels": [{"start": 4, "end": 85}], "g": 0.4058580994606018}
+{"id": "trivia:2713", "labels": [], "g": 0.13495942950248718}
+{"id": "trivia:2714", "labels": [], "g": 0.2688399851322174}
+{"id": "trivia:2715", "labels": [], "g": 0.1724952757358551}
+{"id": "trivia:2716", "labels": [], "g": 0.017878731712698936}
+{"id": "trivia:2717", "labels": [{"start": 0, "end": 4}], "g": 0.994081437587738}
+{"id": "trivia:2718", "labels": [], "g": 0.06676002591848373}
+{"id": "trivia:2719", "labels": [], "g": 0.026630330830812454}
+{"id": "trivia:2720", "labels": [{"start": 0, "end": 42}], "g": 0.8457444906234741}
+{"id": "trivia:2721", "labels": [], "g": 0.01517579611390829}
+{"id": "trivia:2722", "labels": [], "g": 0.029419725760817528}
+{"id": "trivia:2723", "labels": [], "g": 0.01830616034567356}
+{"id": "trivia:2724", "labels": [], "g": 0.020862769335508347}
+{"id": "trivia:2726", "labels": [], "g": 0.2057330310344696}
+{"id": "trivia:2727", "labels": [{"start": 0, "end": 7}], "g": 0.5339273810386658}
+{"id": "trivia:2728", "labels": [], "g": 0.11643607169389725}
+{"id": "trivia:2729", "labels": [{"start": 0, "end": 109}], "g": 0.616179347038269}
+{"id": "trivia:2730", "labels": [{"start": 0, "end": 85}], "g": 0.909294843673706}
+{"id": "trivia:2731", "labels": [], "g": 0.019908998161554337}
+{"id": "trivia:2732", "labels": [], "g": 0.08923263102769852}
+{"id": "trivia:2733", "labels": [], "g": 0.015014607459306717}
+{"id": "trivia:2734", "labels": [], "g": 0.01742102950811386}
+{"id": "trivia:2735", "labels": [{"start": 0, "end": 75}], "g": 0.999983549118042}
+{"id": "trivia:2736", "labels": [], "g": 0.039509501308202744}
+{"id": "trivia:2737", "labels": [], "g": 0.017314840108156204}
+{"id": "trivia:2738", "labels": [], "g": 0.14921481907367706}
+{"id": "trivia:2739", "labels": [], "g": 0.01994101144373417}
+{"id": "trivia:2740", "labels": [], "g": 0.2696327567100525}
+{"id": "trivia:2741", "labels": [{"start": 0, "end": 14}], "g": 0.4417615234851837}
+{"id": "trivia:2742", "labels": [], "g": 0.017949240282177925}
+{"id": "trivia:2743", "labels": [], "g": 0.01930280402302742}
+{"id": "trivia:2744", "labels": [], "g": 0.20125925540924072}
+{"id": "trivia:2747", "labels": [{"start": 0, "end": 27}], "g": 0.6897479295730591}
+{"id": "trivia:2748", "labels": [], "g": 0.022243129089474678}
+{"id": "trivia:2749", "labels": [], "g": 0.014283020980656147}
+{"id": "trivia:2750", "labels": [], "g": 0.03509555384516716}
+{"id": "trivia:2751", "labels": [], "g": 0.019233407452702522}
+{"id": "trivia:2752", "labels": [{"start": 0, "end": 13}], "g": 0.7270912528038025}
+{"id": "trivia:2753", "labels": [{"start": 0, "end": 88}], "g": 0.7992482781410217}
+{"id": "trivia:2754", "labels": [], "g": 0.025198325514793396}
+{"id": "trivia:2755", "labels": [], "g": 0.09975354373455048}
+{"id": "trivia:2756", "labels": [{"start": 0, "end": 54}], "g": 0.515861988067627}
+{"id": "trivia:2757", "labels": [], "g": 0.04724622517824173}
+{"id": "trivia:2758", "labels": [], "g": 0.042996786534786224}
+{"id": "trivia:2759", "labels": [], "g": 0.06999445706605911}
+{"id": "trivia:2760", "labels": [], "g": 0.018155541270971298}
+{"id": "trivia:2761", "labels": [{"start": 0, "end": 7}], "g": 0.4995000660419464}
+{"id": "trivia:2762", "labels": [], "g": 0.6399702429771423}
+{"id": "trivia:2763", "labels": [{"start": 0, "end": 85}], "g": 0.4465886056423187}
+{"id": "trivia:2764", "labels": [{"start": 0, "end": 48}], "g": 0.9610445499420166}
+{"id": "trivia:2765", "labels": [], "g": 0.0667148306965828}
+{"id": "trivia:2766", "labels": [], "g": 0.05500916391611099}
+{"id": "trivia:2767", "labels": [], "g": 0.03531507030129433}
+{"id": "trivia:2768", "labels": [{"start": 0, "end": 10}], "g": 0.6697582602500916}
+{"id": "trivia:2769", "labels": [], "g": 0.024719782173633575}
+{"id": "trivia:2770", "labels": [{"start": 0, "end": 18}], "g": 0.5863522291183472}
+{"id": "trivia:2771", "labels": [{"start": 0, "end": 18}], "g": 0.5863522291183472}
+{"id": "trivia:2772", "labels": [{"start": 0, "end": 55}], "g": 0.6495568156242371}
+{"id": "trivia:2773", "labels": [{"start": 0, "end": 29}], "g": 0.7648545503616333}
+{"id": "trivia:2774", "labels": [], "g": 0.019249150529503822}
+{"id": "trivia:2775", "labels": [], "g": 0.6559111475944519}
+{"id": "trivia:2776", "labels": [], "g": 0.03333595022559166}
+{"id": "trivia:2777", "labels": [{"start": 0, "end": 101}], "g": 0.9285152554512024}
+{"id": "trivia:2778", "labels": [], "g": 0.08850935101509094}
+{"id": "trivia:2779", "labels": [], "g": 0.0710957869887352}
+{"id": "trivia:2780", "labels": [], "g": 0.10513666272163391}
+{"id": "trivia:2781", "labels": [{"start": 0, "end": 9}], "g": 0.8108057975769043}
+{"id": "trivia:2782", "labels": [{"start": 0, "end": 34}], "g": 0.9000574946403503}
+{"id": "trivia:2783", "labels": [], "g": 0.06996522098779678}
+{"id": "trivia:2784", "labels": [], "g": 0.01776553876698017}
+{"id": "trivia:2785", "labels": [{"start": 0, "end": 9}], "g": 0.9654222726821899}
+{"id": "trivia:2786", "labels": [], "g": 0.03538286313414574}
+{"id": "trivia:2787", "labels": [{"start": 0, "end": 77}], "g": 0.6547226905822754}
+{"id": "trivia:2788", "labels": [], "g": 0.39445462822914124}
+{"id": "trivia:2789", "labels": [{"start": 0, "end": 29}], "g": 0.8688694834709167}
+{"id": "trivia:2790", "labels": [], "g": 0.120101697742939}
+{"id": "trivia:2791", "labels": [], "g": 0.08593554049730301}
+{"id": "trivia:2792", "labels": [{"start": 0, "end": 8}], "g": 0.5345727801322937}
+{"id": "trivia:2793", "labels": [], "g": 0.014286928810179234}
+{"id": "trivia:2794", "labels": [], "g": 0.010597992688417435}
+{"id": "trivia:2795", "labels": [], "g": 0.06627734005451202}
+{"id": "trivia:2796", "labels": [{"start": 0, "end": 40}], "g": 0.8950989842414856}
+{"id": "trivia:2797", "labels": [], "g": 0.018161246553063393}
+{"id": "trivia:2798", "labels": [{"start": 0, "end": 8}], "g": 0.6446455717086792}
+{"id": "trivia:2799", "labels": [{"start": 131, "end": 156}, {"start": 164, "end": 226}], "g": 0.7435199618339539}
+{"id": "trivia:2800", "labels": [{"start": 0, "end": 13}], "g": 0.9928679466247559}
+{"id": "trivia:2801", "labels": [], "g": 0.17028926312923431}
+{"id": "trivia:2802", "labels": [{"start": 0, "end": 6}], "g": 0.8171149492263794}
+{"id": "trivia:2803", "labels": [], "g": 0.029220106080174446}
+{"id": "trivia:2804", "labels": [], "g": 0.06470987200737}
+{"id": "trivia:2805", "labels": [], "g": 0.018622124567627907}
+{"id": "trivia:2806", "labels": [], "g": 0.1064814105629921}
+{"id": "trivia:2809", "labels": [], "g": 0.2341645509004593}
+{"id": "trivia:2810", "labels": [], "g": 0.02027145028114319}
+{"id": "trivia:2811", "labels": [], "g": 0.33727267384529114}
+{"id": "trivia:2812", "labels": [{"start": 0, "end": 136}, {"start": 380, "end": 389}], "g": 0.8948217630386353}
+{"id": "trivia:2813", "labels": [], "g": 0.0196524728089571}
+{"id": "trivia:2814", "labels": [], "g": 0.030234748497605324}
+{"id": "trivia:2815", "labels": [], "g": 0.07628320157527924}
+{"id": "trivia:2816", "labels": [], "g": 0.08312860876321793}
+{"id": "trivia:2817", "labels": [], "g": 0.041247740387916565}
+{"id": "trivia:2818", "labels": [], "g": 0.09539321810007095}
+{"id": "trivia:2819", "labels": [], "g": 0.12577195465564728}
+{"id": "trivia:2820", "labels": [], "g": 0.01875731535255909}
+{"id": "trivia:2821", "labels": [{"start": 0, "end": 4}], "g": 0.6123049259185791}
+{"id": "trivia:2822", "labels": [{"start": 0, "end": 7}], "g": 0.4411103427410126}
+{"id": "trivia:2823", "labels": [{"start": 0, "end": 9}], "g": 0.8083726763725281}
+{"id": "trivia:2824", "labels": [], "g": 0.039549872279167175}
+{"id": "trivia:2825", "labels": [], "g": 0.048588044941425323}
+{"id": "trivia:2826", "labels": [{"start": 0, "end": 6}], "g": 0.7449352741241455}
+{"id": "trivia:2827", "labels": [{"start": 0, "end": 6}], "g": 0.660823404788971}
+{"id": "trivia:2828", "labels": [{"start": 0, "end": 9}], "g": 0.9385160803794861}
+{"id": "trivia:2829", "labels": [], "g": 0.32672935724258423}
+{"id": "trivia:2830", "labels": [{"start": 0, "end": 24}], "g": 0.9693936109542847}
+{"id": "trivia:2831", "labels": [], "g": 0.03397355228662491}
+{"id": "trivia:2832", "labels": [{"start": 0, "end": 8}], "g": 0.9777913689613342}
+{"id": "trivia:2833", "labels": [{"start": 0, "end": 7}], "g": 0.8932309746742249}
+{"id": "trivia:2834", "labels": [{"start": 0, "end": 7}], "g": 0.8898013830184937}
+{"id": "trivia:2835", "labels": [], "g": 0.3753001391887665}
+{"id": "trivia:2836", "labels": [], "g": 0.06934002786874771}
+{"id": "trivia:2837", "labels": [], "g": 0.14105907082557678}
+{"id": "trivia:2838", "labels": [], "g": 0.018509771674871445}
+{"id": "trivia:2839", "labels": [{"start": 0, "end": 60}], "g": 0.8896192908287048}
+{"id": "trivia:2840", "labels": [], "g": 0.3004462718963623}
+{"id": "trivia:2841", "labels": [{"start": 0, "end": 85}], "g": 0.939307451248169}
+{"id": "trivia:2842", "labels": [{"start": 0, "end": 8}], "g": 0.7894935607910156}
+{"id": "trivia:2843", "labels": [{"start": 0, "end": 24}], "g": 0.8490346074104309}
+{"id": "trivia:2844", "labels": [], "g": 0.12602561712265015}
+{"id": "trivia:2845", "labels": [{"start": 0, "end": 65}], "g": 0.9352819919586182}
+{"id": "trivia:2846", "labels": [{"start": 0, "end": 4}], "g": 0.8430614471435547}
+{"id": "trivia:2847", "labels": [{"start": 0, "end": 39}], "g": 0.9752286672592163}
+{"id": "trivia:2848", "labels": [{"start": 0, "end": 3}], "g": 0.8710071444511414}
+{"id": "trivia:2849", "labels": [{"start": 0, "end": 40}], "g": 0.8440120816230774}
+{"id": "trivia:2850", "labels": [{"start": 0, "end": 5}], "g": 0.9873407483100891}
+{"id": "trivia:2851", "labels": [], "g": 0.022381551563739777}
+{"id": "trivia:2852", "labels": [], "g": 0.2003239542245865}
+{"id": "trivia:2853", "labels": [{"start": 0, "end": 56}], "g": 0.9985647797584534}
+{"id": "trivia:2854", "labels": [{"start": 0, "end": 44}], "g": 0.8256868124008179}
+{"id": "trivia:2855", "labels": [{"start": 0, "end": 18}], "g": 0.7774578332901001}
+{"id": "trivia:2856", "labels": [], "g": 0.02242099866271019}
+{"id": "trivia:2857", "labels": [{"start": 0, "end": 54}], "g": 0.9172345399856567}
+{"id": "trivia:2858", "labels": [], "g": 0.05136769264936447}
+{"id": "trivia:2859", "labels": [], "g": 0.23335322737693787}
+{"id": "trivia:2860", "labels": [], "g": 0.023882653564214706}
+{"id": "trivia:2861", "labels": [{"start": 0, "end": 64}], "g": 0.9876340627670288}
+{"id": "trivia:2862", "labels": [], "g": 0.9403698444366455}
+{"id": "trivia:2863", "labels": [{"start": 0, "end": 7}], "g": 0.8184768557548523}
+{"id": "trivia:2864", "labels": [{"start": 0, "end": 5}], "g": 0.6145169138908386}
+{"id": "trivia:2865", "labels": [], "g": 0.028915252536535263}
+{"id": "trivia:2866", "labels": [], "g": 0.013089724816381931}
+{"id": "trivia:2867", "labels": [], "g": 0.01453508622944355}
+{"id": "trivia:2868", "labels": [{"start": 0, "end": 12}], "g": 0.7443079948425293}
+{"id": "trivia:2869", "labels": [], "g": 0.01816537044942379}
+{"id": "trivia:2870", "labels": [{"start": 0, "end": 4}], "g": 0.948560357093811}
+{"id": "trivia:2871", "labels": [], "g": 0.014942200854420662}
+{"id": "trivia:2872", "labels": [{"start": 0, "end": 41}], "g": 0.9858890175819397}
+{"id": "trivia:2873", "labels": [{"start": 0, "end": 19}], "g": 0.784797191619873}
+{"id": "trivia:2874", "labels": [{"start": 0, "end": 60}], "g": 0.5068790912628174}
+{"id": "trivia:2875", "labels": [], "g": 0.6610957980155945}
+{"id": "trivia:2876", "labels": [{"start": 0, "end": 7}], "g": 0.6753392815589905}
+{"id": "trivia:2877", "labels": [], "g": 0.022076362743973732}
+{"id": "trivia:2878", "labels": [{"start": 0, "end": 7}], "g": 0.8640264272689819}
+{"id": "trivia:2879", "labels": [], "g": 0.5837599039077759}
+{"id": "trivia:2880", "labels": [], "g": 0.08412584662437439}
+{"id": "trivia:2881", "labels": [{"start": 0, "end": 115}], "g": 0.8210701942443848}
+{"id": "trivia:2882", "labels": [], "g": 0.6456776857376099}
+{"id": "trivia:2883", "labels": [], "g": 0.03807094320654869}
+{"id": "trivia:2884", "labels": [{"start": 0, "end": 109}], "g": 0.9636486768722534}
+{"id": "trivia:2885", "labels": [], "g": 0.6069120168685913}
+{"id": "trivia:2886", "labels": [{"start": 0, "end": 5}], "g": 0.6904215216636658}
+{"id": "trivia:2887", "labels": [], "g": 0.014251750893890858}
+{"id": "trivia:2888", "labels": [{"start": 0, "end": 60}], "g": 0.9595991969108582}
+{"id": "trivia:2889", "labels": [], "g": 0.6351298093795776}
+{"id": "trivia:2890", "labels": [], "g": 0.2005869746208191}
+{"id": "trivia:2891", "labels": [{"start": 0, "end": 9}], "g": 0.7366678714752197}
+{"id": "trivia:2892", "labels": [], "g": 0.6661540269851685}
+{"id": "trivia:2893", "labels": [{"start": 0, "end": 6}], "g": 0.9501365423202515}
+{"id": "trivia:2894", "labels": [], "g": 0.03205103054642677}
+{"id": "trivia:2895", "labels": [], "g": 0.5226072072982788}
+{"id": "trivia:2896", "labels": [], "g": 0.7655287981033325}
+{"id": "trivia:2897", "labels": [], "g": 0.6651577949523926}
+{"id": "trivia:2898", "labels": [], "g": 0.25414496660232544}
+{"id": "trivia:2899", "labels": [], "g": 0.19543004035949707}
+{"id": "trivia:2900", "labels": [{"start": 0, "end": 45}], "g": 0.929832935333252}
+{"id": "trivia:2901", "labels": [{"start": 0, "end": 8}], "g": 0.9938551783561707}
+{"id": "trivia:2902", "labels": [], "g": 0.6525912880897522}
+{"id": "trivia:2903", "labels": [{"start": 0, "end": 54}], "g": 0.9291098713874817}
+{"id": "trivia:2904", "labels": [{"start": 0, "end": 8}], "g": 0.9617264270782471}
+{"id": "trivia:2905", "labels": [], "g": 0.8646208643913269}
+{"id": "trivia:2906", "labels": [], "g": 0.7964388132095337}
+{"id": "trivia:2907", "labels": [{"start": 0, "end": 8}], "g": 0.9411172270774841}
+{"id": "trivia:2908", "labels": [], "g": 0.6698150038719177}
+{"id": "trivia:2909", "labels": [{"start": 0, "end": 8}], "g": 0.7555481791496277}
+{"id": "trivia:2910", "labels": [{"start": 0, "end": 3}], "g": 0.6999844908714294}
+{"id": "trivia:2911", "labels": [], "g": 0.023729829117655754}
+{"id": "trivia:2912", "labels": [{"start": 0, "end": 24}], "g": 0.5938202738761902}
+{"id": "trivia:2913", "labels": [{"start": 0, "end": 92}], "g": 0.5559735298156738}
+{"id": "trivia:2914", "labels": [], "g": 0.012037532404065132}
+{"id": "trivia:2915", "labels": [], "g": 0.012037532404065132}
+{"id": "trivia:2916", "labels": [{"start": 0, "end": 7}], "g": 0.995349109172821}
+{"id": "trivia:2917", "labels": [{"start": 0, "end": 45}], "g": 0.5879062414169312}
+{"id": "trivia:2918", "labels": [], "g": 0.3481321632862091}
+{"id": "trivia:2919", "labels": [], "g": 0.22431683540344238}
+{"id": "trivia:2920", "labels": [{"start": 0, "end": 109}], "g": 0.9958071708679199}
+{"id": "trivia:2921", "labels": [{"start": 0, "end": 44}], "g": 0.9976993203163147}
+{"id": "trivia:2922", "labels": [{"start": 0, "end": 3}], "g": 0.9233599901199341}
+{"id": "trivia:2923", "labels": [{"start": 0, "end": 16}], "g": 0.8365349769592285}
+{"id": "trivia:2924", "labels": [{"start": 0, "end": 12}], "g": 0.8825780749320984}
+{"id": "trivia:2925", "labels": [{"start": 0, "end": 80}], "g": 0.9233822226524353}
+{"id": "trivia:2926", "labels": [{"start": 24, "end": 77}], "g": 0.6595499515533447}
+{"id": "trivia:2927", "labels": [{"start": 0, "end": 91}], "g": 0.4913201630115509}
+{"id": "trivia:2928", "labels": [], "g": 0.1353614330291748}
+{"id": "trivia:2929", "labels": [{"start": 0, "end": 32}], "g": 0.8886682391166687}
+{"id": "trivia:2930", "labels": [], "g": 0.08672313392162323}
+{"id": "trivia:2931", "labels": [{"start": 0, "end": 9}], "g": 0.5660389065742493}
+{"id": "trivia:2932", "labels": [], "g": 0.05288916453719139}
+{"id": "trivia:2933", "labels": [], "g": 0.035898711532354355}
+{"id": "trivia:2934", "labels": [], "g": 0.046800222247838974}
+{"id": "trivia:2935", "labels": [{"start": 0, "end": 8}], "g": 0.6546177268028259}
+{"id": "trivia:2936", "labels": [{"start": 0, "end": 11}], "g": 0.9868006706237793}
+{"id": "trivia:2937", "labels": [{"start": 0, "end": 15}], "g": 0.9586194157600403}
+{"id": "trivia:2938", "labels": [], "g": 0.02692495286464691}
+{"id": "trivia:2939", "labels": [{"start": 0, "end": 17}], "g": 0.9411625266075134}
+{"id": "trivia:2940", "labels": [{"start": 0, "end": 8}], "g": 0.8155435919761658}
+{"id": "trivia:2941", "labels": [], "g": 0.37054505944252014}
+{"id": "trivia:2942", "labels": [{"start": 0, "end": 28}], "g": 0.980022132396698}
+{"id": "trivia:2943", "labels": [{"start": 0, "end": 48}], "g": 0.9638891816139221}
+{"id": "trivia:2944", "labels": [], "g": 0.657871425151825}
+{"id": "trivia:2945", "labels": [], "g": 0.12232398241758347}
+{"id": "trivia:2946", "labels": [], "g": 0.055762991309165955}
+{"id": "trivia:2947", "labels": [], "g": 0.32662931084632874}
+{"id": "trivia:2948", "labels": [], "g": 0.062013693153858185}
+{"id": "trivia:2949", "labels": [{"start": 82, "end": 93}], "g": 0.40435534715652466}
+{"id": "trivia:2950", "labels": [], "g": 0.04732349142432213}
+{"id": "trivia:2951", "labels": [{"start": 0, "end": 8}], "g": 0.9587923884391785}
+{"id": "trivia:2952", "labels": [], "g": 0.5522398352622986}
+{"id": "trivia:2953", "labels": [{"start": 0, "end": 16}], "g": 0.9252102971076965}
+{"id": "trivia:2954", "labels": [], "g": 0.6488125920295715}
+{"id": "trivia:2955", "labels": [], "g": 0.028358595445752144}
+{"id": "trivia:2956", "labels": [], "g": 0.024394072592258453}
+{"id": "trivia:2957", "labels": [], "g": 0.014232504181563854}
+{"id": "trivia:2958", "labels": [], "g": 0.13548119366168976}
+{"id": "trivia:2959", "labels": [], "g": 0.07311294972896576}
+{"id": "trivia:2960", "labels": [], "g": 0.019983960315585136}
+{"id": "trivia:2961", "labels": [], "g": 0.14642935991287231}
+{"id": "trivia:2962", "labels": [], "g": 0.014229679480195045}
+{"id": "trivia:2963", "labels": [], "g": 0.00922481156885624}
+{"id": "trivia:2964", "labels": [], "g": 0.032434865832328796}
+{"id": "trivia:2965", "labels": [], "g": 0.02066665142774582}
+{"id": "trivia:2966", "labels": [], "g": 0.093924380838871}
+{"id": "trivia:2967", "labels": [], "g": 0.020792923867702484}
+{"id": "trivia:2968", "labels": [], "g": 0.022885994985699654}
+{"id": "trivia:2969", "labels": [], "g": 0.1708717793226242}
+{"id": "trivia:2970", "labels": [], "g": 0.05424745753407478}
+{"id": "trivia:2971", "labels": [], "g": 0.0669744685292244}
+{"id": "trivia:2972", "labels": [], "g": 0.36561599373817444}
+{"id": "trivia:2973", "labels": [], "g": 0.018317360430955887}
+{"id": "trivia:2974", "labels": [], "g": 0.04404491186141968}
+{"id": "trivia:2975", "labels": [], "g": 0.010553994216024876}
+{"id": "trivia:2976", "labels": [], "g": 0.10869145393371582}
+{"id": "trivia:2977", "labels": [], "g": 0.021616090089082718}
+{"id": "trivia:2978", "labels": [], "g": 0.07161767780780792}
+{"id": "trivia:2979", "labels": [], "g": 0.02114528976380825}
+{"id": "trivia:2980", "labels": [], "g": 0.031220445409417152}
+{"id": "trivia:2981", "labels": [], "g": 0.02551860734820366}
+{"id": "trivia:2982", "labels": [], "g": 0.03482357785105705}
+{"id": "trivia:2983", "labels": [], "g": 0.02130354568362236}
+{"id": "trivia:2984", "labels": [], "g": 0.03690284490585327}
+{"id": "trivia:2985", "labels": [{"start": 0, "end": 45}], "g": 0.7428404092788696}
+{"id": "trivia:2986", "labels": [], "g": 0.028917992487549782}
+{"id": "trivia:2987", "labels": [], "g": 0.04596634581685066}
+{"id": "trivia:2988", "labels": [{"start": 0, "end": 7}, {"start": 10, "end": 19}], "g": 0.9166682362556458}
+{"id": "trivia:2989", "labels": [], "g": 0.014075499959290028}
+{"id": "trivia:2990", "labels": [], "g": 0.022586626932024956}
+{"id": "trivia:2991", "labels": [], "g": 0.016175758093595505}
+{"id": "trivia:2992", "labels": [{"start": 0, "end": 21}], "g": 0.7629408836364746}
+{"id": "trivia:2993", "labels": [], "g": 0.17842014133930206}
+{"id": "trivia:2994", "labels": [], "g": 0.012337424792349339}
+{"id": "trivia:2995", "labels": [], "g": 0.012337424792349339}
+{"id": "trivia:2996", "labels": [], "g": 0.2666827142238617}
+{"id": "trivia:2997", "labels": [], "g": 0.019163934513926506}
+{"id": "trivia:2998", "labels": [], "g": 0.03722153976559639}
+{"id": "trivia:2999", "labels": [], "g": 0.08380693942308426}
+{"id": "trivia:3000", "labels": [], "g": 0.0789409652352333}
+{"id": "trivia:3001", "labels": [], "g": 0.46641188859939575}
+{"id": "trivia:3002", "labels": [], "g": 0.021778209134936333}
+{"id": "trivia:3003", "labels": [{"start": 4, "end": 21}, {"start": 28, "end": 59}, {"start": 62, "end": 72}], "g": 0.6774683594703674}
+{"id": "trivia:3004", "labels": [], "g": 0.02782830037176609}
+{"id": "trivia:3005", "labels": [], "g": 0.05917954072356224}
+{"id": "trivia:3006", "labels": [], "g": 0.058607663959264755}
+{"id": "trivia:3007", "labels": [], "g": 0.027595601975917816}
+{"id": "trivia:3008", "labels": [], "g": 0.050212372094392776}
+{"id": "trivia:3009", "labels": [], "g": 0.35130739212036133}
+{"id": "trivia:3010", "labels": [], "g": 0.02137463167309761}
+{"id": "trivia:3011", "labels": [], "g": 0.021827736869454384}
+{"id": "trivia:3012", "labels": [], "g": 0.032578349113464355}
+{"id": "trivia:3013", "labels": [], "g": 0.020718511193990707}
+{"id": "trivia:3014", "labels": [], "g": 0.02966371364891529}
+{"id": "trivia:3015", "labels": [{"start": 0, "end": 8}], "g": 0.9605077505111694}
+{"id": "trivia:3016", "labels": [], "g": 0.028483575209975243}
+{"id": "trivia:3017", "labels": [], "g": 0.02791576460003853}
+{"id": "trivia:3018", "labels": [], "g": 0.023447595536708832}
+{"id": "trivia:3019", "labels": [], "g": 0.05595209822058678}
+{"id": "trivia:3020", "labels": [], "g": 0.3944207727909088}
+{"id": "trivia:3021", "labels": [], "g": 0.019146250560879707}
+{"id": "trivia:3022", "labels": [{"start": 0, "end": 12}], "g": 0.5370491147041321}
+{"id": "trivia:3023", "labels": [{"start": 0, "end": 33}], "g": 0.9999854564666748}
+{"id": "trivia:3024", "labels": [], "g": 0.6279689073562622}
+{"id": "trivia:3025", "labels": [], "g": 0.09541504830121994}
+{"id": "trivia:3026", "labels": [{"start": 0, "end": 8}], "g": 0.39245927333831787}
+{"id": "trivia:3027", "labels": [], "g": 0.22909393906593323}
+{"id": "trivia:3028", "labels": [], "g": 0.3892619013786316}
+{"id": "trivia:3029", "labels": [], "g": 0.02480621635913849}
+{"id": "trivia:3030", "labels": [{"start": 0, "end": 13}], "g": 0.4584290385246277}
+{"id": "trivia:3031", "labels": [], "g": 0.3257474899291992}
+{"id": "trivia:3032", "labels": [], "g": 0.04030946269631386}
+{"id": "trivia:3033", "labels": [], "g": 0.02623358927667141}
+{"id": "trivia:3034", "labels": [], "g": 0.019167739897966385}
+{"id": "trivia:3035", "labels": [{"start": 0, "end": 23}], "g": 0.8046955466270447}
+{"id": "trivia:3036", "labels": [], "g": 0.3761962056159973}
+{"id": "trivia:3037", "labels": [{"start": 0, "end": 88}], "g": 0.7821556925773621}
+{"id": "trivia:3038", "labels": [{"start": 0, "end": 4}], "g": 0.5998642444610596}
+{"id": "trivia:3039", "labels": [], "g": 0.20696108043193817}
+{"id": "trivia:3040", "labels": [], "g": 0.3726256489753723}
+{"id": "trivia:3041", "labels": [], "g": 0.043257907032966614}
+{"id": "trivia:3042", "labels": [{"start": 2, "end": 16}, {"start": 54, "end": 132}], "g": 0.8055296540260315}
+{"id": "trivia:3043", "labels": [], "g": 0.01909083127975464}
+{"id": "trivia:3044", "labels": [], "g": 0.2877490520477295}
+{"id": "trivia:3045", "labels": [], "g": 0.020615538582205772}
+{"id": "trivia:3046", "labels": [], "g": 0.16255627572536469}
+{"id": "trivia:3047", "labels": [{"start": 0, "end": 82}], "g": 0.9122563600540161}
+{"id": "trivia:3048", "labels": [], "g": 0.2772574722766876}
+{"id": "trivia:3049", "labels": [], "g": 0.062075670808553696}
+{"id": "trivia:3050", "labels": [], "g": 0.03981149569153786}
+{"id": "trivia:3051", "labels": [], "g": 0.015516630373895168}
+{"id": "trivia:3052", "labels": [{"start": 0, "end": 5}], "g": 0.46291983127593994}
+{"id": "trivia:3053", "labels": [{"start": 0, "end": 41}], "g": 0.7009328603744507}
+{"id": "trivia:3054", "labels": [{"start": 0, "end": 75}], "g": 0.9999825954437256}
+{"id": "trivia:3055", "labels": [], "g": 0.08153463155031204}
+{"id": "trivia:3056", "labels": [], "g": 0.24661006033420563}
+{"id": "trivia:3057", "labels": [{"start": 0, "end": 12}], "g": 0.554648756980896}
+{"id": "trivia:3058", "labels": [], "g": 0.13692228496074677}
+{"id": "trivia:3059", "labels": [], "g": 0.0685608759522438}
+{"id": "trivia:3060", "labels": [], "g": 0.040087733417749405}
+{"id": "trivia:3061", "labels": [{"start": 0, "end": 3}], "g": 0.5241081714630127}
+{"id": "trivia:3062", "labels": [], "g": 0.07077497988939285}
+{"id": "trivia:3063", "labels": [], "g": 0.022207312285900116}
+{"id": "trivia:3064", "labels": [{"start": 54, "end": 68}], "g": 0.5364543199539185}
+{"id": "trivia:3065", "labels": [], "g": 0.03163057938218117}
+{"id": "trivia:3066", "labels": [{"start": 0, "end": 4}], "g": 0.7892972826957703}
+{"id": "trivia:3067", "labels": [], "g": 0.021806951612234116}
+{"id": "trivia:3068", "labels": [], "g": 0.02467094175517559}
+{"id": "trivia:3069", "labels": [], "g": 0.017512338235974312}
+{"id": "trivia:3070", "labels": [{"start": 0, "end": 109}], "g": 0.8950653672218323}
+{"id": "trivia:3071", "labels": [], "g": 0.04153142496943474}
+{"id": "trivia:3072", "labels": [], "g": 0.3824318051338196}
+{"id": "trivia:3073", "labels": [], "g": 0.631462812423706}
+{"id": "trivia:3074", "labels": [{"start": 0, "end": 52}], "g": 0.8849523067474365}
+{"id": "trivia:3075", "labels": [{"start": 0, "end": 9}], "g": 0.7652384638786316}
+{"id": "trivia:3076", "labels": [], "g": 0.14919812977313995}
+{"id": "trivia:3077", "labels": [], "g": 0.017468973994255066}
+{"id": "trivia:3078", "labels": [], "g": 0.01808145083487034}
+{"id": "trivia:3079", "labels": [], "g": 0.017878731712698936}
+{"id": "trivia:3080", "labels": [], "g": 0.12063628435134888}
+{"id": "trivia:3081", "labels": [], "g": 0.03631727397441864}
+{"id": "trivia:3082", "labels": [], "g": 0.6395362019538879}
+{"id": "trivia:3083", "labels": [{"start": 0, "end": 46}], "g": 0.39580440521240234}
+{"id": "trivia:3084", "labels": [], "g": 0.020604349672794342}
+{"id": "trivia:3085", "labels": [], "g": 0.1312883198261261}
+{"id": "trivia:3086", "labels": [], "g": 0.03753450885415077}
+{"id": "trivia:3087", "labels": [{"start": 0, "end": 5}], "g": 0.6513463854789734}
+{"id": "trivia:3088", "labels": [], "g": 0.16193747520446777}
+{"id": "trivia:3089", "labels": [{"start": 0, "end": 61}], "g": 0.8061136603355408}
+{"id": "trivia:3090", "labels": [{"start": 0, "end": 25}], "g": 0.5721917748451233}
+{"id": "trivia:3091", "labels": [], "g": 0.019455455243587494}
+{"id": "trivia:3092", "labels": [], "g": 0.03273038566112518}
+{"id": "trivia:3093", "labels": [], "g": 0.16179592907428741}
+{"id": "trivia:3094", "labels": [], "g": 0.0355224683880806}
+{"id": "trivia:3095", "labels": [{"start": 0, "end": 48}], "g": 0.9999529123306274}
+{"id": "trivia:3096", "labels": [{"start": 0, "end": 136}], "g": 0.8377811312675476}
+{"id": "trivia:3097", "labels": [{"start": 0, "end": 50}], "g": 0.983184278011322}
+{"id": "trivia:3098", "labels": [{"start": 27, "end": 71}], "g": 0.5416299700737}
+{"id": "trivia:3099", "labels": [], "g": 0.3423497974872589}
+{"id": "trivia:3100", "labels": [], "g": 0.03389313817024231}
+{"id": "trivia:3101", "labels": [{"start": 31, "end": 108}, {"start": 117, "end": 146}], "g": 0.8362575173377991}
+{"id": "trivia:3102", "labels": [], "g": 0.05801321566104889}
+{"id": "trivia:3103", "labels": [], "g": 0.021524053066968918}
+{"id": "trivia:3104", "labels": [], "g": 0.015980860218405724}
+{"id": "trivia:3105", "labels": [{"start": 0, "end": 87}], "g": 0.7992649078369141}
+{"id": "trivia:3106", "labels": [{"start": 0, "end": 6}], "g": 0.5970569252967834}
+{"id": "trivia:3107", "labels": [], "g": 0.1028706356883049}
+{"id": "trivia:3108", "labels": [{"start": 0, "end": 19}], "g": 0.8210705518722534}
+{"id": "trivia:3109", "labels": [], "g": 0.6547131538391113}
+{"id": "trivia:3110", "labels": [], "g": 0.022965913638472557}
+{"id": "trivia:3111", "labels": [], "g": 0.01175595074892044}
+{"id": "trivia:3112", "labels": [], "g": 0.013389743864536285}
+{"id": "trivia:3113", "labels": [], "g": 0.02844312973320484}
+{"id": "trivia:3114", "labels": [], "g": 0.04911224916577339}
+{"id": "trivia:3115", "labels": [], "g": 0.015577043406665325}
+{"id": "trivia:3116", "labels": [], "g": 0.01867637410759926}
+{"id": "trivia:3117", "labels": [], "g": 0.046084675937891006}
+{"id": "trivia:3118", "labels": [], "g": 0.024293700233101845}
+{"id": "trivia:3119", "labels": [], "g": 0.07099347561597824}
+{"id": "trivia:3120", "labels": [], "g": 0.02872273698449135}
+{"id": "trivia:3121", "labels": [], "g": 0.02583569847047329}
+{"id": "trivia:3122", "labels": [], "g": 0.033419299870729446}
+{"id": "trivia:3123", "labels": [{"start": 149, "end": 177}], "g": 0.41338852047920227}
+{"id": "trivia:3124", "labels": [{"start": 0, "end": 8}], "g": 0.9971568584442139}
+{"id": "trivia:3125", "labels": [], "g": 0.024873381480574608}
+{"id": "trivia:3126", "labels": [], "g": 0.3202284276485443}
+{"id": "trivia:3127", "labels": [{"start": 0, "end": 19}], "g": 0.9149317145347595}
+{"id": "trivia:3128", "labels": [{"start": 75, "end": 123}], "g": 0.9691495895385742}
+{"id": "trivia:3129", "labels": [], "g": 0.028371302410960197}
+{"id": "trivia:3130", "labels": [{"start": 0, "end": 46}], "g": 0.9451361894607544}
+{"id": "trivia:3131", "labels": [{"start": 0, "end": 93}], "g": 0.5789763927459717}
+{"id": "trivia:3132", "labels": [], "g": 0.22957675158977509}
+{"id": "trivia:3133", "labels": [{"start": 0, "end": 17}], "g": 0.9990463852882385}
+{"id": "trivia:3134", "labels": [{"start": 0, "end": 51}], "g": 0.9961828589439392}
+{"id": "trivia:3135", "labels": [{"start": 0, "end": 9}], "g": 0.7406217455863953}
+{"id": "trivia:3136", "labels": [], "g": 0.015575062483549118}
+{"id": "trivia:3137", "labels": [], "g": 0.8332147002220154}
+{"id": "trivia:3138", "labels": [], "g": 0.021411648020148277}
+{"id": "trivia:3139", "labels": [{"start": 0, "end": 94}], "g": 0.6829999089241028}
+{"id": "trivia:3140", "labels": [{"start": 0, "end": 28}], "g": 0.6813719868659973}
+{"id": "trivia:3141", "labels": [], "g": 0.39117884635925293}
+{"id": "trivia:3142", "labels": [{"start": 0, "end": 8}], "g": 0.9970882534980774}
+{"id": "trivia:3143", "labels": [], "g": 0.031489402055740356}
+{"id": "trivia:3144", "labels": [{"start": 0, "end": 11}], "g": 0.7095142602920532}
+{"id": "trivia:3145", "labels": [{"start": 0, "end": 22}], "g": 0.991533100605011}
+{"id": "trivia:3146", "labels": [{"start": 0, "end": 79}], "g": 0.8252580761909485}
+{"id": "trivia:3147", "labels": [{"start": 0, "end": 3}], "g": 0.5928305983543396}
+{"id": "trivia:3148", "labels": [], "g": 0.06622902303934097}
+{"id": "trivia:3149", "labels": [], "g": 0.08717558532953262}
+{"id": "trivia:3150", "labels": [], "g": 0.02266629971563816}
+{"id": "trivia:3151", "labels": [{"start": 0, "end": 50}], "g": 0.942020833492279}
+{"id": "trivia:3152", "labels": [{"start": 0, "end": 9}], "g": 0.9806751608848572}
+{"id": "trivia:3153", "labels": [{"start": 0, "end": 66}], "g": 0.9729580879211426}
+{"id": "trivia:3154", "labels": [], "g": 0.035946257412433624}
+{"id": "trivia:3155", "labels": [], "g": 0.18562571704387665}
+{"id": "trivia:3156", "labels": [], "g": 0.5996551513671875}
+{"id": "trivia:3157", "labels": [], "g": 0.017588594928383827}
+{"id": "trivia:3158", "labels": [{"start": 0, "end": 55}], "g": 0.913523256778717}
+{"id": "trivia:3159", "labels": [{"start": 0, "end": 7}], "g": 0.9648606181144714}
+{"id": "trivia:3160", "labels": [{"start": 0, "end": 102}], "g": 0.7020770907402039}
+{"id": "trivia:3161", "labels": [{"start": 0, "end": 23}], "g": 0.8427687287330627}
+{"id": "trivia:3162", "labels": [], "g": 0.026348285377025604}
+{"id": "trivia:3163", "labels": [{"start": 0, "end": 10}], "g": 0.9932708144187927}
+{"id": "trivia:3164", "labels": [], "g": 0.014394298195838928}
+{"id": "trivia:3165", "labels": [], "g": 0.022394828498363495}
+{"id": "trivia:3166", "labels": [], "g": 0.04731614142656326}
+{"id": "trivia:3167", "labels": [], "g": 0.021044353023171425}
+{"id": "trivia:3168", "labels": [{"start": 0, "end": 22}], "g": 0.8473463654518127}
+{"id": "trivia:3169", "labels": [], "g": 0.03958144783973694}
+{"id": "trivia:3170", "labels": [{"start": 0, "end": 7}], "g": 0.7341422438621521}
+{"id": "trivia:3171", "labels": [], "g": 0.2638825476169586}
+{"id": "trivia:3172", "labels": [], "g": 0.05552370101213455}
+{"id": "trivia:3173", "labels": [{"start": 0, "end": 64}], "g": 0.8595487475395203}
+{"id": "trivia:3174", "labels": [], "g": 0.8037869334220886}
+{"id": "trivia:3175", "labels": [{"start": 0, "end": 58}], "g": 0.7955725193023682}
+{"id": "trivia:3176", "labels": [{"start": 4, "end": 86}], "g": 0.8146668076515198}
+{"id": "trivia:3177", "labels": [{"start": 0, "end": 47}], "g": 0.9680846929550171}
+{"id": "trivia:3178", "labels": [], "g": 0.218409463763237}
+{"id": "trivia:3179", "labels": [{"start": 0, "end": 84}], "g": 0.951742947101593}
+{"id": "trivia:3180", "labels": [{"start": 0, "end": 78}], "g": 0.9807305335998535}
+{"id": "trivia:3181", "labels": [], "g": 0.12319100648164749}
+{"id": "trivia:3182", "labels": [], "g": 0.17056933045387268}
+{"id": "trivia:3183", "labels": [], "g": 0.41525569558143616}
+{"id": "trivia:3184", "labels": [{"start": 0, "end": 5}], "g": 0.6946357488632202}
+{"id": "trivia:3185", "labels": [], "g": 0.14263778924942017}
+{"id": "trivia:3186", "labels": [], "g": 0.40098094940185547}
+{"id": "trivia:3187", "labels": [], "g": 0.20125925540924072}
+{"id": "trivia:3188", "labels": [], "g": 0.016556283459067345}
+{"id": "trivia:3189", "labels": [], "g": 0.012828397564589977}
+{"id": "trivia:3190", "labels": [], "g": 0.02423866093158722}
+{"id": "trivia:3191", "labels": [], "g": 0.014146912842988968}
+{"id": "trivia:3192", "labels": [], "g": 0.02335689403116703}
+{"id": "trivia:3193", "labels": [], "g": 0.015001087449491024}
+{"id": "trivia:3194", "labels": [], "g": 0.16435565054416656}
+{"id": "trivia:3195", "labels": [], "g": 0.02829546295106411}
+{"id": "trivia:3196", "labels": [], "g": 0.024374578148126602}
+{"id": "trivia:3197", "labels": [], "g": 0.052429698407649994}
+{"id": "trivia:3198", "labels": [], "g": 0.028988324105739594}
+{"id": "trivia:3199", "labels": [], "g": 0.02625206857919693}
+{"id": "trivia:3200", "labels": [], "g": 0.018141096457839012}
+{"id": "trivia:3201", "labels": [], "g": 0.05268213152885437}
+{"id": "trivia:3202", "labels": [], "g": 0.04726260527968407}
+{"id": "trivia:3203", "labels": [], "g": 0.027602223679423332}
+{"id": "trivia:3204", "labels": [], "g": 0.0286275502294302}
+{"id": "trivia:3205", "labels": [], "g": 0.19677697122097015}
+{"id": "trivia:3206", "labels": [], "g": 0.03704962506890297}
+{"id": "trivia:3207", "labels": [], "g": 0.030406508594751358}
+{"id": "trivia:3208", "labels": [], "g": 0.028289206326007843}
+{"id": "trivia:3209", "labels": [], "g": 0.02540670894086361}
+{"id": "trivia:3210", "labels": [], "g": 0.14927391707897186}
+{"id": "trivia:3211", "labels": [], "g": 0.028630580753087997}
+{"id": "trivia:3212", "labels": [], "g": 0.018429044634103775}
+{"id": "trivia:3213", "labels": [], "g": 0.0859486311674118}
+{"id": "trivia:3214", "labels": [{"start": 4, "end": 55}], "g": 0.48903757333755493}
+{"id": "trivia:3215", "labels": [], "g": 0.3589000701904297}
+{"id": "trivia:3216", "labels": [], "g": 0.013188404031097889}
+{"id": "trivia:3217", "labels": [], "g": 0.015439874492585659}
+{"id": "trivia:3218", "labels": [], "g": 0.021844059228897095}
+{"id": "trivia:3219", "labels": [], "g": 0.04479795694351196}
+{"id": "trivia:3220", "labels": [{"start": 0, "end": 82}], "g": 0.7587277889251709}
+{"id": "trivia:3221", "labels": [], "g": 0.04900483787059784}
+{"id": "trivia:3222", "labels": [], "g": 0.01681920513510704}
+{"id": "trivia:3223", "labels": [], "g": 0.05897699296474457}

@@ -1,0 +1,290 @@
+{
+  "queue": {
+    "started": 1798396810.265111,
+    "spec": {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "hashes": {
+        "complete.json": "a09c4d1b90ec3dbb703f89a4b6529b6aee60c7e805aa21cf71114d8b5c185a52",
+        "train_mixed_curve.py": "8aa7ba2c9f1153fbd1a72c6d85c651e8b96a26c9b733c6f31676a50dbf892fc5",
+        "mixed_curve_metrics.py": "c327ab1ee29575aa85bf85ad2d1d9bc48aecf30dd53aaf0e88f413bdaba328d3",
+        "mixed_curve_queue.py": "36399a3b571ac96f91b8ca03dc2f1411d36d2b535408cbdd026a408c0ccee683"
+      }
+    },
+    "jobs": {
+      "smoke1": {
+        "status": "complete",
+        "log": "smoke1.log",
+        "started": 1798396810.2916524,
+        "returncode": 0,
+        "finished": 1798396933.4097967,
+        "seconds": 123.12
+      },
+      "smoke2": {
+        "status": "complete",
+        "log": "smoke2.log",
+        "started": 1798396945.467061,
+        "returncode": 0,
+        "finished": 1798397010.344632,
+        "seconds": 64.88
+      },
+      "train": {
+        "status": "running",
+        "log": "train.log",
+        "started": 1798397022.4002678
+      }
+    },
+    "current": "train",
+    "status": "running",
+    "updated": 1798397022.4002762,
+    "elapsed": 212.14,
+    "free_mib": 75866,
+    "utilization": 0
+  },
+  "smoke": {
+    "parity": {
+      "source_step": 1009,
+      "verified": 10
+    },
+    "first": {
+      "step": 1010,
+      "source_step": 1009,
+      "changed": true,
+      "norms": {
+        "lora": 8.987588882446289,
+        "mix": 0.18854080140590668,
+        "project": 3.802659273147583,
+        "char_pos": 0.0030475775711238384,
+        "refine": 1.57027268409729,
+        "gru": 0.45600613951683044,
+        "p": 2.110334634780884,
+        "q": 0.027827607467770576,
+        "bio": 2.201937198638916,
+        "gate": 1.4809938669204712
+      },
+      "lora": "9252232e6e2852db6a42f11a4a61175b63339edb5c29c1bf4048e5f84da82338",
+      "locator": "d0af37be2c093952cfffc2b62d569e34c6d9aea3ddc0c385dd7905449a7782dd",
+      "longest": 81892,
+      "n": 16,
+      "adamw_states": 208,
+      "loss": 1.12624192237854,
+      "peak_reserved_gib": 56.16,
+      "rates": [
+        0.00001,
+        0.000003
+      ]
+    },
+    "resume": {
+      "step": 1010,
+      "adamw_states": 208,
+      "rates": [
+        0.00001,
+        0.000003
+      ]
+    },
+    "completed": {
+      "smoke": true,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "tokens": "8dbf0689b42b61f460a5c5853f32d9428f91e9d1f796fe82953a3c7f3137a568",
+      "seed": 13,
+      "model": "google/gemma-4-12B-it",
+      "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "taps": [
+        24,
+        32,
+        40,
+        47
+      ],
+      "echo": true,
+      "thresholds": {
+        "g_thr": 0.5,
+        "tau": 0.5
+      },
+      "lr_head": 0.00001,
+      "lr_lora": 0.000003,
+      "accum": 16,
+      "epochs": 2,
+      "n": 18,
+      "n_dev": 13,
+      "train_tokens": 143805,
+      "offload_above": 49152,
+      "offloads": 42,
+      "longest_train": 81892,
+      "longest_dev": 62942,
+      "sources": {
+        "ragognize": 6656,
+        "ragtruth": 4597,
+        "cuad": 1525,
+        "techqa": 1148,
+        "trivia": 2215
+      },
+      "type_loss": false,
+      "source": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+      "selection": "macro_localization_f1",
+      "order": "6f9be21520dcce18863af258781d8f810adb2f0747c164048d64efe42f16b97d",
+      "source_step": 1009,
+      "mixed_sha256": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+      "optimizer_sha256": "aaa780420613b2e1dee94313aface018a73f0fd14bd3ee1b93252216eeb82a37",
+      "schedule": "hold_final_rates",
+      "additional_epochs": 0,
+      "evaluation_steps": [
+        1011
+      ],
+      "orders": {
+        "2": "99d7724660530a131e8e3b6342dae9a26248af06b46ca17f199c016d8224878d",
+        "3": "4029c0fb49a3709a40d79fc84ce411a688c14421b6b0b27dd70be5c8ba066d52",
+        "4": "fe41926a9c83bc099faa360817476263d18dfe00dff650d988e5f8f2b6dde36c"
+      },
+      "code": {
+        "train_mixed_curve.py": "8aa7ba2c9f1153fbd1a72c6d85c651e8b96a26c9b733c6f31676a50dbf892fc5",
+        "mixed_curve_metrics.py": "c327ab1ee29575aa85bf85ad2d1d9bc48aecf30dd53aaf0e88f413bdaba328d3",
+        "run_decoder.py": "b1564345e956e6d8e4dfe9ea72c0ea6bd57e863d2e6640583600a4bd0e3432ab",
+        "scoring.py": "38dca1087bbb705c10ef5f42a3a0ebde4e7dc1aa9be425c2c6c56fd66996a8d3",
+        "backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+        "guardian_binary.py": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8",
+        "guardian_gate.py": "ac4c32060b6f64a140f2d572d458b96e58c2b152fa3240c722076503b59edb8c"
+      },
+      "changed": true,
+      "resumed": true,
+      "step": 1011,
+      "steps": 1011,
+      "epoch": 2,
+      "evaluations": 1,
+      "processed": 143805,
+      "count": 18,
+      "best_step": 1011,
+      "best_dev_macro_f1": 0.8345864661654134,
+      "best_sha256": "88ec5975e74d320954ac4fe014390902417b9d0fb5b343f91a4fb6f2cfc6014d",
+      "type_mlp_unchanged": true,
+      "retries": 0,
+      "peak_reserved_gib": 33.94,
+      "finished": 1798397009.2558308
+    }
+  },
+  "train": {
+    "config": {
+      "smoke": false,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "tokens": "8dbf0689b42b61f460a5c5853f32d9428f91e9d1f796fe82953a3c7f3137a568",
+      "seed": 13,
+      "model": "google/gemma-4-12B-it",
+      "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "taps": [
+        24,
+        32,
+        40,
+        47
+      ],
+      "echo": true,
+      "thresholds": {
+        "g_thr": 0.5,
+        "tau": 0.5
+      },
+      "lr_head": 0.00001,
+      "lr_lora": 0.000003,
+      "accum": 16,
+      "epochs": 4,
+      "n": 16141,
+      "n_dev": 2129,
+      "train_tokens": 38636848,
+      "offload_above": 49152,
+      "offloads": 42,
+      "longest_train": 81892,
+      "longest_dev": 62942,
+      "sources": {
+        "ragognize": 6656,
+        "ragtruth": 4597,
+        "cuad": 1525,
+        "techqa": 1148,
+        "trivia": 2215
+      },
+      "type_loss": false,
+      "source": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+      "selection": "macro_localization_f1",
+      "order": "6f9be21520dcce18863af258781d8f810adb2f0747c164048d64efe42f16b97d",
+      "source_step": 1009,
+      "mixed_sha256": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+      "optimizer_sha256": "aaa780420613b2e1dee94313aface018a73f0fd14bd3ee1b93252216eeb82a37",
+      "schedule": "hold_final_rates",
+      "additional_epochs": 3,
+      "evaluation_steps": [
+        1262,
+        1514,
+        1766,
+        2018,
+        2271,
+        2523,
+        2775,
+        3027,
+        3280,
+        3532,
+        3784,
+        4036
+      ],
+      "orders": {
+        "2": "99d7724660530a131e8e3b6342dae9a26248af06b46ca17f199c016d8224878d",
+        "3": "4029c0fb49a3709a40d79fc84ce411a688c14421b6b0b27dd70be5c8ba066d52",
+        "4": "fe41926a9c83bc099faa360817476263d18dfe00dff650d988e5f8f2b6dde36c"
+      },
+      "code": {
+        "train_mixed_curve.py": "8aa7ba2c9f1153fbd1a72c6d85c651e8b96a26c9b733c6f31676a50dbf892fc5",
+        "mixed_curve_metrics.py": "c327ab1ee29575aa85bf85ad2d1d9bc48aecf30dd53aaf0e88f413bdaba328d3",
+        "run_decoder.py": "b1564345e956e6d8e4dfe9ea72c0ea6bd57e863d2e6640583600a4bd0e3432ab",
+        "scoring.py": "38dca1087bbb705c10ef5f42a3a0ebde4e7dc1aa9be425c2c6c56fd66996a8d3",
+        "backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+        "guardian_binary.py": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8",
+        "guardian_gate.py": "ac4c32060b6f64a140f2d572d458b96e58c2b152fa3240c722076503b59edb8c"
+      }
+    },
+    "first": {
+      "step": 1010,
+      "source_step": 1009,
+      "changed": true,
+      "norms": {
+        "lora": 1.6568565368652344,
+        "mix": 0.006748665124177933,
+        "project": 0.7129575610160828,
+        "char_pos": 0.0005090144113637507,
+        "refine": 0.3883482813835144,
+        "gru": 0.15088629722595215,
+        "p": 0.7790204286575317,
+        "q": 0.003715222468599677,
+        "bio": 0.9394364953041077,
+        "gate": 0.568824291229248
+      },
+      "lora": "6b4fd5bc752bf86b473e4132d3d240578cc14908969bd94657e398bc0b13eb36",
+      "locator": "28184b9a875c86ff38001804c09a22e20ffe57b90aad83ea5c3306e57b21fbb7",
+      "longest": 6068,
+      "n": 16,
+      "adamw_states": 208,
+      "loss": 0.38322848081588745,
+      "peak_reserved_gib": 26.16,
+      "rates": [
+        0.00001,
+        0.000003
+      ]
+    },
+    "progress": {
+      "phase": "train",
+      "epoch": 2,
+      "step": 1011,
+      "epoch_step": 2,
+      "end": 4036,
+      "count": 32,
+      "epoch_count": 32,
+      "processed": 45282,
+      "train_tokens": 38636848,
+      "loss": 0.26442842930555344,
+      "group_loss": 0.14562837779521942,
+      "grad": 1.282609224319458,
+      "retries": 0,
+      "seconds": 6.58,
+      "rates": [
+        0.00001,
+        0.000003
+      ],
+      "timestamp": 1798397051.7568054,
+      "peak_reserved_gib": 28.82,
+      "free_gib": 44.51
+    }
+  }
+}

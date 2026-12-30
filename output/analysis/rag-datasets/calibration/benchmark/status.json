@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "start": 1798393467.7939596,
+  "pid": 1500452,
+  "smoke": false,
+  "cohort": "v1.1 validation sensitivity",
+  "code": {
+    "calibration_features": "c1fe0c470f0aeda2b3dc6a36cad5ce7afc7a887831abbd3a36b7a106be9380ed",
+    "calibration_queue": "a507aaa62d7082b20c62f9e0eecb85e7ca39b3fb56f83f741ebc744e8c4f36ab",
+    "calibration_methods": "c7881a12dee0d96af96db02143d7da11c469e8938d26e42a1cfc543fa27fe28c",
+    "calibration_selection": "88d2b996ae5dcba9f2de621c99f674b97da4858771001ad121b2b61f03798406",
+    "calibration_report": "5893d67365c24fd66537d2182f892bf1c5a01eca23ff99c35321f86dc66933ce",
+    "decoder_metrics": "01f7f7019e4b0f7188a12efea253949956390847cd213ab8676a2bcf82ef98b8",
+    "decoder_inputs": "9f985b013e939c5c2f74340d0f79a6f35ae4aff3f96cc33035281d264df9c6e1",
+    "learn_topk": "3c3f08482e085bed46692ebfcd1d73e2991acad9a97f2e49f6b431bb13ea5b7d",
+    "run_decoder": "b1564345e956e6d8e4dfe9ea72c0ea6bd57e863d2e6640583600a4bd0e3432ab",
+    "report_guardian_gate": "edecf1f2257a25e6f8b6db4daf5177a4aa0ba1b64f8c1ddf98fad99b39d3641b",
+    "report_rag_transfer": "7386de0a685193f258c589f40fef44a0f5e3e1fc01200a51e847e25dd5f57a1d",
+    "calibration_benchmark": "2f3d6a774fb93aed00cb7f2f60e11e70b8d36774a0832e9b4b999a71613618e2"
+  },
+  "validation_ids_sha256": "cd4ae02926ced88e5fa57854693bbb8ea55f97dbe2b9f080ffdf68536c5d9063",
+  "jobs": {
+    "baseline": "complete",
+    "grid": "complete",
+    "platt": "complete",
+    "isotonic": "complete",
+    "beta": "complete",
+    "joint_bce": "complete",
+    "joint_brier": "complete",
+    "mlp_bce": "complete",
+    "mlp_brier": "complete"
+  },
+  "updated": 1798394176.6909654,
+  "current": "mlp_brier"
+}

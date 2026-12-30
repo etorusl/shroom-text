@@ -102,6 +102,11 @@ def pack(out, additions=NEW):
     for root, files in ((OLD, OLD_FILES), (additions, NEW_FILES)):
         for name in files:
             shutil.copyfile(root / name, out / name)
+    # GitHub keeps v1 files in a sibling folder. The frozen Hub release is flat.
+    card = out / "README.md"
+    body = card.read_text(encoding="utf-8").replace("](../v1/", "](")
+    checksum_url = "https://huggingface.co/datasets/ruslann00/shroom-text-benchmark-v1/blob/v1.1.0/SHA256SUMS"
+    card.write_text(body.replace(checksum_url, "SHA256SUMS"), encoding="utf-8")
     hashes = "".join(f"{b.m.checksum(out / name)}  {name}\n" for name in sorted(OLD_FILES + NEW_FILES))
     (out / "SHA256SUMS").write_text(hashes, encoding="utf-8")
 

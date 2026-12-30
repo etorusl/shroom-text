@@ -1,0 +1,8 @@
+{
+  "phase": "complete",
+  "test": 875,
+  "epoch": 3,
+  "threshold": 0.59,
+  "elapsed": 2406.4,
+  "peak_gib": 13.04
+}

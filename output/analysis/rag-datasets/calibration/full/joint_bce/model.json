@@ -1,0 +1,46 @@
+{
+  "state": {
+    "method": "joint_bce",
+    "n_fit": 2129,
+    "seed": 13,
+    "smoke": false,
+    "mean": [
+      -1.5636206015888616,
+      -2.4779632001988685
+    ],
+    "scale": [
+      2.9039901251061124,
+      2.86666946050276
+    ],
+    "weights": [
+      0.9631983061101561,
+      1.4237237124658206
+    ],
+    "bias": -1.535239783702121,
+    "loss": "bce",
+    "l2": 0.001,
+    "objective_start": 0.6002865544699894,
+    "objective_end": 0.3028642753762005,
+    "iterations": 15
+  },
+  "policy": {
+    "threshold": 0.28526527717047545,
+    "feasible": true
+  },
+  "features": [
+    "gate",
+    "top5pct",
+    "top1pct",
+    "top10pct",
+    "max_p",
+    "mean_p",
+    "std_p",
+    "log1p_response_chars",
+    "log1p_context_tokens"
+  ],
+  "diagnostic_score": "fitted",
+  "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+  "smoke": false,
+  "n_dev": 2129,
+  "dev_sha256": "661b291a96f85a71bf9fbd7f736b9cac0b7f8cabf4eb7c0037748d08723011fa"
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "seed": 13,
+  "smoke": false,
+  "updates": 250,
+  "gate": 0.5,
+  "channels": [
+    "1",
+    "3",
+    "10",
+    "20",
+    "50",
+    "1%",
+    "5%",
+    "10%"
+  ],
+  "weights": [
+    0.982634434725865,
+    0.009286352180065375,
+    0.0010717161178302082,
+    0.0007835078639243825,
+    0.0014556168152870409,
+    0.0025351069712125987,
+    0.0009434744494111282,
+    0.0012897908764041895
+  ],
+  "objective": "dev_response_bce",
+  "fit": {
+    "n": 1059,
+    "positive": 327,
+    "groups": 287,
+    "groups_sha256": "849ef0cdcfea72161fd4b228f3bc3cee4e84b3d51cc0aa3a6c99f3f6c8959ec5",
+    "ids_sha256": "d8af2536b2e988ffa2308a6b6c7f91e11ffcd7b69c234ddb98922ae3e9c4e51f",
+    "datasets": {
+      "techqa": 150,
+      "trivia": 158,
+      "cuad": 255,
+      "ragtruth": 148,
+      "ragognize": 348
+    },
+    "loss_start": 0.3384784590098435,
+    "loss_end": 0.3327151953327433,
+    "first_grad_norm": 0.0019008143967210213,
+    "flat_fit": false
+  },
+  "threshold": 0.5446029069382035,
+  "control_threshold": 0.4443772487018419,
+  "calibration": {
+    "n": 1070,
+    "positive": 286,
+    "groups": 288,
+    "groups_sha256": "db76a0775b53d728357d14f1846048e6168f97734822e108d938430a0d073dd9",
+    "ids_sha256": "18955b97956b7ec9d13b351b99f5a05a871e88a5dc598e1a2bd23cff7df54ceb",
+    "datasets": {
+      "ragognize": 364,
+      "cuad": 255,
+      "trivia": 152,
+      "ragtruth": 147,
+      "techqa": 152
+    },
+    "eligible": 239,
+    "baseline": {
+      "tp": 189,
+      "fp": 36,
+      "fn": 97,
+      "precision": 0.84,
+      "recall": 0.6608391608391608
+    },
+    "control": {
+      "threshold": 0.4443772487018419,
+      "tp": 198,
+      "fp": 36,
+      "fn": 88,
+      "precision": 0.8461538461538461,
+      "recall": 0.6923076923076923,
+      "feasible": true,
+      "fallback": null,
+      "fixed": {
+        "tp": 189,
+        "fp": 36,
+        "fn": 97,
+        "precision": 0.84,
+        "recall": 0.6608391608391608
+      }
+    },
+    "learned": {
+      "threshold": 0.5446029069382035,
+      "tp": 197,
+      "fp": 36,
+      "fn": 89,
+      "precision": 0.8454935622317596,
+      "recall": 0.6888111888111889,
+      "feasible": true,
+      "fallback": null,
+      "fixed": {
+        "tp": 198,
+        "fp": 39,
+        "fn": 88,
+        "precision": 0.8354430379746836,
+        "recall": 0.6923076923076923
+      }
+    },
+    "changed_vs_control": 5
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "root": "runs/e4b-01",
+  "gpu": "H100 80 GB",
+  "stamp": 1798313715.2477567,
+  "status": "running",
+  "current": "full/gru/ragtruth",
+  "data": {
+    "dev": {
+      "n": 2129,
+      "dropped": {},
+      "longest": 62942,
+      "tokens": 8959168,
+      "positive": 613,
+      "spans": 1588,
+      "source_sha256": "9c5c25828fe18a4252f4c2e64547bfdfb0510bf4b8b5455097bec653790c8c41"
+    },
+    "train": {
+      "n": 16141,
+      "dropped": {},
+      "longest": 81892,
+      "tokens": 38636848,
+      "positive": 4655,
+      "spans": 8923,
+      "source_sha256": "df5f727b7e5feab37e6da0b03cbb6ba4c024519ca21ae1375db62d932a15ad8d"
+    }
+  },
+  "model": {
+    "model": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "size": 15992595884,
+    "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503",
+    "memory": false
+  },
+  "code": {
+    "scripts/decoder_metrics.py": "01f7f7019e4b0f7188a12efea253949956390847cd213ab8676a2bcf82ef98b8",
+    "scripts/e4b_download.py": "b1d14e249d900cdb8f7455fe96cdd5c11c4539d5be117b4c630666a6515bdeb1",
+    "scripts/e4b_eval.py": "c060bf072cc63efb04bbefb583b589114e4c1ce24705003c8346a19f9abd8efb",
+    "scripts/e4b_queue.py": "4863baef73e0a2c31a9ed68b6a7fcb56dde02142a438a2b4cb1090ab5be78db9",
+    "scripts/e4b_tokens.py": "958e0ef199456cc7b0c5fb7450457120a89746ecf01b0e2992481625ebdf1d1f",
+    "scripts/e4b_train.py": "45fc4ea7b8b0a05ba1ff9657c0d151e1b84efacf0f958960810fd77e489c0151",
+    "scripts/guardian_gate.py": "ac4c32060b6f64a140f2d572d458b96e58c2b152fa3240c722076503b59edb8c",
+    "scripts/rag_mix_tokens.py": "ad76c360122e90ebb00e0efc0cb252bae07261f7122335f05af7bdfed9428ee4",
+    "scripts/report_guardian_gate.py": "edecf1f2257a25e6f8b6db4daf5177a4aa0ba1b64f8c1ddf98fad99b39d3641b",
+    "scripts/report_rag_transfer.py": "7386de0a685193f258c589f40fef44a0f5e3e1fc01200a51e847e25dd5f57a1d",
+    "scripts/train_guardian_binary.py": "1c9a4b8d840fbb28d77bdd8f6eb642f07014176f8dac5e77766323935671bd5c",
+    "scripts/train_rag_mix.py": "40a8b78b4253870d859a54796fe4af605a326d011db295d2ccbcb1f6f450555a",
+    "shroom/backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+    "shroom/e4b.py": "780b1e71528d294527de26b7f328d7ad6ada2771f616c671e4d6146499c31d17",
+    "shroom/encoder_locator.py": "d63c23200d27ad6664a2e702e77e69d512997d3bb0dd169229470fb830d3a5f1",
+    "shroom/evaluation.py": "2280f4e0b885af35ae9a5dee8f9d8c4397a05c66f86e46c60da9ee4b904add2a",
+    "shroom/guardian_binary.py": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8",
+    "shroom/locator.py": "a3bba4f4ca5b50e1d62f80ab3b980d6f173dc179a50bb3c2c3c468318007f652",
+    "shroom/rag_data.py": "2a33017c32913e792ac7952353a26d5bf98da019146c671f1b1e143f4b60da99",
+    "shroom/rag_metrics.py": "fd7954cd3f2ef835aab057b9d5d6b171ed3473c50620de72a51221efa0959cdb",
+    "shroom/scoring.py": "38dca1087bbb705c10ef5f42a3a0ebde4e7dc1aa9be425c2c6c56fd66996a8d3",
+    "shroom/span_types.py": "872a7fdb3df9dfbc319f057b3462f9735bcebd47a364f748bf1955bdf1fa550d",
+    "shroom/train.py": "56e23deda86e172024ee55de47aa461a69c60d5a10368600864156b954375071"
+  },
+  "jobs": {
+    "smoke/gru/ragtruth": {
+      "status": "complete",
+      "elapsed": 37.25,
+      "n": 64,
+      "n_dev": 16,
+      "n_test": 16,
+      "reload_verified": true,
+      "block_updated": true,
+      "stage": "ragtruth",
+      "steps": 8,
+      "best_step": 8,
+      "best_epoch": 2,
+      "peak_gib": 15.603515625,
+      "source": null,
+      "best_sha256": "1e23683727e09ac71bd5fc86f3c266e7790b775e6ffc5b0ed5c0396b4d4906af",
+      "transfer": {
+        "block": "37d55c09eee8f6511a5d57f4992027bc2325da2e52cad09ba52e2285a31495a5",
+        "lora": "9c0ace5efc99b3ec3ec82653d7dd8fe966c5a5e201edf0ffb61ed964d3258722",
+        "shared": "132ac747cbc50a18fceb298205a175e53794e5007a0b97bf99a5dfdae4c27251",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "initial": {
+        "block": "1094d7b32597c0f2b34edfad619820e8d72136d0b7bdd919d71c0b28855ebee7",
+        "lora": "d3b00108c7233ba37d91f109f58e1e1aa5d63184c3ce5b7c1d5bb3cff8c1a6e4",
+        "shared": "8b7cae81c02e6d798055f9179e95095e988ef93bd129510b2db8c497cc423c5c",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "config": {
+        "n": 64,
+        "n_dev": 16,
+        "n_test": 16,
+        "steps": 8,
+        "epochs": 2,
+        "taps": [
+          21,
+          28,
+          35,
+          41
+        ],
+        "rank": 16,
+        "seed": 13,
+        "lr_head": 0.0003,
+        "lr_lora": 0.0001,
+        "accum": 16
+      }
+    },
+    "smoke/gru/mixed": {
+      "status": "complete",
+      "elapsed": 77.06,
+      "n": 13,
+      "n_dev": 13,
+      "reload_verified": true,
+      "block_updated": true,
+      "stage": "mixed",
+      "steps": 7,
+      "best_step": 7,
+      "longest_train": 81892,
+      "longest_dev": 62942,
+      "peak_gib": 41.982421875,
+      "retries": 0,
+      "source": "1e23683727e09ac71bd5fc86f3c266e7790b775e6ffc5b0ed5c0396b4d4906af",
+      "best_sha256": "032bf3862a737138f8cc059f1c39e431d003af7fb880daae3eb57c4362062833",
+      "order": "764c81f1511a2cd486123b526569d44ae774e87913235adea3989ba8bf56a9c7",
+      "transfer": {
+        "block": "095bc191ebcfb01a649515131ae6bee23732c2266d3919789c05b0cc81e7e9a7",
+        "lora": "d59a8d87c3170508d7de9db0c1a3679f9cc68b83531ed7ca1398f548685fa84f",
+        "shared": "7b362f60e7d38df63a125ff4e37a394970a734b6208a5ff796515dbe5da82437",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "initial": {
+        "block": "37d55c09eee8f6511a5d57f4992027bc2325da2e52cad09ba52e2285a31495a5",
+        "lora": "9c0ace5efc99b3ec3ec82653d7dd8fe966c5a5e201edf0ffb61ed964d3258722",
+        "shared": "132ac747cbc50a18fceb298205a175e53794e5007a0b97bf99a5dfdae4c27251",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "gradients": {
+        "block": 1.7701432704925537,
+        "bio": 3.607309341430664,
+        "gate": 1.657086968421936,
+        "lora": 1.2887625694274902
+      },
+      "progress": {
+        "step": 7,
+        "steps": 7,
+        "loss": 2.7049385951115537,
+        "grad": 8.986042976379395,
+        "count": 13,
+        "n": 13,
+        "tokens": 143453,
+        "rate": 2560,
+        "seconds": 56.032523351721466,
+        "peak_gib": 41.982421875,
+        "retries": 0
+      },
+      "config": {
+        "n": 13,
+        "n_dev": 13,
+        "steps": 7,
+        "epochs": 1,
+        "taps": [
+          21,
+          28,
+          35,
+          41
+        ],
+        "rank": 16,
+        "order": "764c81f1511a2cd486123b526569d44ae774e87913235adea3989ba8bf56a9c7",
+        "seed": 13,
+        "lr_head": 0.0001,
+        "lr_lora": 0.00003,
+        "accum": 2
+      }
+    },
+    "smoke/gru/eval": {
+      "status": "complete",
+      "elapsed": 93.97,
+      "n": 9,
+      "stage": "eval",
+      "peak_reserved_gib": 21.255859375,
+      "source": "032bf3862a737138f8cc059f1c39e431d003af7fb880daae3eb57c4362062833",
+      "metrics_sha256": "8a351fb1ac5eb7885dee86fb8b9e8b129ccd67b6d2e7eb237af2f7f6ca742de0"
+    },
+    "smoke/encoder/ragtruth": {
+      "status": "complete",
+      "elapsed": 86.81,
+      "n": 64,
+      "n_dev": 16,
+      "n_test": 16,
+      "reload_verified": true,
+      "block_updated": true,
+      "stage": "ragtruth",
+      "steps": 8,
+      "best_step": 8,
+      "best_epoch": 2,
+      "peak_gib": 15.61328125,
+      "source": null,
+      "best_sha256": "7a7f7fcd2ee555b896267a8e4a3c433891103bf14efdffb2f5df3bf6e3577d26",
+      "transfer": {
+        "block": "4b6acba0ca1324a245726a57b03d3d33792ca22365f676dbbe87adf38493411c",
+        "lora": "7be7ffc608bd2a12e84470be81c55b43c616a5cf226c216c5c4478f1e3ee25ae",
+        "shared": "8e48145ee61bf56c9c5facb9b59a8bc7c8d30b68017a8b9c42cb0694ce5189f7",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "initial": {
+        "block": "51a303e2eb0a7b7ddcb56c348610f439841470a7cfb5aa138b96d70bc6a1293b",
+        "lora": "d3b00108c7233ba37d91f109f58e1e1aa5d63184c3ce5b7c1d5bb3cff8c1a6e4",
+        "shared": "8b7cae81c02e6d798055f9179e95095e988ef93bd129510b2db8c497cc423c5c",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "config": {
+        "n": 64,
+        "n_dev": 16,
+        "n_test": 16,
+        "steps": 8,
+        "epochs": 2,
+        "taps": [
+          21,
+          28,
+          35,
+          41
+        ],
+        "rank": 16,
+        "seed": 13,
+        "lr_head": 0.0003,
+        "lr_lora": 0.0001,
+        "accum": 16
+      }
+    },
+    "smoke/encoder/mixed": {
+      "status": "complete",
+      "elapsed": 88.33,
+      "n": 13,
+      "n_dev": 13,
+      "reload_verified": true,
+      "block_updated": true,
+      "stage": "mixed",
+      "steps": 7,
+      "best_step": 7,
+      "longest_train": 81892,
+      "longest_dev": 62942,
+      "peak_gib": 41.771484375,
+      "retries": 0,
+      "source": "7a7f7fcd2ee555b896267a8e4a3c433891103bf14efdffb2f5df3bf6e3577d26",
+      "best_sha256": "7350fc2731d7f255cb3e33cad353733f406598948b364e2943ae4f3e2f7ce817",
+      "order": "764c81f1511a2cd486123b526569d44ae774e87913235adea3989ba8bf56a9c7",
+      "transfer": {
+        "block": "e24ccf114865809f6118d3e3060a1006f84856fe5bdcea8a461f4356f9bf4af8",
+        "lora": "3eefb0fbd183da33efb623b60a468cee76db9325177f7d67f967ae1bcb9b0fd4",
+        "shared": "cb01424ed6a81fbcb215eff52e9a046c88ce9050bd3161befbe4b09854b1f244",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "initial": {
+        "block": "4b6acba0ca1324a245726a57b03d3d33792ca22365f676dbbe87adf38493411c",
+        "lora": "7be7ffc608bd2a12e84470be81c55b43c616a5cf226c216c5c4478f1e3ee25ae",
+        "shared": "8e48145ee61bf56c9c5facb9b59a8bc7c8d30b68017a8b9c42cb0694ce5189f7",
+        "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+      },
+      "gradients": {
+        "block": 5.712716579437256,
+        "bio": 4.403059005737305,
+        "gate": 3.085254192352295,
+        "lora": 0.15168093144893646
+      },
+      "progress": {
+        "step": 7,
+        "steps": 7,
+        "loss": 2.838009137373704,
+        "grad": 16.97254753112793,
+        "count": 13,
+        "n": 13,
+        "tokens": 143453,
+        "rate": 2226,
+        "seconds": 64.45521880034357,
+        "peak_gib": 41.771484375,
+        "retries": 0
+      },
+      "config": {
+        "n": 13,
+        "n_dev": 13,
+        "steps": 7,
+        "epochs": 1,
+        "taps": [
+          21,
+          28,
+          35,
+          41
+        ],
+        "rank": 16,
+        "order": "764c81f1511a2cd486123b526569d44ae774e87913235adea3989ba8bf56a9c7",
+        "seed": 13,
+        "lr_head": 0.0001,
+        "lr_lora": 0.00003,
+        "accum": 2
+      }
+    },
+    "smoke/encoder/eval": {
+      "status": "complete",
+      "elapsed": 93.62,
+      "n": 9,
+      "stage": "eval",
+      "peak_reserved_gib": 21.12109375,
+      "source": "7350fc2731d7f255cb3e33cad353733f406598948b364e2943ae4f3e2f7ce817",
+      "metrics_sha256": "a8468fd42696033771c06448873cd219c848fafd7b101bb3208b19fa66a4e4da"
+    },
+    "full/gru/ragtruth": {
+      "status": "running",
+      "elapsed": 20.9,
+      "config": {
+        "n": 4597,
+        "n_dev": 295,
+        "n_test": 875,
+        "steps": 1440,
+        "epochs": 5,
+        "taps": [
+          21,
+          28,
+          35,
+          41
+        ],
+        "rank": 16,
+        "seed": 13,
+        "lr_head": 0.0003,
+        "lr_lora": 0.0001,
+        "accum": 16
+      }
+    },
+    "full/gru/mixed": {
+      "status": "pending"
+    },
+    "full/gru/eval": {
+      "status": "pending"
+    },
+    "full/encoder/ragtruth": {
+      "status": "pending"
+    },
+    "full/encoder/mixed": {
+      "status": "pending"
+    },
+    "full/encoder/eval": {
+      "status": "pending"
+    }
+  },
+  "progress": {
+    "smoke/gru/ragtruth": [
+      "complete",
+      37.25,
+      15.603515625
+    ],
+    "smoke/gru/mixed": [
+      "complete",
+      77.06,
+      41.982421875
+    ],
+    "smoke/gru/eval": [
+      "complete",
+      93.97,
+      null
+    ],
+    "smoke/encoder/ragtruth": [
+      "complete",
+      86.81,
+      15.61328125
+    ],
+    "smoke/encoder/mixed": [
+      "complete",
+      88.33,
+      41.771484375
+    ],
+    "smoke/encoder/eval": [
+      "complete",
+      93.62,
+      null
+    ],
+    "full/gru/ragtruth": [
+      "running",
+      20.9,
+      null
+    ]
+  }
+}

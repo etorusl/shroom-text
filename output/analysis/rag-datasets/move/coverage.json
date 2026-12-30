@@ -1,0 +1,140 @@
+{
+  "base": {
+    "n": 50,
+    "wrong_value_hits": 96,
+    "correct_value_hits": 5,
+    "both_directions_values": 42,
+    "same_claim_risk_rise_both": 49,
+    "wrong_claim_fraction": 0.8603955103648588,
+    "correct_claim_fraction": 0.032592043087537936,
+    "more_than_half_correct": 3,
+    "details": [
+      {
+        "id": "move-04:1",
+        "missing_value": true,
+        "extra_value": false,
+        "correct_claim_fraction": 0.0
+      },
+      {
+        "id": "move-05:1",
+        "missing_value": true,
+        "extra_value": false,
+        "correct_claim_fraction": 0.0
+      },
+      {
+        "id": "move-05:2",
+        "missing_value": true,
+        "extra_value": false,
+        "correct_claim_fraction": 0.0
+      },
+      {
+        "id": "move-07:1",
+        "missing_value": false,
+        "extra_value": false,
+        "correct_claim_fraction": 0.07272727272727272
+      },
+      {
+        "id": "move-16:2",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.08333333333333333
+      },
+      {
+        "id": "move-23:1",
+        "missing_value": true,
+        "extra_value": false,
+        "correct_claim_fraction": 0.0
+      },
+      {
+        "id": "move-26:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9846153846153847
+      },
+      {
+        "id": "move-27:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9565217391304348
+      },
+      {
+        "id": "move-29:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.984375
+      },
+      {
+        "id": "move-30:1",
+        "missing_value": false,
+        "extra_value": false,
+        "correct_claim_fraction": 0.05263157894736842
+      },
+      {
+        "id": "move-39:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.125
+      }
+    ]
+  },
+  "mixed": {
+    "n": 50,
+    "wrong_value_hits": 100,
+    "correct_value_hits": 8,
+    "both_directions_values": 43,
+    "same_claim_risk_rise_both": 50,
+    "wrong_claim_fraction": 0.9777179572987097,
+    "correct_claim_fraction": 0.06827694359456689,
+    "more_than_half_correct": 7,
+    "details": [
+      {
+        "id": "move-20:2",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.8666666666666667
+      },
+      {
+        "id": "move-21:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9830508474576272
+      },
+      {
+        "id": "move-26:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9846153846153847
+      },
+      {
+        "id": "move-26:2",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.96875
+      },
+      {
+        "id": "move-29:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.984375
+      },
+      {
+        "id": "move-34:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9130434782608695
+      },
+      {
+        "id": "move-39:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.9166666666666666
+      },
+      {
+        "id": "move-44:1",
+        "missing_value": false,
+        "extra_value": true,
+        "correct_claim_fraction": 0.21052631578947367
+      }
+    ]
+  }
+}

@@ -1,0 +1,645 @@
+{"id": "trivia:2807", "g": 0.086298868060112, "topk": 0.059893909841775894, "tokens": 3757, "labels": [], "truncated": false}
+{"id": "trivia:2808", "g": 0.086298868060112, "topk": 0.059893909841775894, "tokens": 3757, "labels": [], "truncated": false}
+{"id": "trivia:2580", "g": 0.1512082815170288, "topk": 0.21182219684123993, "tokens": 6026, "labels": [], "truncated": false}
+{"id": "trivia:2581", "g": 0.0357583612203598, "topk": 0.01203596405684948, "tokens": 1519, "labels": [], "truncated": false}
+{"id": "trivia:2587", "g": 0.4073769450187683, "topk": 0.38980989654858905, "tokens": 150, "labels": [], "truncated": false}
+{"id": "trivia:2588", "g": 0.08652259409427643, "topk": 0.03253553714603186, "tokens": 999, "labels": [], "truncated": false}
+{"id": "trivia:2589", "g": 0.7898914217948914, "topk": 0.7548202276229858, "tokens": 4990, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:2599", "g": 0.04000497981905937, "topk": 0.02687467336654663, "tokens": 825, "labels": [], "truncated": false}
+{"id": "trivia:2667", "g": 0.32787418365478516, "topk": 0.2533252288897832, "tokens": 800, "labels": [], "truncated": false}
+{"id": "trivia:2672", "g": 0.7603088617324829, "topk": 0.7763282855351766, "tokens": 436, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2674", "g": 0.26453644037246704, "topk": 0.2162703901529312, "tokens": 834, "labels": [], "truncated": false}
+{"id": "trivia:2725", "g": 0.8885241746902466, "topk": 0.8272941708564758, "tokens": 307, "labels": [{"start": 0, "end": 28}], "truncated": false}
+{"id": "trivia:2745", "g": 0.9136414527893066, "topk": 0.8313168713024685, "tokens": 4019, "labels": [{"start": 75, "end": 140}], "truncated": false}
+{"id": "trivia:2746", "g": 0.6535578966140747, "topk": 0.6794374260035428, "tokens": 8472, "labels": [{"start": 0, "end": 70}], "truncated": false}
+{"id": "trivia:2579", "g": 0.02640281617641449, "topk": 0.02019997624059518, "tokens": 6028, "labels": [], "truncated": false}
+{"id": "trivia:2582", "g": 0.5463722348213196, "topk": 0.591291069984436, "tokens": 2946, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2583", "g": 0.043167803436517715, "topk": 0.06392209231853485, "tokens": 1713, "labels": [], "truncated": false}
+{"id": "trivia:2584", "g": 0.02608582377433777, "topk": 0.012607477605342865, "tokens": 976, "labels": [], "truncated": false}
+{"id": "trivia:2585", "g": 0.03787745162844658, "topk": 0.03660733190675577, "tokens": 1394, "labels": [], "truncated": false}
+{"id": "trivia:2586", "g": 0.4957869350910187, "topk": 0.537019153436025, "tokens": 91, "labels": [], "truncated": false}
+{"id": "trivia:2590", "g": 0.03636091575026512, "topk": 0.017635528929531574, "tokens": 2243, "labels": [], "truncated": false}
+{"id": "trivia:2591", "g": 0.8017822504043579, "topk": 0.8022714257240295, "tokens": 352, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2592", "g": 0.04673072695732117, "topk": 0.027165073280533154, "tokens": 100, "labels": [], "truncated": false}
+{"id": "trivia:2593", "g": 0.9421921372413635, "topk": 0.852247953414917, "tokens": 293, "labels": [{"start": 0, "end": 59}], "truncated": false}
+{"id": "trivia:2594", "g": 0.0811598151922226, "topk": 0.1769654999176661, "tokens": 4830, "labels": [], "truncated": false}
+{"id": "trivia:2595", "g": 0.890512228012085, "topk": 0.8146569728851318, "tokens": 371, "labels": [{"start": 0, "end": 27}], "truncated": false}
+{"id": "trivia:2596", "g": 0.025868237018585205, "topk": 0.018447885289788246, "tokens": 95, "labels": [], "truncated": false}
+{"id": "trivia:2597", "g": 0.09655428677797318, "topk": 0.1115360086162885, "tokens": 721, "labels": [], "truncated": false}
+{"id": "trivia:2598", "g": 0.3741306662559509, "topk": 0.3638422340154648, "tokens": 8038, "labels": [], "truncated": false}
+{"id": "trivia:2600", "g": 0.04133665934205055, "topk": 0.04178916166226069, "tokens": 120, "labels": [], "truncated": false}
+{"id": "trivia:2601", "g": 0.05099900811910629, "topk": 0.034127413481473926, "tokens": 3795, "labels": [], "truncated": false}
+{"id": "trivia:2602", "g": 0.9731549024581909, "topk": 0.8664546012878418, "tokens": 556, "labels": [{"start": 0, "end": 14}], "truncated": false}
+{"id": "trivia:2603", "g": 0.7819758653640747, "topk": 0.801547904809316, "tokens": 11980, "labels": [{"start": 0, "end": 77}], "truncated": false}
+{"id": "trivia:2604", "g": 0.5835948586463928, "topk": 0.6997407674789429, "tokens": 349, "labels": [{"start": 0, "end": 64}], "truncated": false}
+{"id": "trivia:2605", "g": 0.023542603477835655, "topk": 0.014695349149405956, "tokens": 193, "labels": [], "truncated": false}
+{"id": "trivia:2606", "g": 0.792093813419342, "topk": 0.799891730149587, "tokens": 802, "labels": [{"start": 0, "end": 39}], "truncated": false}
+{"id": "trivia:2607", "g": 0.7293890714645386, "topk": 0.7429816921552023, "tokens": 323, "labels": [{"start": 0, "end": 62}], "truncated": false}
+{"id": "trivia:2608", "g": 0.3529062569141388, "topk": 0.4318074584007263, "tokens": 632, "labels": [], "truncated": false}
+{"id": "trivia:2609", "g": 0.40907755494117737, "topk": 0.38517473340034486, "tokens": 623, "labels": [], "truncated": false}
+{"id": "trivia:2610", "g": 0.280898779630661, "topk": 0.30045561989148456, "tokens": 15430, "labels": [], "truncated": false}
+{"id": "trivia:2611", "g": 0.7681987285614014, "topk": 0.6700029174486796, "tokens": 421, "labels": [{"start": 0, "end": 63}], "truncated": false}
+{"id": "trivia:2612", "g": 0.04603756591677666, "topk": 0.037401020526885986, "tokens": 722, "labels": [], "truncated": false}
+{"id": "trivia:2613", "g": 0.021759871393442154, "topk": 0.010394448724885782, "tokens": 105, "labels": [], "truncated": false}
+{"id": "trivia:2614", "g": 0.037315186113119125, "topk": 0.030224880203604698, "tokens": 12444, "labels": [], "truncated": false}
+{"id": "trivia:2615", "g": 0.038421060889959335, "topk": 0.03176392987370491, "tokens": 10596, "labels": [], "truncated": false}
+{"id": "trivia:2616", "g": 0.15866394340991974, "topk": 0.13379497453570366, "tokens": 136, "labels": [], "truncated": false}
+{"id": "trivia:2617", "g": 0.4442402422428131, "topk": 0.5145207047462463, "tokens": 121, "labels": [], "truncated": false}
+{"id": "trivia:2618", "g": 0.16402144730091095, "topk": 0.23195246855417886, "tokens": 8382, "labels": [], "truncated": false}
+{"id": "trivia:2619", "g": 0.028952505439519882, "topk": 0.011753557560344538, "tokens": 371, "labels": [], "truncated": false}
+{"id": "trivia:2620", "g": 0.029357587918639183, "topk": 0.02311901810268561, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2621", "g": 0.7729849219322205, "topk": 0.7857780655225118, "tokens": 372, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2622", "g": 0.060181625187397, "topk": 0.05928126722574234, "tokens": 261, "labels": [], "truncated": false}
+{"id": "trivia:2623", "g": 0.024734091013669968, "topk": 0.018683165311813354, "tokens": 2164, "labels": [], "truncated": false}
+{"id": "trivia:2624", "g": 0.5092653632164001, "topk": 0.512503186861674, "tokens": 3463, "labels": [{"start": 0, "end": 60}], "truncated": false}
+{"id": "trivia:2625", "g": 0.024229848757386208, "topk": 0.02075291983783245, "tokens": 128, "labels": [], "truncated": false}
+{"id": "trivia:2626", "g": 0.9828019738197327, "topk": 0.9168537656466166, "tokens": 349, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:2627", "g": 0.22317609190940857, "topk": 0.27058971921602887, "tokens": 6628, "labels": [], "truncated": false}
+{"id": "trivia:2628", "g": 0.02059796266257763, "topk": 0.010605485799411932, "tokens": 373, "labels": [], "truncated": false}
+{"id": "trivia:2629", "g": 0.662696361541748, "topk": 0.652202308177948, "tokens": 394, "labels": [{"start": 0, "end": 69}], "truncated": false}
+{"id": "trivia:2630", "g": 0.09930215775966644, "topk": 0.10522925853729248, "tokens": 3349, "labels": [], "truncated": false}
+{"id": "trivia:2631", "g": 0.8184471726417542, "topk": 0.7290584206581116, "tokens": 387, "labels": [{"start": 65, "end": 115}, {"start": 120, "end": 128}, {"start": 131, "end": 218}], "truncated": false}
+{"id": "trivia:2632", "g": 0.060042571276426315, "topk": 0.046775647749503456, "tokens": 15488, "labels": [], "truncated": false}
+{"id": "trivia:2633", "g": 0.03515699878334999, "topk": 0.030979327236612637, "tokens": 5045, "labels": [], "truncated": false}
+{"id": "trivia:2634", "g": 0.027493763715028763, "topk": 0.011216248075167337, "tokens": 499, "labels": [], "truncated": false}
+{"id": "trivia:2635", "g": 0.3325372040271759, "topk": 0.33629382650057477, "tokens": 497, "labels": [], "truncated": false}
+{"id": "trivia:2636", "g": 0.03181235492229462, "topk": 0.021134686345855396, "tokens": 1217, "labels": [], "truncated": false}
+{"id": "trivia:2637", "g": 0.2737308740615845, "topk": 0.24405324459075928, "tokens": 393, "labels": [], "truncated": false}
+{"id": "trivia:2638", "g": 0.1989469826221466, "topk": 0.135786238525595, "tokens": 3531, "labels": [], "truncated": false}
+{"id": "trivia:2639", "g": 0.03730299323797226, "topk": 0.01658865064382553, "tokens": 4363, "labels": [], "truncated": false}
+{"id": "trivia:2640", "g": 0.027925007045269012, "topk": 0.01722286393245061, "tokens": 227, "labels": [], "truncated": false}
+{"id": "trivia:2641", "g": 0.1868794858455658, "topk": 0.19741308689117432, "tokens": 20997, "labels": [], "truncated": false}
+{"id": "trivia:2642", "g": 0.036048755049705505, "topk": 0.032804651806751885, "tokens": 615, "labels": [], "truncated": false}
+{"id": "trivia:2643", "g": 0.04522571712732315, "topk": 0.014492894833286604, "tokens": 600, "labels": [], "truncated": false}
+{"id": "trivia:2644", "g": 0.548470675945282, "topk": 0.6509030063947042, "tokens": 796, "labels": [{"start": 0, "end": 11}], "truncated": false}
+{"id": "trivia:2645", "g": 0.0758705586194992, "topk": 0.05591806769371033, "tokens": 817, "labels": [], "truncated": false}
+{"id": "trivia:2646", "g": 0.6416077613830566, "topk": 0.6664943993091583, "tokens": 468, "labels": [{"start": 0, "end": 92}], "truncated": false}
+{"id": "trivia:2647", "g": 0.1935262829065323, "topk": 0.12329952667156856, "tokens": 1368, "labels": [], "truncated": false}
+{"id": "trivia:2648", "g": 0.5453458428382874, "topk": 0.5073216706514359, "tokens": 1344, "labels": [{"start": 6, "end": 94}], "truncated": false}
+{"id": "trivia:2649", "g": 0.021576393395662308, "topk": 0.020130269850293796, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2650", "g": 0.9961104989051819, "topk": 0.9138894478480021, "tokens": 409, "labels": [{"start": 0, "end": 50}], "truncated": false}
+{"id": "trivia:2651", "g": 0.6614381074905396, "topk": 0.6950969099998474, "tokens": 448, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:2652", "g": 0.5765580534934998, "topk": 0.6732280453046163, "tokens": 289, "labels": [{"start": 0, "end": 10}], "truncated": false}
+{"id": "trivia:2653", "g": 0.29974597692489624, "topk": 0.386394202709198, "tokens": 359, "labels": [], "truncated": false}
+{"id": "trivia:2654", "g": 0.35564103722572327, "topk": 0.3540620108445485, "tokens": 3790, "labels": [], "truncated": false}
+{"id": "trivia:2655", "g": 0.03565666452050209, "topk": 0.04836481809616089, "tokens": 320, "labels": [], "truncated": false}
+{"id": "trivia:2656", "g": 0.3788180649280548, "topk": 0.47642722725868225, "tokens": 5835, "labels": [], "truncated": false}
+{"id": "trivia:2657", "g": 0.11893414705991745, "topk": 0.05968131103059825, "tokens": 3064, "labels": [], "truncated": false}
+{"id": "trivia:2658", "g": 0.048396915197372437, "topk": 0.024790147008995216, "tokens": 6835, "labels": [], "truncated": false}
+{"id": "trivia:2659", "g": 0.8897733688354492, "topk": 0.7706106503804525, "tokens": 316, "labels": [{"start": 0, "end": 47}], "truncated": false}
+{"id": "trivia:2660", "g": 0.016178764402866364, "topk": 0.00801709589237968, "tokens": 96, "labels": [], "truncated": false}
+{"id": "trivia:2661", "g": 0.023082250729203224, "topk": 0.014412274894615015, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2662", "g": 0.04777740314602852, "topk": 0.019969782419502737, "tokens": 8011, "labels": [], "truncated": false}
+{"id": "trivia:2663", "g": 0.5474805235862732, "topk": 0.6150412360827128, "tokens": 230, "labels": [{"start": 0, "end": 19}], "truncated": false}
+{"id": "trivia:2664", "g": 0.9461162090301514, "topk": 0.825040876865387, "tokens": 395, "labels": [{"start": 0, "end": 61}], "truncated": false}
+{"id": "trivia:2665", "g": 0.7291470766067505, "topk": 0.7627230087916056, "tokens": 287, "labels": [{"start": 0, "end": 45}], "truncated": false}
+{"id": "trivia:2666", "g": 0.031312279403209686, "topk": 0.03490036353468895, "tokens": 116, "labels": [], "truncated": false}
+{"id": "trivia:2668", "g": 0.6880208253860474, "topk": 0.727229634920756, "tokens": 21168, "labels": [{"start": 0, "end": 22}], "truncated": false}
+{"id": "trivia:2669", "g": 0.028043480589985847, "topk": 0.013198736744622389, "tokens": 337, "labels": [], "truncated": false}
+{"id": "trivia:2670", "g": 0.024433812126517296, "topk": 0.018399707973003387, "tokens": 589, "labels": [], "truncated": false}
+{"id": "trivia:2671", "g": 0.10027647763490677, "topk": 0.0709730548163255, "tokens": 401, "labels": [], "truncated": false}
+{"id": "trivia:2673", "g": 0.9791815280914307, "topk": 0.8648981253306071, "tokens": 1038, "labels": [{"start": 0, "end": 59}], "truncated": false}
+{"id": "trivia:2675", "g": 0.029842739924788475, "topk": 0.006761392061081197, "tokens": 8079, "labels": [], "truncated": false}
+{"id": "trivia:2676", "g": 0.05241749808192253, "topk": 0.08387488375107448, "tokens": 799, "labels": [], "truncated": false}
+{"id": "trivia:2677", "g": 0.0772022232413292, "topk": 0.03618085418235172, "tokens": 972, "labels": [], "truncated": false}
+{"id": "trivia:2678", "g": 0.04950467124581337, "topk": 0.01822930636505286, "tokens": 1289, "labels": [], "truncated": false}
+{"id": "trivia:2679", "g": 0.01794256828725338, "topk": 0.013843719847500324, "tokens": 1619, "labels": [], "truncated": false}
+{"id": "trivia:2680", "g": 0.3957343101501465, "topk": 0.5101524591445923, "tokens": 2751, "labels": [], "truncated": false}
+{"id": "trivia:2681", "g": 0.9999195337295532, "topk": 0.9192163149515787, "tokens": 746, "labels": [{"start": 0, "end": 35}], "truncated": false}
+{"id": "trivia:2682", "g": 0.49629825353622437, "topk": 0.5483522613843282, "tokens": 1336, "labels": [], "truncated": false}
+{"id": "trivia:2683", "g": 0.03726184740662575, "topk": 0.040131665766239166, "tokens": 262, "labels": [], "truncated": false}
+{"id": "trivia:2684", "g": 0.03371085599064827, "topk": 0.0385154572625955, "tokens": 651, "labels": [], "truncated": false}
+{"id": "trivia:2685", "g": 0.024077625945210457, "topk": 0.018864372745156288, "tokens": 21185, "labels": [], "truncated": false}
+{"id": "trivia:2686", "g": 0.6671457886695862, "topk": 0.7021352052688599, "tokens": 354, "labels": [{"start": 0, "end": 53}], "truncated": false}
+{"id": "trivia:2687", "g": 0.05621872469782829, "topk": 0.09940339128176372, "tokens": 601, "labels": [], "truncated": false}
+{"id": "trivia:2688", "g": 0.9213078022003174, "topk": 0.8266580502192179, "tokens": 328, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2689", "g": 0.07579712569713593, "topk": 0.05137115903198719, "tokens": 5747, "labels": [], "truncated": false}
+{"id": "trivia:2690", "g": 0.06003301218152046, "topk": 0.02678792630987508, "tokens": 20277, "labels": [], "truncated": false}
+{"id": "trivia:2691", "g": 0.25119760632514954, "topk": 0.30383749802907306, "tokens": 455, "labels": [], "truncated": false}
+{"id": "trivia:2692", "g": 0.1803109049797058, "topk": 0.26524438460667926, "tokens": 327, "labels": [], "truncated": false}
+{"id": "trivia:2693", "g": 0.38994210958480835, "topk": 0.3324950377146403, "tokens": 19678, "labels": [], "truncated": false}
+{"id": "trivia:2694", "g": 0.7679173946380615, "topk": 0.7876352667808533, "tokens": 270, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:2695", "g": 0.01760932244360447, "topk": 0.00947406484435002, "tokens": 172, "labels": [], "truncated": false}
+{"id": "trivia:2696", "g": 0.05952998250722885, "topk": 0.10472424328327179, "tokens": 412, "labels": [], "truncated": false}
+{"id": "trivia:2697", "g": 0.6804968118667603, "topk": 0.7000833749771118, "tokens": 426, "labels": [{"start": 0, "end": 56}], "truncated": false}
+{"id": "trivia:2698", "g": 0.3687278926372528, "topk": 0.437733660141627, "tokens": 529, "labels": [], "truncated": false}
+{"id": "trivia:2699", "g": 0.07927388697862625, "topk": 0.03857399076223374, "tokens": 746, "labels": [], "truncated": false}
+{"id": "trivia:2700", "g": 0.5503575205802917, "topk": 0.6045718789100647, "tokens": 16103, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2701", "g": 0.8555646538734436, "topk": 0.8081689675649008, "tokens": 174, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2702", "g": 0.40888887643814087, "topk": 0.4361844559510549, "tokens": 24822, "labels": [], "truncated": false}
+{"id": "trivia:2703", "g": 0.7955840229988098, "topk": 0.7180206142365932, "tokens": 11623, "labels": [{"start": 38, "end": 43}, {"start": 48, "end": 68}, {"start": 72, "end": 84}, {"start": 87, "end": 322}], "truncated": false}
+{"id": "trivia:2704", "g": 0.4208299219608307, "topk": 0.5172717769940695, "tokens": 388, "labels": [], "truncated": false}
+{"id": "trivia:2705", "g": 0.9783892631530762, "topk": 0.9039766788482666, "tokens": 189, "labels": [{"start": 0, "end": 35}], "truncated": false}
+{"id": "trivia:2706", "g": 0.20770655572414398, "topk": 0.15200374027093252, "tokens": 1369, "labels": [], "truncated": false}
+{"id": "trivia:2707", "g": 0.5658828616142273, "topk": 0.5398716727892557, "tokens": 246, "labels": [{"start": 60, "end": 70}], "truncated": false}
+{"id": "trivia:2708", "g": 0.07504481077194214, "topk": 0.07326112066706021, "tokens": 97, "labels": [], "truncated": false}
+{"id": "trivia:2709", "g": 0.33276328444480896, "topk": 0.3667180637518565, "tokens": 1039, "labels": [], "truncated": false}
+{"id": "trivia:2710", "g": 0.5596906542778015, "topk": 0.6233534415562948, "tokens": 386, "labels": [{"start": 0, "end": 17}], "truncated": false}
+{"id": "trivia:2711", "g": 0.026849957183003426, "topk": 0.02679978373150031, "tokens": 4323, "labels": [], "truncated": false}
+{"id": "trivia:2712", "g": 0.6685672402381897, "topk": 0.7084395736455917, "tokens": 433, "labels": [{"start": 0, "end": 85}], "truncated": false}
+{"id": "trivia:2713", "g": 0.07342410087585449, "topk": 0.05275180470198393, "tokens": 14533, "labels": [], "truncated": false}
+{"id": "trivia:2714", "g": 0.7708179354667664, "topk": 0.7740124662717184, "tokens": 846, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2715", "g": 0.362516850233078, "topk": 0.4190565546353658, "tokens": 238, "labels": [], "truncated": false}
+{"id": "trivia:2716", "g": 0.02211950346827507, "topk": 0.026798137774070103, "tokens": 6889, "labels": [], "truncated": false}
+{"id": "trivia:2717", "g": 0.9658435583114624, "topk": 0.8225919206937155, "tokens": 329, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:2718", "g": 0.13180115818977356, "topk": 0.2240928908189138, "tokens": 773, "labels": [], "truncated": false}
+{"id": "trivia:2719", "g": 0.682494044303894, "topk": 0.6125079154968261, "tokens": 331, "labels": [{"start": 37, "end": 103}], "truncated": false}
+{"id": "trivia:2720", "g": 0.7716571688652039, "topk": 0.7782907485961914, "tokens": 418, "labels": [{"start": 0, "end": 42}], "truncated": false}
+{"id": "trivia:2721", "g": 0.023982446640729904, "topk": 0.016930320610602696, "tokens": 144, "labels": [], "truncated": false}
+{"id": "trivia:2722", "g": 0.07659809291362762, "topk": 0.052812880277633666, "tokens": 826, "labels": [], "truncated": false}
+{"id": "trivia:2723", "g": 0.11425821483135223, "topk": 0.15583628912766775, "tokens": 2045, "labels": [], "truncated": false}
+{"id": "trivia:2724", "g": 0.0401403084397316, "topk": 0.013726852523783842, "tokens": 858, "labels": [], "truncated": false}
+{"id": "trivia:2726", "g": 0.6403252482414246, "topk": 0.6577493151028951, "tokens": 449, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:2727", "g": 0.5842915177345276, "topk": 0.6508536338806152, "tokens": 292, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2728", "g": 0.6375946402549744, "topk": 0.6254026293754578, "tokens": 317, "labels": [{"start": 0, "end": 30}], "truncated": false}
+{"id": "trivia:2729", "g": 0.5128815174102783, "topk": 0.4707977111850466, "tokens": 8315, "labels": [], "truncated": false}
+{"id": "trivia:2730", "g": 0.6932916641235352, "topk": 0.6896420419216156, "tokens": 427, "labels": [{"start": 0, "end": 22}, {"start": 26, "end": 85}], "truncated": false}
+{"id": "trivia:2731", "g": 0.02718646638095379, "topk": 0.02666151834030946, "tokens": 18411, "labels": [], "truncated": false}
+{"id": "trivia:2732", "g": 0.20628581941127777, "topk": 0.13864074181765318, "tokens": 5355, "labels": [], "truncated": false}
+{"id": "trivia:2733", "g": 0.025892158970236778, "topk": 0.011123630528648695, "tokens": 4262, "labels": [], "truncated": false}
+{"id": "trivia:2734", "g": 0.026968104764819145, "topk": 0.013295559833447138, "tokens": 674, "labels": [], "truncated": false}
+{"id": "trivia:2735", "g": 0.9999266862869263, "topk": 0.9621371626853943, "tokens": 7215, "labels": [{"start": 0, "end": 75}], "truncated": false}
+{"id": "trivia:2736", "g": 0.10781524330377579, "topk": 0.06080802256862323, "tokens": 9196, "labels": [], "truncated": false}
+{"id": "trivia:2737", "g": 0.03318440541625023, "topk": 0.03376186639070511, "tokens": 7074, "labels": [], "truncated": false}
+{"id": "trivia:2738", "g": 0.33357539772987366, "topk": 0.39773762226104736, "tokens": 217, "labels": [], "truncated": false}
+{"id": "trivia:2739", "g": 0.021908527240157127, "topk": 0.013185983213285605, "tokens": 24659, "labels": [], "truncated": false}
+{"id": "trivia:2740", "g": 0.9286945462226868, "topk": 0.8708625435829163, "tokens": 19493, "labels": [{"start": 0, "end": 86}], "truncated": false}
+{"id": "trivia:2741", "g": 0.1364060640335083, "topk": 0.22562043368816376, "tokens": 1866, "labels": [], "truncated": false}
+{"id": "trivia:2742", "g": 0.04827474430203438, "topk": 0.011200076693462001, "tokens": 1241, "labels": [], "truncated": false}
+{"id": "trivia:2743", "g": 0.02586589753627777, "topk": 0.011807951144874096, "tokens": 6817, "labels": [], "truncated": false}
+{"id": "trivia:2744", "g": 0.2624763548374176, "topk": 0.36992088953653973, "tokens": 330, "labels": [], "truncated": false}
+{"id": "trivia:2747", "g": 0.5597132444381714, "topk": 0.5980966091156006, "tokens": 598, "labels": [{"start": 0, "end": 27}], "truncated": false}
+{"id": "trivia:2748", "g": 0.07148903608322144, "topk": 0.028377743230925664, "tokens": 895, "labels": [], "truncated": false}
+{"id": "trivia:2749", "g": 0.01942337118089199, "topk": 0.011845629351834456, "tokens": 1524, "labels": [], "truncated": false}
+{"id": "trivia:2750", "g": 0.026857974007725716, "topk": 0.023527376353740692, "tokens": 793, "labels": [], "truncated": false}
+{"id": "trivia:2751", "g": 0.05915030464529991, "topk": 0.015362730948254466, "tokens": 161, "labels": [], "truncated": false}
+{"id": "trivia:2752", "g": 0.5380829572677612, "topk": 0.6046264966328939, "tokens": 8382, "labels": [{"start": 0, "end": 13}], "truncated": false}
+{"id": "trivia:2753", "g": 0.6328188180923462, "topk": 0.6126384437084198, "tokens": 1397, "labels": [{"start": 0, "end": 88}], "truncated": false}
+{"id": "trivia:2754", "g": 0.032017797231674194, "topk": 0.03051238569120566, "tokens": 2029, "labels": [], "truncated": false}
+{"id": "trivia:2755", "g": 0.102784164249897, "topk": 0.11336362610260646, "tokens": 361, "labels": [], "truncated": false}
+{"id": "trivia:2756", "g": 0.23949994146823883, "topk": 0.26212143898010254, "tokens": 276, "labels": [], "truncated": false}
+{"id": "trivia:2757", "g": 0.17207865417003632, "topk": 0.1991100928613118, "tokens": 303, "labels": [], "truncated": false}
+{"id": "trivia:2758", "g": 0.026364676654338837, "topk": 0.016404563871522743, "tokens": 366, "labels": [], "truncated": false}
+{"id": "trivia:2759", "g": 0.11415785551071167, "topk": 0.13156476120154062, "tokens": 498, "labels": [], "truncated": false}
+{"id": "trivia:2760", "g": 0.040153052657842636, "topk": 0.02264160569757223, "tokens": 1318, "labels": [], "truncated": false}
+{"id": "trivia:2761", "g": 0.9592005610466003, "topk": 0.8351520299911499, "tokens": 224, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2762", "g": 0.8387729525566101, "topk": 0.8091780781745911, "tokens": 478, "labels": [{"start": 0, "end": 205}, {"start": 208, "end": 302}], "truncated": false}
+{"id": "trivia:2763", "g": 0.20787474513053894, "topk": 0.20373393967747688, "tokens": 365, "labels": [], "truncated": false}
+{"id": "trivia:2764", "g": 0.9411135315895081, "topk": 0.8600826462109884, "tokens": 349, "labels": [{"start": 0, "end": 48}], "truncated": false}
+{"id": "trivia:2765", "g": 0.24104037880897522, "topk": 0.16471071405844254, "tokens": 804, "labels": [], "truncated": false}
+{"id": "trivia:2766", "g": 0.04313935339450836, "topk": 0.04425391679008802, "tokens": 433, "labels": [], "truncated": false}
+{"id": "trivia:2767", "g": 0.34551745653152466, "topk": 0.45242010553677875, "tokens": 1303, "labels": [], "truncated": false}
+{"id": "trivia:2768", "g": 0.580986738204956, "topk": 0.6262170076370239, "tokens": 1961, "labels": [{"start": 0, "end": 10}], "truncated": false}
+{"id": "trivia:2769", "g": 0.04874374344944954, "topk": 0.03318896765510241, "tokens": 2150, "labels": [], "truncated": false}
+{"id": "trivia:2770", "g": 0.22219650447368622, "topk": 0.35322649280230206, "tokens": 2162, "labels": [], "truncated": false}
+{"id": "trivia:2771", "g": 0.22219650447368622, "topk": 0.35322649280230206, "tokens": 2162, "labels": [], "truncated": false}
+{"id": "trivia:2772", "g": 0.24517300724983215, "topk": 0.3146207630634308, "tokens": 1893, "labels": [], "truncated": false}
+{"id": "trivia:2773", "g": 0.8978469371795654, "topk": 0.8456857601801554, "tokens": 1372, "labels": [{"start": 0, "end": 29}], "truncated": false}
+{"id": "trivia:2774", "g": 0.04957469925284386, "topk": 0.08143991976976395, "tokens": 676, "labels": [], "truncated": false}
+{"id": "trivia:2775", "g": 0.6662060618400574, "topk": 0.6930043697357178, "tokens": 3293, "labels": [], "truncated": false}
+{"id": "trivia:2776", "g": 0.548470675945282, "topk": 0.6509030063947042, "tokens": 796, "labels": [{"start": 0, "end": 11}], "truncated": false}
+{"id": "trivia:2777", "g": 0.6952041387557983, "topk": 0.6203845500946045, "tokens": 1144, "labels": [{"start": 0, "end": 101}], "truncated": false}
+{"id": "trivia:2778", "g": 0.33263471722602844, "topk": 0.2737822060783704, "tokens": 2227, "labels": [], "truncated": false}
+{"id": "trivia:2779", "g": 0.2368621826171875, "topk": 0.14053411781787872, "tokens": 2425, "labels": [], "truncated": false}
+{"id": "trivia:2780", "g": 0.22128060460090637, "topk": 0.3123284379641215, "tokens": 1361, "labels": [], "truncated": false}
+{"id": "trivia:2781", "g": 0.8032612204551697, "topk": 0.7936864892641703, "tokens": 613, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2782", "g": 0.1360781341791153, "topk": 0.14503325521945953, "tokens": 3347, "labels": [], "truncated": false}
+{"id": "trivia:2783", "g": 0.3656417727470398, "topk": 0.4465936024983724, "tokens": 1836, "labels": [], "truncated": false}
+{"id": "trivia:2784", "g": 0.032332900911569595, "topk": 0.046879321336746216, "tokens": 1177, "labels": [], "truncated": false}
+{"id": "trivia:2785", "g": 0.9214091897010803, "topk": 0.8038706580797831, "tokens": 5370, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2786", "g": 0.041907887905836105, "topk": 0.0567776324848334, "tokens": 255, "labels": [], "truncated": false}
+{"id": "trivia:2787", "g": 0.6986126899719238, "topk": 0.6837053298950195, "tokens": 5861, "labels": [{"start": 0, "end": 77}], "truncated": false}
+{"id": "trivia:2788", "g": 0.93459552526474, "topk": 0.8431825041770935, "tokens": 807, "labels": [{"start": 0, "end": 83}], "truncated": false}
+{"id": "trivia:2789", "g": 0.7167215943336487, "topk": 0.7435049613316854, "tokens": 1531, "labels": [{"start": 0, "end": 29}], "truncated": false}
+{"id": "trivia:2790", "g": 0.19939473271369934, "topk": 0.11085921060293913, "tokens": 1452, "labels": [], "truncated": false}
+{"id": "trivia:2791", "g": 0.1455041617155075, "topk": 0.16177591308951378, "tokens": 5020, "labels": [], "truncated": false}
+{"id": "trivia:2792", "g": 0.5463722348213196, "topk": 0.591291069984436, "tokens": 2946, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2793", "g": 0.024025753140449524, "topk": 0.024667851626873016, "tokens": 2887, "labels": [], "truncated": false}
+{"id": "trivia:2794", "g": 0.038577307015657425, "topk": 0.05056224142511686, "tokens": 1318, "labels": [], "truncated": false}
+{"id": "trivia:2795", "g": 0.1774439811706543, "topk": 0.19041929642359415, "tokens": 384, "labels": [], "truncated": false}
+{"id": "trivia:2796", "g": 0.6223990321159363, "topk": 0.6325369874636332, "tokens": 558, "labels": [{"start": 0, "end": 40}], "truncated": false}
+{"id": "trivia:2797", "g": 0.27634289860725403, "topk": 0.2853548526763916, "tokens": 1067, "labels": [], "truncated": false}
+{"id": "trivia:2798", "g": 0.5870616436004639, "topk": 0.6489102641741434, "tokens": 164, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2799", "g": 0.5041252374649048, "topk": 0.41809744184667413, "tokens": 3868, "labels": [], "truncated": false}
+{"id": "trivia:2800", "g": 0.9997132420539856, "topk": 0.9142014384269714, "tokens": 2736, "labels": [{"start": 0, "end": 13}], "truncated": false}
+{"id": "trivia:2801", "g": 0.635241687297821, "topk": 0.688883384068807, "tokens": 2553, "labels": [{"start": 0, "end": 12}], "truncated": false}
+{"id": "trivia:2802", "g": 0.8020558953285217, "topk": 0.7574745416641235, "tokens": 4384, "labels": [{"start": 0, "end": 6}], "truncated": false}
+{"id": "trivia:2803", "g": 0.043167803436517715, "topk": 0.06392209231853485, "tokens": 1713, "labels": [], "truncated": false}
+{"id": "trivia:2804", "g": 0.2796300947666168, "topk": 0.35480116804440814, "tokens": 1747, "labels": [], "truncated": false}
+{"id": "trivia:2805", "g": 0.027872078120708466, "topk": 0.015637157174448173, "tokens": 968, "labels": [], "truncated": false}
+{"id": "trivia:2806", "g": 0.24171409010887146, "topk": 0.20896173268556595, "tokens": 1367, "labels": [], "truncated": false}
+{"id": "trivia:2809", "g": 0.6606007218360901, "topk": 0.5918436646461487, "tokens": 8063, "labels": [{"start": 0, "end": 50}], "truncated": false}
+{"id": "trivia:2810", "g": 0.10476516932249069, "topk": 0.164572204152743, "tokens": 10803, "labels": [], "truncated": false}
+{"id": "trivia:2811", "g": 0.5008546113967896, "topk": 0.5119098842144012, "tokens": 10848, "labels": [{"start": 52, "end": 103}], "truncated": false}
+{"id": "trivia:2812", "g": 0.8911129236221313, "topk": 0.7958256696399889, "tokens": 10969, "labels": [{"start": 0, "end": 3}, {"start": 6, "end": 136}, {"start": 294, "end": 304}, {"start": 321, "end": 389}], "truncated": false}
+{"id": "trivia:2813", "g": 0.03301025554537773, "topk": 0.029382439330220222, "tokens": 6792, "labels": [], "truncated": false}
+{"id": "trivia:2814", "g": 0.11016808450222015, "topk": 0.09735133995612462, "tokens": 6773, "labels": [], "truncated": false}
+{"id": "trivia:2815", "g": 0.060483623296022415, "topk": 0.05740997660905123, "tokens": 6058, "labels": [], "truncated": false}
+{"id": "trivia:2816", "g": 0.25711292028427124, "topk": 0.22118143737316132, "tokens": 6093, "labels": [], "truncated": false}
+{"id": "trivia:2817", "g": 0.28303298354148865, "topk": 0.34568636616071063, "tokens": 3520, "labels": [], "truncated": false}
+{"id": "trivia:2818", "g": 0.1750870943069458, "topk": 0.21726804971694946, "tokens": 3535, "labels": [], "truncated": false}
+{"id": "trivia:2819", "g": 0.17644596099853516, "topk": 0.11162813566625118, "tokens": 1214, "labels": [], "truncated": false}
+{"id": "trivia:2820", "g": 0.045304276049137115, "topk": 0.016046315830733095, "tokens": 463, "labels": [], "truncated": false}
+{"id": "trivia:2821", "g": 0.8296157121658325, "topk": 0.7745227416356405, "tokens": 149, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:2822", "g": 0.73691725730896, "topk": 0.7678436040878296, "tokens": 342, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2823", "g": 0.657196581363678, "topk": 0.7185133496920267, "tokens": 254, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2824", "g": 0.43432605266571045, "topk": 0.4960109492142995, "tokens": 267, "labels": [], "truncated": false}
+{"id": "trivia:2825", "g": 0.4502795934677124, "topk": 0.4634546438852946, "tokens": 257, "labels": [], "truncated": false}
+{"id": "trivia:2826", "g": 0.8549394607543945, "topk": 0.7918043732643127, "tokens": 368, "labels": [{"start": 0, "end": 6}], "truncated": false}
+{"id": "trivia:2827", "g": 0.7243994474411011, "topk": 0.7584065596262614, "tokens": 373, "labels": [{"start": 0, "end": 6}], "truncated": false}
+{"id": "trivia:2828", "g": 0.7353247404098511, "topk": 0.7775896787643433, "tokens": 351, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2829", "g": 0.5092465877532959, "topk": 0.5864217678705851, "tokens": 237, "labels": [{"start": 0, "end": 6}], "truncated": false}
+{"id": "trivia:2830", "g": 0.951890230178833, "topk": 0.8671634197235107, "tokens": 256, "labels": [{"start": 0, "end": 24}], "truncated": false}
+{"id": "trivia:2831", "g": 0.33268558979034424, "topk": 0.3693059980869293, "tokens": 420, "labels": [], "truncated": false}
+{"id": "trivia:2832", "g": 0.8800984025001526, "topk": 0.8088343540827433, "tokens": 383, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2833", "g": 0.613804280757904, "topk": 0.6932110786437988, "tokens": 321, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2834", "g": 0.8668644428253174, "topk": 0.8054098884264628, "tokens": 432, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2835", "g": 0.8495416045188904, "topk": 0.8072749574979147, "tokens": 424, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2836", "g": 0.29223448038101196, "topk": 0.4008184942332181, "tokens": 506, "labels": [], "truncated": false}
+{"id": "trivia:2837", "g": 0.42619913816452026, "topk": 0.5100126365820566, "tokens": 482, "labels": [], "truncated": false}
+{"id": "trivia:2838", "g": 0.2803705334663391, "topk": 0.36504730582237244, "tokens": 389, "labels": [], "truncated": false}
+{"id": "trivia:2839", "g": 0.24455150961875916, "topk": 0.3252099851767222, "tokens": 374, "labels": [], "truncated": false}
+{"id": "trivia:2840", "g": 0.7294330596923828, "topk": 0.751048723856608, "tokens": 183, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:2841", "g": 0.6317290663719177, "topk": 0.6286474466323853, "tokens": 427, "labels": [{"start": 0, "end": 21}, {"start": 26, "end": 85}], "truncated": false}
+{"id": "trivia:2842", "g": 0.7898327708244324, "topk": 0.8004117012023926, "tokens": 352, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2843", "g": 0.5713940262794495, "topk": 0.6488820314407349, "tokens": 341, "labels": [{"start": 0, "end": 24}], "truncated": false}
+{"id": "trivia:2844", "g": 0.45131728053092957, "topk": 0.5122888386249542, "tokens": 328, "labels": [], "truncated": false}
+{"id": "trivia:2845", "g": 0.7870842218399048, "topk": 0.7349574963251749, "tokens": 319, "labels": [{"start": 0, "end": 65}], "truncated": false}
+{"id": "trivia:2846", "g": 0.8248998522758484, "topk": 0.8013054927190145, "tokens": 293, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:2847", "g": 0.9920248985290527, "topk": 0.8826272885004679, "tokens": 399, "labels": [{"start": 0, "end": 39}], "truncated": false}
+{"id": "trivia:2848", "g": 0.7440268397331238, "topk": 0.730362594127655, "tokens": 324, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:2849", "g": 0.9440935254096985, "topk": 0.8582664926846822, "tokens": 259, "labels": [{"start": 0, "end": 40}], "truncated": false}
+{"id": "trivia:2850", "g": 0.7563998699188232, "topk": 0.7628173430760702, "tokens": 235, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:2851", "g": 0.05445623770356178, "topk": 0.057546245555082955, "tokens": 384, "labels": [], "truncated": false}
+{"id": "trivia:2852", "g": 0.585932731628418, "topk": 0.6231780529022217, "tokens": 357, "labels": [{"start": 0, "end": 114}], "truncated": false}
+{"id": "trivia:2853", "g": 0.99785977602005, "topk": 0.9184396266937256, "tokens": 217, "labels": [{"start": 0, "end": 56}], "truncated": false}
+{"id": "trivia:2854", "g": 0.6959583163261414, "topk": 0.7379452188809713, "tokens": 397, "labels": [{"start": 0, "end": 44}], "truncated": false}
+{"id": "trivia:2855", "g": 0.5269280672073364, "topk": 0.5802708069483439, "tokens": 395, "labels": [{"start": 0, "end": 18}], "truncated": false}
+{"id": "trivia:2856", "g": 0.08855108916759491, "topk": 0.11251348505417506, "tokens": 380, "labels": [], "truncated": false}
+{"id": "trivia:2857", "g": 0.7114437818527222, "topk": 0.6800332466761271, "tokens": 307, "labels": [{"start": 0, "end": 54}], "truncated": false}
+{"id": "trivia:2858", "g": 0.40255752205848694, "topk": 0.48664723833401996, "tokens": 341, "labels": [], "truncated": false}
+{"id": "trivia:2859", "g": 0.33578380942344666, "topk": 0.47621379295984906, "tokens": 334, "labels": [], "truncated": false}
+{"id": "trivia:2860", "g": 0.031544048339128494, "topk": 0.024302835886677105, "tokens": 355, "labels": [], "truncated": false}
+{"id": "trivia:2861", "g": 0.9983515739440918, "topk": 0.9282353719075521, "tokens": 370, "labels": [{"start": 0, "end": 64}], "truncated": false}
+{"id": "trivia:2862", "g": 0.6963828206062317, "topk": 0.6879926721254984, "tokens": 360, "labels": [], "truncated": false}
+{"id": "trivia:2863", "g": 0.7313337326049805, "topk": 0.7708204388618469, "tokens": 249, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2864", "g": 0.8342240452766418, "topk": 0.7948330044746399, "tokens": 299, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:2865", "g": 0.022483043372631073, "topk": 0.023285241176684696, "tokens": 162, "labels": [], "truncated": false}
+{"id": "trivia:2866", "g": 0.029357587918639183, "topk": 0.02311901810268561, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2867", "g": 0.023542603477835655, "topk": 0.014695349149405956, "tokens": 193, "labels": [], "truncated": false}
+{"id": "trivia:2868", "g": 0.5726363062858582, "topk": 0.5338195604937417, "tokens": 281, "labels": [{"start": 0, "end": 12}], "truncated": false}
+{"id": "trivia:2869", "g": 0.0406668558716774, "topk": 0.03233779097596804, "tokens": 205, "labels": [], "truncated": false}
+{"id": "trivia:2870", "g": 0.8191287517547607, "topk": 0.8039703369140625, "tokens": 312, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:2871", "g": 0.041525520384311676, "topk": 0.021755315363407135, "tokens": 431, "labels": [], "truncated": false}
+{"id": "trivia:2872", "g": 0.9836176633834839, "topk": 0.8554225365320841, "tokens": 366, "labels": [{"start": 0, "end": 41}], "truncated": false}
+{"id": "trivia:2873", "g": 0.19067488610744476, "topk": 0.27781789501508075, "tokens": 416, "labels": [], "truncated": false}
+{"id": "trivia:2874", "g": 0.421841561794281, "topk": 0.45432589451471966, "tokens": 310, "labels": [], "truncated": false}
+{"id": "trivia:2875", "g": 0.6328140497207642, "topk": 0.6734796762466431, "tokens": 388, "labels": [], "truncated": false}
+{"id": "trivia:2876", "g": 0.7136965990066528, "topk": 0.7482480009396871, "tokens": 280, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2877", "g": 0.4229397773742676, "topk": 0.44354920585950214, "tokens": 274, "labels": [], "truncated": false}
+{"id": "trivia:2878", "g": 0.40164315700531006, "topk": 0.45563867688179016, "tokens": 286, "labels": [], "truncated": false}
+{"id": "trivia:2879", "g": 0.6881349086761475, "topk": 0.7041449546813965, "tokens": 281, "labels": [], "truncated": false}
+{"id": "trivia:2880", "g": 0.06390000879764557, "topk": 0.06307571257154147, "tokens": 543, "labels": [], "truncated": false}
+{"id": "trivia:2881", "g": 0.9940675497055054, "topk": 0.9124287843704224, "tokens": 330, "labels": [{"start": 0, "end": 115}], "truncated": false}
+{"id": "trivia:2882", "g": 0.6829922795295715, "topk": 0.7010021805763245, "tokens": 268, "labels": [], "truncated": false}
+{"id": "trivia:2883", "g": 0.03613099083304405, "topk": 0.051434364169836044, "tokens": 247, "labels": [], "truncated": false}
+{"id": "trivia:2884", "g": 0.9861118793487549, "topk": 0.886649227142334, "tokens": 309, "labels": [{"start": 0, "end": 109}], "truncated": false}
+{"id": "trivia:2885", "g": 0.6929667592048645, "topk": 0.7048887610435486, "tokens": 251, "labels": [], "truncated": false}
+{"id": "trivia:2886", "g": 0.8811383247375488, "topk": 0.8081868290901184, "tokens": 401, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:2887", "g": 0.027814215049147606, "topk": 0.017050277441740036, "tokens": 364, "labels": [], "truncated": false}
+{"id": "trivia:2888", "g": 0.9910258650779724, "topk": 0.9072204828262329, "tokens": 321, "labels": [{"start": 0, "end": 60}], "truncated": false}
+{"id": "trivia:2889", "g": 0.7062076926231384, "topk": 0.699121356010437, "tokens": 414, "labels": [], "truncated": false}
+{"id": "trivia:2890", "g": 0.45053428411483765, "topk": 0.4915627936522166, "tokens": 437, "labels": [], "truncated": false}
+{"id": "trivia:2891", "g": 0.7377709746360779, "topk": 0.769704004128774, "tokens": 478, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2892", "g": 0.6854533553123474, "topk": 0.7026333808898926, "tokens": 173, "labels": [], "truncated": false}
+{"id": "trivia:2893", "g": 0.6694802045822144, "topk": 0.7192018628120422, "tokens": 175, "labels": [{"start": 0, "end": 6}], "truncated": false}
+{"id": "trivia:2894", "g": 0.050025105476379395, "topk": 0.033896765361229576, "tokens": 289, "labels": [], "truncated": false}
+{"id": "trivia:2895", "g": 0.5294869542121887, "topk": 0.5841436386108398, "tokens": 295, "labels": [], "truncated": false}
+{"id": "trivia:2896", "g": 0.8447085618972778, "topk": 0.7367618978023529, "tokens": 296, "labels": [], "truncated": false}
+{"id": "trivia:2897", "g": 0.709796667098999, "topk": 0.7039670348167419, "tokens": 414, "labels": [], "truncated": false}
+{"id": "trivia:2898", "g": 0.36922964453697205, "topk": 0.4520324369271596, "tokens": 431, "labels": [], "truncated": false}
+{"id": "trivia:2899", "g": 0.30482080578804016, "topk": 0.3672604411840439, "tokens": 826, "labels": [], "truncated": false}
+{"id": "trivia:2900", "g": 0.817007303237915, "topk": 0.814120352268219, "tokens": 343, "labels": [{"start": 0, "end": 45}], "truncated": false}
+{"id": "trivia:2901", "g": 0.8313770890235901, "topk": 0.8065600593884786, "tokens": 342, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2902", "g": 0.7246352434158325, "topk": 0.6938618421554565, "tokens": 330, "labels": [], "truncated": false}
+{"id": "trivia:2903", "g": 0.3334657549858093, "topk": 0.44969133536020917, "tokens": 615, "labels": [], "truncated": false}
+{"id": "trivia:2904", "g": 0.9700416922569275, "topk": 0.8397654891014099, "tokens": 593, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2905", "g": 0.8239560723304749, "topk": 0.7509191036224365, "tokens": 360, "labels": [], "truncated": false}
+{"id": "trivia:2906", "g": 0.8169878125190735, "topk": 0.7599233090877533, "tokens": 360, "labels": [], "truncated": false}
+{"id": "trivia:2907", "g": 0.7708964943885803, "topk": 0.7939361532529196, "tokens": 358, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2908", "g": 0.6874054670333862, "topk": 0.6885990500450134, "tokens": 313, "labels": [], "truncated": false}
+{"id": "trivia:2909", "g": 0.8555646538734436, "topk": 0.8081689675649008, "tokens": 174, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2910", "g": 0.4409550130367279, "topk": 0.45987628897031146, "tokens": 264, "labels": [], "truncated": false}
+{"id": "trivia:2911", "g": 0.03908083587884903, "topk": 0.035948662708202996, "tokens": 354, "labels": [], "truncated": false}
+{"id": "trivia:2912", "g": 0.6539627909660339, "topk": 0.6975331902503967, "tokens": 330, "labels": [{"start": 0, "end": 24}], "truncated": false}
+{"id": "trivia:2913", "g": 0.703338623046875, "topk": 0.7227099686861038, "tokens": 466, "labels": [{"start": 0, "end": 92}], "truncated": false}
+{"id": "trivia:2914", "g": 0.021576393395662308, "topk": 0.020130269850293796, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2915", "g": 0.021576393395662308, "topk": 0.020130269850293796, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:2916", "g": 0.9048120975494385, "topk": 0.8064854542414347, "tokens": 409, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2917", "g": 0.5988370180130005, "topk": 0.6742330392201742, "tokens": 419, "labels": [{"start": 0, "end": 45}], "truncated": false}
+{"id": "trivia:2918", "g": 0.6015444397926331, "topk": 0.6234574913978577, "tokens": 233, "labels": [{"start": 0, "end": 70}], "truncated": false}
+{"id": "trivia:2919", "g": 0.21356083452701569, "topk": 0.2721831699212392, "tokens": 331, "labels": [], "truncated": false}
+{"id": "trivia:2920", "g": 0.927958071231842, "topk": 0.8267332792282105, "tokens": 365, "labels": [{"start": 0, "end": 109}], "truncated": false}
+{"id": "trivia:2921", "g": 0.8834747672080994, "topk": 0.8468195199966431, "tokens": 311, "labels": [{"start": 0, "end": 44}], "truncated": false}
+{"id": "trivia:2922", "g": 0.921352744102478, "topk": 0.8017491896947225, "tokens": 331, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:2923", "g": 0.7587424516677856, "topk": 0.8078569173812866, "tokens": 329, "labels": [{"start": 0, "end": 16}], "truncated": false}
+{"id": "trivia:2924", "g": 0.7477073073387146, "topk": 0.7937233448028564, "tokens": 265, "labels": [{"start": 0, "end": 12}], "truncated": false}
+{"id": "trivia:2925", "g": 0.5703600645065308, "topk": 0.6627815812826157, "tokens": 295, "labels": [{"start": 0, "end": 80}], "truncated": false}
+{"id": "trivia:2926", "g": 0.6579256057739258, "topk": 0.5338778495788574, "tokens": 535, "labels": [{"start": 26, "end": 48}, {"start": 52, "end": 77}], "truncated": false}
+{"id": "trivia:2927", "g": 0.8384740352630615, "topk": 0.8294990658760071, "tokens": 433, "labels": [{"start": 0, "end": 91}], "truncated": false}
+{"id": "trivia:2928", "g": 0.7399957180023193, "topk": 0.7704646984736124, "tokens": 375, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2929", "g": 0.47597575187683105, "topk": 0.5655498305956522, "tokens": 398, "labels": [], "truncated": false}
+{"id": "trivia:2930", "g": 0.10281244665384293, "topk": 0.12809246281782785, "tokens": 361, "labels": [], "truncated": false}
+{"id": "trivia:2931", "g": 0.6003284454345703, "topk": 0.6528876622517904, "tokens": 291, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:2932", "g": 0.038007333874702454, "topk": 0.029050066446264584, "tokens": 198, "labels": [], "truncated": false}
+{"id": "trivia:2933", "g": 0.040624238550662994, "topk": 0.05756640310088793, "tokens": 271, "labels": [], "truncated": false}
+{"id": "trivia:2934", "g": 0.09431308507919312, "topk": 0.09435688704252243, "tokens": 302, "labels": [], "truncated": false}
+{"id": "trivia:2935", "g": 0.877289891242981, "topk": 0.8111059864362081, "tokens": 221, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2936", "g": 0.5707653760910034, "topk": 0.6392806172370911, "tokens": 296, "labels": [{"start": 0, "end": 11}], "truncated": false}
+{"id": "trivia:2937", "g": 0.821337878704071, "topk": 0.7791167894999186, "tokens": 324, "labels": [{"start": 0, "end": 15}], "truncated": false}
+{"id": "trivia:2938", "g": 0.05524049699306488, "topk": 0.08727125823497772, "tokens": 284, "labels": [], "truncated": false}
+{"id": "trivia:2939", "g": 0.7118226885795593, "topk": 0.7772958079973856, "tokens": 377, "labels": [{"start": 0, "end": 17}], "truncated": false}
+{"id": "trivia:2940", "g": 0.9827846884727478, "topk": 0.8488449851671854, "tokens": 537, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2941", "g": 0.9108195304870605, "topk": 0.8400371074676514, "tokens": 434, "labels": [{"start": 0, "end": 92}], "truncated": false}
+{"id": "trivia:2942", "g": 0.9822883605957031, "topk": 0.9059875011444092, "tokens": 394, "labels": [{"start": 0, "end": 28}], "truncated": false}
+{"id": "trivia:2943", "g": 0.5074815154075623, "topk": 0.5735933979352316, "tokens": 309, "labels": [{"start": 0, "end": 48}], "truncated": false}
+{"id": "trivia:2944", "g": 0.6983891129493713, "topk": 0.6834328770637512, "tokens": 303, "labels": [], "truncated": false}
+{"id": "trivia:2945", "g": 0.5115745067596436, "topk": 0.5764235854148865, "tokens": 314, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2946", "g": 0.18595701456069946, "topk": 0.17218701044718424, "tokens": 428, "labels": [], "truncated": false}
+{"id": "trivia:2947", "g": 0.8883914947509766, "topk": 0.7876013914744059, "tokens": 313, "labels": [{"start": 0, "end": 27}], "truncated": false}
+{"id": "trivia:2948", "g": 0.3114611804485321, "topk": 0.34446752071380615, "tokens": 434, "labels": [], "truncated": false}
+{"id": "trivia:2949", "g": 0.8405651450157166, "topk": 0.7433565407991409, "tokens": 528, "labels": [{"start": 0, "end": 93}], "truncated": false}
+{"id": "trivia:2950", "g": 0.11751124262809753, "topk": 0.10320889453093211, "tokens": 195, "labels": [], "truncated": false}
+{"id": "trivia:2951", "g": 0.978943407535553, "topk": 0.8439595301946005, "tokens": 295, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:2952", "g": 0.609495222568512, "topk": 0.6593336462974548, "tokens": 414, "labels": [], "truncated": false}
+{"id": "trivia:2953", "g": 0.6497660279273987, "topk": 0.7047744989395142, "tokens": 363, "labels": [{"start": 0, "end": 16}], "truncated": false}
+{"id": "trivia:2954", "g": 0.5045937895774841, "topk": 0.5490433573722839, "tokens": 316, "labels": [], "truncated": false}
+{"id": "trivia:2955", "g": 0.03960234671831131, "topk": 0.05935283377766609, "tokens": 128, "labels": [], "truncated": false}
+{"id": "trivia:2956", "g": 0.07504481077194214, "topk": 0.07326112066706021, "tokens": 97, "labels": [], "truncated": false}
+{"id": "trivia:2957", "g": 0.025842612609267235, "topk": 0.027286294226845104, "tokens": 135, "labels": [], "truncated": false}
+{"id": "trivia:2958", "g": 0.20850980281829834, "topk": 0.16954102367162704, "tokens": 107, "labels": [], "truncated": false}
+{"id": "trivia:2959", "g": 0.7163160443305969, "topk": 0.7000203331311544, "tokens": 97, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:2960", "g": 0.05731504410505295, "topk": 0.08803972601890564, "tokens": 171, "labels": [], "truncated": false}
+{"id": "trivia:2961", "g": 0.204300656914711, "topk": 0.30593494574228924, "tokens": 90, "labels": [], "truncated": false}
+{"id": "trivia:2962", "g": 0.02586418017745018, "topk": 0.02159765486915906, "tokens": 141, "labels": [], "truncated": false}
+{"id": "trivia:2963", "g": 0.03107386827468872, "topk": 0.026881206159790356, "tokens": 91, "labels": [], "truncated": false}
+{"id": "trivia:2964", "g": 0.15720312297344208, "topk": 0.1587959627310435, "tokens": 100, "labels": [], "truncated": false}
+{"id": "trivia:2965", "g": 0.06601861864328384, "topk": 0.08593985189994176, "tokens": 120, "labels": [], "truncated": false}
+{"id": "trivia:2966", "g": 0.5474805235862732, "topk": 0.6150412360827128, "tokens": 230, "labels": [{"start": 0, "end": 19}], "truncated": false}
+{"id": "trivia:2967", "g": 0.06497003138065338, "topk": 0.10835170249144237, "tokens": 126, "labels": [], "truncated": false}
+{"id": "trivia:2968", "g": 0.034901101142168045, "topk": 0.03480803966522217, "tokens": 125, "labels": [], "truncated": false}
+{"id": "trivia:2969", "g": 0.15888141095638275, "topk": 0.2252443532148997, "tokens": 149, "labels": [], "truncated": false}
+{"id": "trivia:2970", "g": 0.17364448308944702, "topk": 0.18593340615431467, "tokens": 76, "labels": [], "truncated": false}
+{"id": "trivia:2971", "g": 0.10821619629859924, "topk": 0.16615223387877145, "tokens": 172, "labels": [], "truncated": false}
+{"id": "trivia:2972", "g": 0.5891095399856567, "topk": 0.6604181230068207, "tokens": 158, "labels": [{"start": 0, "end": 80}], "truncated": false}
+{"id": "trivia:2973", "g": 0.06525958329439163, "topk": 0.10607356329758962, "tokens": 202, "labels": [], "truncated": false}
+{"id": "trivia:2974", "g": 0.10682343691587448, "topk": 0.19028820594151816, "tokens": 87, "labels": [], "truncated": false}
+{"id": "trivia:2975", "g": 0.02272745594382286, "topk": 0.0062738144770264626, "tokens": 112, "labels": [], "truncated": false}
+{"id": "trivia:2976", "g": 0.33716699481010437, "topk": 0.41146424412727356, "tokens": 181, "labels": [], "truncated": false}
+{"id": "trivia:2977", "g": 0.034853462129831314, "topk": 0.020085590581099193, "tokens": 190, "labels": [], "truncated": false}
+{"id": "trivia:2978", "g": 0.5660694241523743, "topk": 0.5417139530181885, "tokens": 100, "labels": [{"start": 5, "end": 71}], "truncated": false}
+{"id": "trivia:2979", "g": 0.54860919713974, "topk": 0.5978734890619913, "tokens": 140, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:2980", "g": 0.4452817738056183, "topk": 0.4951804081598918, "tokens": 113, "labels": [], "truncated": false}
+{"id": "trivia:2981", "g": 0.149454265832901, "topk": 0.24247797826925913, "tokens": 173, "labels": [], "truncated": false}
+{"id": "trivia:2982", "g": 0.07576340436935425, "topk": 0.06787575657169025, "tokens": 107, "labels": [], "truncated": false}
+{"id": "trivia:2983", "g": 0.9555191993713379, "topk": 0.8342151641845703, "tokens": 106, "labels": [{"start": 0, "end": 11}], "truncated": false}
+{"id": "trivia:2984", "g": 0.10746045410633087, "topk": 0.09279027829567592, "tokens": 97, "labels": [], "truncated": false}
+{"id": "trivia:2985", "g": 0.8492637872695923, "topk": 0.7623682419459025, "tokens": 158, "labels": [{"start": 0, "end": 45}], "truncated": false}
+{"id": "trivia:2986", "g": 0.030851108953356743, "topk": 0.02006549760699272, "tokens": 87, "labels": [], "truncated": false}
+{"id": "trivia:2987", "g": 0.14214663207530975, "topk": 0.20877600212891897, "tokens": 117, "labels": [], "truncated": false}
+{"id": "trivia:2988", "g": 0.9750412106513977, "topk": 0.8602980375289917, "tokens": 188, "labels": [{"start": 0, "end": 19}], "truncated": false}
+{"id": "trivia:2989", "g": 0.04673072695732117, "topk": 0.027165073280533154, "tokens": 100, "labels": [], "truncated": false}
+{"id": "trivia:2990", "g": 0.04575836658477783, "topk": 0.06461589907606442, "tokens": 112, "labels": [], "truncated": false}
+{"id": "trivia:2991", "g": 0.01779334619641304, "topk": 0.030792271097501118, "tokens": 126, "labels": [], "truncated": false}
+{"id": "trivia:2992", "g": 0.40094879269599915, "topk": 0.5088467995325724, "tokens": 105, "labels": [], "truncated": false}
+{"id": "trivia:2993", "g": 0.34283339977264404, "topk": 0.41999491055806476, "tokens": 143, "labels": [], "truncated": false}
+{"id": "trivia:2994", "g": 0.024229848757386208, "topk": 0.02075291983783245, "tokens": 128, "labels": [], "truncated": false}
+{"id": "trivia:2995", "g": 0.024229848757386208, "topk": 0.02075291983783245, "tokens": 128, "labels": [], "truncated": false}
+{"id": "trivia:2996", "g": 0.12153781205415726, "topk": 0.16471217572689056, "tokens": 147, "labels": [], "truncated": false}
+{"id": "trivia:2997", "g": 0.05642487853765488, "topk": 0.0522152545551459, "tokens": 104, "labels": [], "truncated": false}
+{"id": "trivia:2998", "g": 0.07852938771247864, "topk": 0.05556190758943558, "tokens": 809, "labels": [], "truncated": false}
+{"id": "trivia:2999", "g": 0.16982215642929077, "topk": 0.2176100562016169, "tokens": 842, "labels": [], "truncated": false}
+{"id": "trivia:3000", "g": 0.0677051693201065, "topk": 0.04067411025365194, "tokens": 1348, "labels": [], "truncated": false}
+{"id": "trivia:3001", "g": 0.3184686303138733, "topk": 0.315194030602773, "tokens": 591, "labels": [], "truncated": false}
+{"id": "trivia:3002", "g": 0.03629307448863983, "topk": 0.02742014204462369, "tokens": 562, "labels": [], "truncated": false}
+{"id": "trivia:3003", "g": 0.801922082901001, "topk": 0.7590107719103495, "tokens": 938, "labels": [{"start": 0, "end": 72}], "truncated": false}
+{"id": "trivia:3004", "g": 0.03475867211818695, "topk": 0.05090553437670072, "tokens": 566, "labels": [], "truncated": false}
+{"id": "trivia:3005", "g": 0.04619778320193291, "topk": 0.05334879085421562, "tokens": 694, "labels": [], "truncated": false}
+{"id": "trivia:3006", "g": 0.4192010164260864, "topk": 0.32638434001377653, "tokens": 1275, "labels": [], "truncated": false}
+{"id": "trivia:3007", "g": 0.05561519414186478, "topk": 0.0473006417353948, "tokens": 655, "labels": [], "truncated": false}
+{"id": "trivia:3008", "g": 0.07007115334272385, "topk": 0.051710468530654904, "tokens": 646, "labels": [], "truncated": false}
+{"id": "trivia:3009", "g": 0.5531693696975708, "topk": 0.6177775859832764, "tokens": 774, "labels": [{"start": 0, "end": 34}], "truncated": false}
+{"id": "trivia:3010", "g": 0.1938410848379135, "topk": 0.1691766083240509, "tokens": 762, "labels": [], "truncated": false}
+{"id": "trivia:3011", "g": 0.026514507830142975, "topk": 0.012698168555895487, "tokens": 698, "labels": [], "truncated": false}
+{"id": "trivia:3012", "g": 0.053266219794750214, "topk": 0.04012903074423472, "tokens": 1148, "labels": [], "truncated": false}
+{"id": "trivia:3013", "g": 0.05670103058218956, "topk": 0.027034009620547295, "tokens": 814, "labels": [], "truncated": false}
+{"id": "trivia:3014", "g": 0.02858392521739006, "topk": 0.02647704320649306, "tokens": 806, "labels": [], "truncated": false}
+{"id": "trivia:3015", "g": 0.9911754131317139, "topk": 0.8523925940195719, "tokens": 631, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:3016", "g": 0.18159164488315582, "topk": 0.18994325399398804, "tokens": 932, "labels": [], "truncated": false}
+{"id": "trivia:3017", "g": 0.024246005341410637, "topk": 0.0198549988369147, "tokens": 891, "labels": [], "truncated": false}
+{"id": "trivia:3018", "g": 0.050513509660959244, "topk": 0.0654194988310337, "tokens": 726, "labels": [], "truncated": false}
+{"id": "trivia:3019", "g": 0.05621872469782829, "topk": 0.09940339128176372, "tokens": 601, "labels": [], "truncated": false}
+{"id": "trivia:3020", "g": 0.15785948932170868, "topk": 0.2111851970354716, "tokens": 839, "labels": [], "truncated": false}
+{"id": "trivia:3021", "g": 0.07132121920585632, "topk": 0.12756334245204926, "tokens": 767, "labels": [], "truncated": false}
+{"id": "trivia:3022", "g": 0.37297335267066956, "topk": 0.47384460767110187, "tokens": 806, "labels": [], "truncated": false}
+{"id": "trivia:3023", "g": 0.9999878406524658, "topk": 0.95294322570165, "tokens": 719, "labels": [{"start": 0, "end": 33}], "truncated": false}
+{"id": "trivia:3024", "g": 0.770938515663147, "topk": 0.7430303394794464, "tokens": 824, "labels": [], "truncated": false}
+{"id": "trivia:3025", "g": 0.05241749808192253, "topk": 0.08387488375107448, "tokens": 799, "labels": [], "truncated": false}
+{"id": "trivia:3026", "g": 0.23667028546333313, "topk": 0.29070602854092914, "tokens": 831, "labels": [], "truncated": false}
+{"id": "trivia:3027", "g": 0.19059692323207855, "topk": 0.26751349369684857, "tokens": 687, "labels": [], "truncated": false}
+{"id": "trivia:3028", "g": 0.5408763885498047, "topk": 0.5443207224210104, "tokens": 810, "labels": [{"start": 2, "end": 59}], "truncated": false}
+{"id": "trivia:3029", "g": 0.04845704883337021, "topk": 0.0983415221174558, "tokens": 802, "labels": [], "truncated": false}
+{"id": "trivia:3030", "g": 0.5003515481948853, "topk": 0.5828860004742941, "tokens": 818, "labels": [{"start": 0, "end": 13}], "truncated": false}
+{"id": "trivia:3031", "g": 0.3468325734138489, "topk": 0.42758872111638385, "tokens": 718, "labels": [], "truncated": false}
+{"id": "trivia:3032", "g": 0.1711093932390213, "topk": 0.17261881629625955, "tokens": 2451, "labels": [], "truncated": false}
+{"id": "trivia:3033", "g": 0.11469456553459167, "topk": 0.15299714505672454, "tokens": 3133, "labels": [], "truncated": false}
+{"id": "trivia:3034", "g": 0.022445479407906532, "topk": 0.015570097913344702, "tokens": 4343, "labels": [], "truncated": false}
+{"id": "trivia:3035", "g": 0.6112046837806702, "topk": 0.6440790692965189, "tokens": 4846, "labels": [{"start": 0, "end": 23}], "truncated": false}
+{"id": "trivia:3036", "g": 0.487758994102478, "topk": 0.4828903277715047, "tokens": 29413, "labels": [], "truncated": false}
+{"id": "trivia:3037", "g": 0.6315588355064392, "topk": 0.6354372203350067, "tokens": 1497, "labels": [{"start": 16, "end": 88}], "truncated": false}
+{"id": "trivia:3038", "g": 0.4339248239994049, "topk": 0.47123884161313373, "tokens": 4030, "labels": [], "truncated": false}
+{"id": "trivia:3039", "g": 0.28010961413383484, "topk": 0.43196316560109455, "tokens": 9258, "labels": [], "truncated": false}
+{"id": "trivia:3040", "g": 0.6724920868873596, "topk": 0.5925851212098048, "tokens": 19746, "labels": [{"start": 0, "end": 43}, {"start": 46, "end": 169}, {"start": 172, "end": 197}, {"start": 207, "end": 523}], "truncated": false}
+{"id": "trivia:3041", "g": 0.06269374489784241, "topk": 0.0390262370929122, "tokens": 8087, "labels": [], "truncated": false}
+{"id": "trivia:3042", "g": 0.7899888753890991, "topk": 0.6561944246292114, "tokens": 7247, "labels": [{"start": 0, "end": 132}], "truncated": false}
+{"id": "trivia:3043", "g": 0.039306581020355225, "topk": 0.018787926373382408, "tokens": 933, "labels": [], "truncated": false}
+{"id": "trivia:3044", "g": 0.32818862795829773, "topk": 0.36976930499076843, "tokens": 2969, "labels": [], "truncated": false}
+{"id": "trivia:3045", "g": 0.027901584282517433, "topk": 0.018978387738267582, "tokens": 1134, "labels": [], "truncated": false}
+{"id": "trivia:3046", "g": 0.11537829041481018, "topk": 0.21316410104433695, "tokens": 8783, "labels": [], "truncated": false}
+{"id": "trivia:3047", "g": 0.9962508082389832, "topk": 0.9368406385183334, "tokens": 19489, "labels": [{"start": 0, "end": 82}], "truncated": false}
+{"id": "trivia:3048", "g": 0.6860206127166748, "topk": 0.4456424820423126, "tokens": 9374, "labels": [], "truncated": false}
+{"id": "trivia:3049", "g": 0.11617584526538849, "topk": 0.2054236779610316, "tokens": 6954, "labels": [], "truncated": false}
+{"id": "trivia:3050", "g": 0.03515699878334999, "topk": 0.030979327236612637, "tokens": 5045, "labels": [], "truncated": false}
+{"id": "trivia:3051", "g": 0.027936657890677452, "topk": 0.02485927753150463, "tokens": 18409, "labels": [], "truncated": false}
+{"id": "trivia:3052", "g": 0.7114819288253784, "topk": 0.7603803475697836, "tokens": 14675, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:3053", "g": 0.39620456099510193, "topk": 0.4201342264811198, "tokens": 8397, "labels": [], "truncated": false}
+{"id": "trivia:3054", "g": 0.9998421669006348, "topk": 0.9505477945009867, "tokens": 7213, "labels": [{"start": 0, "end": 75}], "truncated": false}
+{"id": "trivia:3055", "g": 0.03464487940073013, "topk": 0.05887313435475031, "tokens": 6633, "labels": [], "truncated": false}
+{"id": "trivia:3056", "g": 0.30866721272468567, "topk": 0.38202886780103046, "tokens": 366, "labels": [], "truncated": false}
+{"id": "trivia:3057", "g": 0.7092162370681763, "topk": 0.7593536972999573, "tokens": 7231, "labels": [{"start": 0, "end": 12}], "truncated": false}
+{"id": "trivia:3058", "g": 0.6378581523895264, "topk": 0.48053288930340815, "tokens": 4464, "labels": [], "truncated": false}
+{"id": "trivia:3059", "g": 0.12603165209293365, "topk": 0.15356289595365524, "tokens": 20995, "labels": [], "truncated": false}
+{"id": "trivia:3060", "g": 0.053378842771053314, "topk": 0.041554891814788185, "tokens": 20249, "labels": [], "truncated": false}
+{"id": "trivia:3061", "g": 0.5977768301963806, "topk": 0.6327650745709738, "tokens": 2060, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:3062", "g": 0.18768930435180664, "topk": 0.2042078673839569, "tokens": 24812, "labels": [], "truncated": false}
+{"id": "trivia:3063", "g": 0.0883936807513237, "topk": 0.11718084911505382, "tokens": 7932, "labels": [], "truncated": false}
+{"id": "trivia:3064", "g": 0.27826711535453796, "topk": 0.3331565260887146, "tokens": 16895, "labels": [], "truncated": false}
+{"id": "trivia:3065", "g": 0.10565304756164551, "topk": 0.05565553268089014, "tokens": 1658, "labels": [], "truncated": false}
+{"id": "trivia:3066", "g": 0.8372707366943359, "topk": 0.7661271293958029, "tokens": 12004, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:3067", "g": 0.037134625017642975, "topk": 0.029077444225549698, "tokens": 12448, "labels": [], "truncated": false}
+{"id": "trivia:3068", "g": 0.08117984980344772, "topk": 0.07386081852018833, "tokens": 1352, "labels": [], "truncated": false}
+{"id": "trivia:3069", "g": 0.026849957183003426, "topk": 0.02679978373150031, "tokens": 4323, "labels": [], "truncated": false}
+{"id": "trivia:3070", "g": 0.9968408346176147, "topk": 0.9530977606773376, "tokens": 6276, "labels": [{"start": 0, "end": 109}], "truncated": false}
+{"id": "trivia:3071", "g": 0.3990943729877472, "topk": 0.44389982024828595, "tokens": 18837, "labels": [], "truncated": false}
+{"id": "trivia:3072", "g": 0.3061733543872833, "topk": 0.3477196196715037, "tokens": 6020, "labels": [], "truncated": false}
+{"id": "trivia:3073", "g": 0.654966413974762, "topk": 0.6853591203689575, "tokens": 5558, "labels": [], "truncated": false}
+{"id": "trivia:3074", "g": 0.977732241153717, "topk": 0.8379806478818258, "tokens": 6964, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:3075", "g": 0.7112219929695129, "topk": 0.763837734858195, "tokens": 16102, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:3076", "g": 0.1442270129919052, "topk": 0.144842396179835, "tokens": 5267, "labels": [], "truncated": false}
+{"id": "trivia:3077", "g": 0.032730601727962494, "topk": 0.02421445958316326, "tokens": 6963, "labels": [], "truncated": false}
+{"id": "trivia:3078", "g": 0.018675578758120537, "topk": 0.008683423511683941, "tokens": 1639, "labels": [], "truncated": false}
+{"id": "trivia:3079", "g": 0.02211950346827507, "topk": 0.026798137774070103, "tokens": 6889, "labels": [], "truncated": false}
+{"id": "trivia:3080", "g": 0.49867308139801025, "topk": 0.5558838486671448, "tokens": 7116, "labels": [], "truncated": false}
+{"id": "trivia:3081", "g": 0.12222863733768463, "topk": 0.17574858168760935, "tokens": 9870, "labels": [], "truncated": false}
+{"id": "trivia:3082", "g": 0.6892185211181641, "topk": 0.7058518528938293, "tokens": 9916, "labels": [], "truncated": false}
+{"id": "trivia:3083", "g": 0.7425521612167358, "topk": 0.7997405462794833, "tokens": 20819, "labels": [{"start": 0, "end": 46}], "truncated": false}
+{"id": "trivia:3084", "g": 0.0825529545545578, "topk": 0.07745789488156636, "tokens": 15482, "labels": [], "truncated": false}
+{"id": "trivia:3085", "g": 0.29712048172950745, "topk": 0.27254506945610046, "tokens": 7072, "labels": [], "truncated": false}
+{"id": "trivia:3086", "g": 0.04682696983218193, "topk": 0.06523558621605237, "tokens": 431, "labels": [], "truncated": false}
+{"id": "trivia:3087", "g": 0.493346244096756, "topk": 0.5366876721382141, "tokens": 2340, "labels": [], "truncated": false}
+{"id": "trivia:3088", "g": 0.028332393616437912, "topk": 0.017971908673644066, "tokens": 8414, "labels": [], "truncated": false}
+{"id": "trivia:3089", "g": 0.23466937243938446, "topk": 0.28632887204488117, "tokens": 1890, "labels": [], "truncated": false}
+{"id": "trivia:3090", "g": 0.6631600260734558, "topk": 0.7094660997390747, "tokens": 3881, "labels": [{"start": 0, "end": 25}], "truncated": false}
+{"id": "trivia:3091", "g": 0.046780381351709366, "topk": 0.017824625223875047, "tokens": 23842, "labels": [], "truncated": false}
+{"id": "trivia:3092", "g": 0.06670380383729935, "topk": 0.07267848153909047, "tokens": 1751, "labels": [], "truncated": false}
+{"id": "trivia:3093", "g": 0.2156367152929306, "topk": 0.18786560744047165, "tokens": 21173, "labels": [], "truncated": false}
+{"id": "trivia:3094", "g": 0.04083642363548279, "topk": 0.021943222731351852, "tokens": 2986, "labels": [], "truncated": false}
+{"id": "trivia:3095", "g": 0.999984860420227, "topk": 0.9651509523391724, "tokens": 1781, "labels": [{"start": 0, "end": 48}], "truncated": false}
+{"id": "trivia:3096", "g": 0.9348888397216797, "topk": 0.8333997925122579, "tokens": 12542, "labels": [{"start": 0, "end": 136}], "truncated": false}
+{"id": "trivia:3097", "g": 0.9883162379264832, "topk": 0.8527209957440695, "tokens": 9546, "labels": [{"start": 0, "end": 50}], "truncated": false}
+{"id": "trivia:3098", "g": 0.40558958053588867, "topk": 0.5221282045046488, "tokens": 2920, "labels": [], "truncated": false}
+{"id": "trivia:3099", "g": 0.6470307111740112, "topk": 0.5887869954109192, "tokens": 4003, "labels": [{"start": 0, "end": 113}], "truncated": false}
+{"id": "trivia:3100", "g": 0.07945561408996582, "topk": 0.1199408620595932, "tokens": 1810, "labels": [], "truncated": false}
+{"id": "trivia:3101", "g": 0.88637775182724, "topk": 0.6947064655167716, "tokens": 8277, "labels": [{"start": 32, "end": 146}], "truncated": false}
+{"id": "trivia:3102", "g": 0.1569097638130188, "topk": 0.08815838024020195, "tokens": 6168, "labels": [], "truncated": false}
+{"id": "trivia:3103", "g": 0.05952998250722885, "topk": 0.10472424328327179, "tokens": 412, "labels": [], "truncated": false}
+{"id": "trivia:3104", "g": 0.029196618124842644, "topk": 0.01172958891838789, "tokens": 2192, "labels": [], "truncated": false}
+{"id": "trivia:3105", "g": 0.9980212450027466, "topk": 0.9450236558914185, "tokens": 4144, "labels": [{"start": 0, "end": 87}], "truncated": false}
+{"id": "trivia:3106", "g": 0.13021902740001678, "topk": 0.19230767587820688, "tokens": 1102, "labels": [], "truncated": false}
+{"id": "trivia:3107", "g": 0.03883734345436096, "topk": 0.026382094994187356, "tokens": 1381, "labels": [], "truncated": false}
+{"id": "trivia:3108", "g": 0.8166322112083435, "topk": 0.8180536031723022, "tokens": 617, "labels": [{"start": 0, "end": 19}], "truncated": false}
+{"id": "trivia:3109", "g": 0.6515224575996399, "topk": 0.6840459108352661, "tokens": 3336, "labels": [], "truncated": false}
+{"id": "trivia:3110", "g": 0.07429561764001846, "topk": 0.11550574004650116, "tokens": 1828, "labels": [], "truncated": false}
+{"id": "trivia:3111", "g": 0.02632995694875717, "topk": 0.043288889030615486, "tokens": 1177, "labels": [], "truncated": false}
+{"id": "trivia:3112", "g": 0.016506806015968323, "topk": 0.005502005945891142, "tokens": 1312, "labels": [], "truncated": false}
+{"id": "trivia:3113", "g": 0.10076871514320374, "topk": 0.17130176226298013, "tokens": 2948, "labels": [], "truncated": false}
+{"id": "trivia:3114", "g": 0.2354230135679245, "topk": 0.22401481866836548, "tokens": 400, "labels": [], "truncated": false}
+{"id": "trivia:3115", "g": 0.18261709809303284, "topk": 0.2969624698162079, "tokens": 1041, "labels": [], "truncated": false}
+{"id": "trivia:3116", "g": 0.04325151443481445, "topk": 0.027161087840795517, "tokens": 1251, "labels": [], "truncated": false}
+{"id": "trivia:3117", "g": 0.04465474560856819, "topk": 0.035182648648818336, "tokens": 6048, "labels": [], "truncated": false}
+{"id": "trivia:3118", "g": 0.07105308026075363, "topk": 0.04831938321391741, "tokens": 3520, "labels": [], "truncated": false}
+{"id": "trivia:3119", "g": 0.7072579264640808, "topk": 0.6755687594413757, "tokens": 3513, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:3120", "g": 0.052045974880456924, "topk": 0.04590929299592972, "tokens": 245, "labels": [], "truncated": false}
+{"id": "trivia:3121", "g": 0.04311607405543327, "topk": 0.062174766014019646, "tokens": 258, "labels": [], "truncated": false}
+{"id": "trivia:3122", "g": 0.4832253158092499, "topk": 0.5408495664596558, "tokens": 271, "labels": [], "truncated": false}
+{"id": "trivia:3123", "g": 0.4326964318752289, "topk": 0.4240838885307312, "tokens": 456, "labels": [], "truncated": false}
+{"id": "trivia:3124", "g": 0.9864944219589233, "topk": 0.8554791609446207, "tokens": 335, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:3125", "g": 0.0399073101580143, "topk": 0.025022095814347268, "tokens": 297, "labels": [], "truncated": false}
+{"id": "trivia:3126", "g": 0.555881917476654, "topk": 0.6465096275011698, "tokens": 252, "labels": [{"start": 0, "end": 12}], "truncated": false}
+{"id": "trivia:3127", "g": 0.4363225996494293, "topk": 0.534111738204956, "tokens": 374, "labels": [], "truncated": false}
+{"id": "trivia:3128", "g": 0.3922441899776459, "topk": 0.38343218962351483, "tokens": 384, "labels": [], "truncated": false}
+{"id": "trivia:3129", "g": 0.11841757595539093, "topk": 0.17008248964945474, "tokens": 437, "labels": [], "truncated": false}
+{"id": "trivia:3130", "g": 0.8984051942825317, "topk": 0.7663426796595255, "tokens": 382, "labels": [{"start": 0, "end": 46}], "truncated": false}
+{"id": "trivia:3131", "g": 0.45982077717781067, "topk": 0.5651363283395767, "tokens": 420, "labels": [], "truncated": false}
+{"id": "trivia:3132", "g": 0.37087303400039673, "topk": 0.26131526231765745, "tokens": 509, "labels": [], "truncated": false}
+{"id": "trivia:3133", "g": 0.9142895936965942, "topk": 0.8420011003812155, "tokens": 304, "labels": [{"start": 0, "end": 17}], "truncated": false}
+{"id": "trivia:3134", "g": 0.9994019269943237, "topk": 0.9309051036834717, "tokens": 227, "labels": [{"start": 0, "end": 51}], "truncated": false}
+{"id": "trivia:3135", "g": 0.7666524052619934, "topk": 0.8051775097846985, "tokens": 395, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:3136", "g": 0.02824234403669834, "topk": 0.025494809572895367, "tokens": 189, "labels": [], "truncated": false}
+{"id": "trivia:3137", "g": 0.7955795526504517, "topk": 0.7553285956382751, "tokens": 189, "labels": [], "truncated": false}
+{"id": "trivia:3138", "g": 0.021878579631447792, "topk": 0.017459381992618244, "tokens": 210, "labels": [], "truncated": false}
+{"id": "trivia:3139", "g": 0.59482741355896, "topk": 0.5777488499879837, "tokens": 367, "labels": [{"start": 0, "end": 94}], "truncated": false}
+{"id": "trivia:3140", "g": 0.549686849117279, "topk": 0.6441377997398376, "tokens": 293, "labels": [{"start": 0, "end": 28}], "truncated": false}
+{"id": "trivia:3141", "g": 0.27124229073524475, "topk": 0.3103455901145935, "tokens": 436, "labels": [], "truncated": false}
+{"id": "trivia:3142", "g": 0.9341290593147278, "topk": 0.8330955505371094, "tokens": 282, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:3143", "g": 0.02495557628571987, "topk": 0.026899266988039017, "tokens": 257, "labels": [], "truncated": false}
+{"id": "trivia:3144", "g": 0.5951849818229675, "topk": 0.6685353716214498, "tokens": 520, "labels": [{"start": 0, "end": 11}], "truncated": false}
+{"id": "trivia:3145", "g": 0.6980078816413879, "topk": 0.7619439164797465, "tokens": 421, "labels": [{"start": 0, "end": 22}], "truncated": false}
+{"id": "trivia:3146", "g": 0.9253495931625366, "topk": 0.8446604609489441, "tokens": 208, "labels": [{"start": 0, "end": 79}], "truncated": false}
+{"id": "trivia:3147", "g": 0.7873778343200684, "topk": 0.7570357720057169, "tokens": 177, "labels": [{"start": 0, "end": 3}], "truncated": false}
+{"id": "trivia:3148", "g": 0.5352594256401062, "topk": 0.5614725947380066, "tokens": 999, "labels": [{"start": 0, "end": 4}], "truncated": false}
+{"id": "trivia:3149", "g": 0.044369906187057495, "topk": 0.034030591448148094, "tokens": 457, "labels": [], "truncated": false}
+{"id": "trivia:3150", "g": 0.032891806215047836, "topk": 0.0283859105159839, "tokens": 603, "labels": [], "truncated": false}
+{"id": "trivia:3151", "g": 0.9514199495315552, "topk": 0.8667018413543701, "tokens": 610, "labels": [{"start": 0, "end": 50}], "truncated": false}
+{"id": "trivia:3152", "g": 0.9697659015655518, "topk": 0.8492251038551331, "tokens": 362, "labels": [{"start": 0, "end": 9}], "truncated": false}
+{"id": "trivia:3153", "g": 0.7710561156272888, "topk": 0.684361199537913, "tokens": 385, "labels": [{"start": 0, "end": 66}], "truncated": false}
+{"id": "trivia:3154", "g": 0.04138660058379173, "topk": 0.045018999526898064, "tokens": 343, "labels": [], "truncated": false}
+{"id": "trivia:3155", "g": 0.9926930665969849, "topk": 0.9345475690705436, "tokens": 499, "labels": [{"start": 0, "end": 36}, {"start": 76, "end": 142}], "truncated": false}
+{"id": "trivia:3156", "g": 0.09720004349946976, "topk": 0.08904688556989034, "tokens": 395, "labels": [], "truncated": false}
+{"id": "trivia:3157", "g": 0.04979495704174042, "topk": 0.02505951685210069, "tokens": 296, "labels": [], "truncated": false}
+{"id": "trivia:3158", "g": 0.919126033782959, "topk": 0.8427272041638693, "tokens": 356, "labels": [{"start": 0, "end": 55}], "truncated": false}
+{"id": "trivia:3159", "g": 0.7716449499130249, "topk": 0.7892394463221232, "tokens": 240, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:3160", "g": 0.7534888386726379, "topk": 0.7320945620536804, "tokens": 323, "labels": [{"start": 0, "end": 102}], "truncated": false}
+{"id": "trivia:3161", "g": 0.5298758149147034, "topk": 0.609980563322703, "tokens": 389, "labels": [{"start": 0, "end": 23}], "truncated": false}
+{"id": "trivia:3162", "g": 0.2610211968421936, "topk": 0.2988663613796234, "tokens": 301, "labels": [], "truncated": false}
+{"id": "trivia:3163", "g": 0.8568194508552551, "topk": 0.8130528330802917, "tokens": 550, "labels": [{"start": 0, "end": 10}], "truncated": false}
+{"id": "trivia:3164", "g": 0.021398894488811493, "topk": 0.0172992292791605, "tokens": 191, "labels": [], "truncated": false}
+{"id": "trivia:3165", "g": 0.030329514294862747, "topk": 0.032509224489331245, "tokens": 274, "labels": [], "truncated": false}
+{"id": "trivia:3166", "g": 0.16702911257743835, "topk": 0.1942627727985382, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:3167", "g": 0.02557237818837166, "topk": 0.023360973844925564, "tokens": 211, "labels": [], "truncated": false}
+{"id": "trivia:3168", "g": 0.7629250884056091, "topk": 0.7503893971443176, "tokens": 407, "labels": [{"start": 0, "end": 22}], "truncated": false}
+{"id": "trivia:3169", "g": 0.1906706988811493, "topk": 0.2262871116399765, "tokens": 217, "labels": [], "truncated": false}
+{"id": "trivia:3170", "g": 0.9861495494842529, "topk": 0.8498466809590658, "tokens": 375, "labels": [{"start": 0, "end": 7}], "truncated": false}
+{"id": "trivia:3171", "g": 0.9915077686309814, "topk": 0.9092285434405009, "tokens": 329, "labels": [{"start": 0, "end": 52}], "truncated": false}
+{"id": "trivia:3172", "g": 0.7735500931739807, "topk": 0.6103942632675171, "tokens": 600, "labels": [{"start": 0, "end": 6}, {"start": 10, "end": 13}, {"start": 36, "end": 113}], "truncated": false}
+{"id": "trivia:3173", "g": 0.9032997488975525, "topk": 0.7645735541979471, "tokens": 409, "labels": [{"start": 0, "end": 64}], "truncated": false}
+{"id": "trivia:3174", "g": 0.48264235258102417, "topk": 0.49612124264240265, "tokens": 280, "labels": [], "truncated": false}
+{"id": "trivia:3175", "g": 0.4057689607143402, "topk": 0.4440786838531494, "tokens": 682, "labels": [], "truncated": false}
+{"id": "trivia:3176", "g": 0.6120366454124451, "topk": 0.5221061408519745, "tokens": 292, "labels": [{"start": 0, "end": 50}, {"start": 54, "end": 86}], "truncated": false}
+{"id": "trivia:3177", "g": 0.8961336612701416, "topk": 0.860643208026886, "tokens": 335, "labels": [{"start": 0, "end": 47}], "truncated": false}
+{"id": "trivia:3178", "g": 0.5589321255683899, "topk": 0.6045597990353903, "tokens": 312, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:3179", "g": 0.9999003410339355, "topk": 0.9708878397941589, "tokens": 281, "labels": [{"start": 0, "end": 84}], "truncated": false}
+{"id": "trivia:3180", "g": 0.9839907884597778, "topk": 0.8699715534845988, "tokens": 303, "labels": [{"start": 0, "end": 78}], "truncated": false}
+{"id": "trivia:3181", "g": 0.6650823354721069, "topk": 0.6639913519223531, "tokens": 323, "labels": [{"start": 0, "end": 41}], "truncated": false}
+{"id": "trivia:3182", "g": 0.7632274031639099, "topk": 0.783126175403595, "tokens": 426, "labels": [{"start": 0, "end": 8}], "truncated": false}
+{"id": "trivia:3183", "g": 0.495858758687973, "topk": 0.5172930359840393, "tokens": 180, "labels": [], "truncated": false}
+{"id": "trivia:3184", "g": 0.6453856229782104, "topk": 0.6856553355852762, "tokens": 999, "labels": [{"start": 0, "end": 5}], "truncated": false}
+{"id": "trivia:3185", "g": 0.04530228301882744, "topk": 0.06265156964461009, "tokens": 429, "labels": [], "truncated": false}
+{"id": "trivia:3186", "g": 0.8097360730171204, "topk": 0.7494778633117676, "tokens": 806, "labels": [{"start": 0, "end": 54}], "truncated": false}
+{"id": "trivia:3187", "g": 0.2624763548374176, "topk": 0.36992088953653973, "tokens": 330, "labels": [], "truncated": false}
+{"id": "trivia:3188", "g": 0.03071446157991886, "topk": 0.02639965092142423, "tokens": 88, "labels": [], "truncated": false}
+{"id": "trivia:3189", "g": 0.037223003804683685, "topk": 0.029232817391554516, "tokens": 52, "labels": [], "truncated": false}
+{"id": "trivia:3190", "g": 0.08575805276632309, "topk": 0.04802822209894657, "tokens": 206, "labels": [], "truncated": false}
+{"id": "trivia:3191", "g": 0.028270002454519272, "topk": 0.003509085470189651, "tokens": 208, "labels": [], "truncated": false}
+{"id": "trivia:3192", "g": 0.14941227436065674, "topk": 0.18208486338456473, "tokens": 142, "labels": [], "truncated": false}
+{"id": "trivia:3193", "g": 0.04288649559020996, "topk": 0.025272232790788014, "tokens": 194, "labels": [], "truncated": false}
+{"id": "trivia:3194", "g": 0.7937689423561096, "topk": 0.7276719013849894, "tokens": 130, "labels": [{"start": 0, "end": 62}], "truncated": false}
+{"id": "trivia:3195", "g": 0.030654259026050568, "topk": 0.019786317087709903, "tokens": 815, "labels": [], "truncated": false}
+{"id": "trivia:3196", "g": 0.05112803727388382, "topk": 0.06033714860677719, "tokens": 657, "labels": [], "truncated": false}
+{"id": "trivia:3197", "g": 0.07471456378698349, "topk": 0.0311696312079827, "tokens": 885, "labels": [], "truncated": false}
+{"id": "trivia:3198", "g": 0.041588298976421356, "topk": 0.011721543967723846, "tokens": 720, "labels": [], "truncated": false}
+{"id": "trivia:3199", "g": 0.03450575843453407, "topk": 0.055281348526477814, "tokens": 759, "labels": [], "truncated": false}
+{"id": "trivia:3200", "g": 0.040057286620140076, "topk": 0.031603033343950905, "tokens": 817, "labels": [], "truncated": false}
+{"id": "trivia:3201", "g": 0.047470685094594955, "topk": 0.04594190294543902, "tokens": 755, "labels": [], "truncated": false}
+{"id": "trivia:3202", "g": 0.09978971630334854, "topk": 0.06878050789237022, "tokens": 758, "labels": [], "truncated": false}
+{"id": "trivia:3203", "g": 0.027573486790060997, "topk": 0.022265275940299034, "tokens": 804, "labels": [], "truncated": false}
+{"id": "trivia:3204", "g": 0.04470757395029068, "topk": 0.056919688979784645, "tokens": 734, "labels": [], "truncated": false}
+{"id": "trivia:3205", "g": 0.40862560272216797, "topk": 0.39900366961956024, "tokens": 993, "labels": [], "truncated": false}
+{"id": "trivia:3206", "g": 0.02512987330555916, "topk": 0.01742252583305041, "tokens": 790, "labels": [], "truncated": false}
+{"id": "trivia:3207", "g": 0.03399764001369476, "topk": 0.028461253891388576, "tokens": 839, "labels": [], "truncated": false}
+{"id": "trivia:3208", "g": 0.09361251443624496, "topk": 0.07706513504187266, "tokens": 722, "labels": [], "truncated": false}
+{"id": "trivia:3209", "g": 0.035887524485588074, "topk": 0.03399700050552686, "tokens": 1568, "labels": [], "truncated": false}
+{"id": "trivia:3210", "g": 0.2031516581773758, "topk": 0.1546651547153791, "tokens": 2210, "labels": [], "truncated": false}
+{"id": "trivia:3211", "g": 0.03796686604619026, "topk": 0.019740190356969833, "tokens": 935, "labels": [], "truncated": false}
+{"id": "trivia:3212", "g": 0.20307578146457672, "topk": 0.11060508766344615, "tokens": 581, "labels": [], "truncated": false}
+{"id": "trivia:3213", "g": 0.4977394938468933, "topk": 0.4519683599472046, "tokens": 2291, "labels": [], "truncated": false}
+{"id": "trivia:3214", "g": 0.28094151616096497, "topk": 0.23713669180870056, "tokens": 1918, "labels": [], "truncated": false}
+{"id": "trivia:3215", "g": 0.5283149480819702, "topk": 0.44341082082075234, "tokens": 2156, "labels": [], "truncated": false}
+{"id": "trivia:3216", "g": 0.017295807600021362, "topk": 0.01293918831894795, "tokens": 1518, "labels": [], "truncated": false}
+{"id": "trivia:3217", "g": 0.026723746210336685, "topk": 0.012119444708029429, "tokens": 4343, "labels": [], "truncated": false}
+{"id": "trivia:3218", "g": 0.05116339027881622, "topk": 0.02946702680653996, "tokens": 1685, "labels": [], "truncated": false}
+{"id": "trivia:3219", "g": 0.03543248027563095, "topk": 0.02482403814792633, "tokens": 1976, "labels": [], "truncated": false}
+{"id": "trivia:3220", "g": 0.9018529653549194, "topk": 0.7739407420158386, "tokens": 4352, "labels": [{"start": 0, "end": 82}], "truncated": false}
+{"id": "trivia:3221", "g": 0.22194527089595795, "topk": 0.327053427696228, "tokens": 1410, "labels": [], "truncated": false}
+{"id": "trivia:3222", "g": 0.023297760635614395, "topk": 0.015553832054138184, "tokens": 2998, "labels": [], "truncated": false}
+{"id": "trivia:3223", "g": 0.04379699379205704, "topk": 0.019632302224636078, "tokens": 2966, "labels": [], "truncated": false}

@@ -1,0 +1,53 @@
+{
+  "architecture": "transformer_encoder",
+  "smoke": false,
+  "source": null,
+  "pretrained": "google/gemma-4-12B-it",
+  "recipe": {
+    "model": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "language": "en",
+    "single": false,
+    "frozen": false,
+    "types": true,
+    "seed": 13,
+    "accum": 16,
+    "limit_train": null,
+    "limit_tune": null,
+    "taps": [
+      24,
+      32,
+      40,
+      47
+    ],
+    "rank": 16,
+    "dim": 768,
+    "lr_locator": 0.0003,
+    "lr_lora": 0.0001,
+    "task": "rag"
+  },
+  "n": 4597,
+  "n_dev": 295,
+  "n_test": 875,
+  "epochs": 5,
+  "data_hash": "ff351d1edb8edfcf35a64a99abd27e11f9dd946336c39b308f7dd1ecc09625c4",
+  "selection": "dev_pre_cleanup_iou",
+  "status": "complete",
+  "best_sha256": "df2a08d3f43b4981ea3af66ec0d3a8396f7b11e3c32b7cbaa37e360f20cf0d7f",
+  "best_epoch": 2,
+  "encoder_updated": true,
+  "reload_verified": true,
+  "transfer": {
+    "lora": "4b5d4df080cbcb9e739f75efe156b5198a80eccc4fdb1231e84b6ef0f9457a5b",
+    "locator": "3c0a34ab3870f54d7b954482ad9c2c92bde3366be5aebcf5fa894acabf2fb0ff",
+    "shared": "35cdfedbb1a4ef2ca8aadcee50d243477a38189a6625c27789a856fdefc02436",
+    "encoder": "aa544f61d45930b21dd5a7f325021f1132adf4bc444335516e24221396848eaa",
+    "type_mlp": "511f750c9c1a905097b89c7649bd60679dc111bdc10d6baa2c4247a0969288a6",
+    "types": "ecf59fd183a35549698891356eb85099b7b550bcf2f4deb8fb7cd1111d1ff213"
+  },
+  "best_lora_updated": true,
+  "steps": 1440,
+  "test_sha256": "a0759fc04f009674c11301029893b45a7089a881f3cc30ab551a065343312f41",
+  "peak_reserved_gib": 33.10546875,
+  "seconds_this_session": 3687.7684309910983
+}

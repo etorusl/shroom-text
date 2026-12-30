@@ -1,0 +1,40 @@
+{
+  "n": 875,
+  "dirty": {
+    "hit": {
+      "hit": 122,
+      "miss": 1,
+      "empty": 4
+    },
+    "empty_bio": {
+      "hit": 4,
+      "miss": 0,
+      "empty": 16
+    },
+    "filtered": {
+      "hit": 5,
+      "miss": 0,
+      "empty": 3
+    },
+    "miss": {
+      "hit": 2,
+      "miss": 2,
+      "empty": 1
+    }
+  },
+  "clean": {
+    "fp": {
+      "fp": 46,
+      "tn": 8
+    },
+    "tn": {
+      "fp": 34,
+      "tn": 627
+    }
+  },
+  "retained": 122,
+  "lost": 5,
+  "recovered": 11,
+  "hit_delta": 6,
+  "fp_delta": 26
+}

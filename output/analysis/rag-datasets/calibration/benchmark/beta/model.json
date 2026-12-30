@@ -1,0 +1,46 @@
+{
+  "state": {
+    "method": "beta",
+    "n_fit": 1122,
+    "seed": 13,
+    "smoke": false,
+    "mean": [
+      -2.1853666320484457,
+      0.6662868856367946
+    ],
+    "scale": [
+      1.4312255488063244,
+      1.2062250881033172
+    ],
+    "weights": [
+      1.4451950537821099,
+      0.6281609675748454
+    ],
+    "bias": -1.5714054339203687,
+    "loss": "bce",
+    "l2": 0.001,
+    "objective_start": 0.37154524525274746,
+    "objective_end": 0.3452751750212441,
+    "iterations": 11
+  },
+  "policy": {
+    "threshold": 0.38678551163792835,
+    "feasible": true
+  },
+  "features": [
+    "gate",
+    "top5pct",
+    "top1pct",
+    "top10pct",
+    "max_p",
+    "mean_p",
+    "std_p",
+    "log1p_response_chars",
+    "log1p_context_tokens"
+  ],
+  "diagnostic_score": "fitted",
+  "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+  "smoke": false,
+  "n_dev": 1122,
+  "dev_sha256": "661b291a96f85a71bf9fbd7f736b9cac0b7f8cabf4eb7c0037748d08723011fa"
+}

@@ -1,0 +1,26 @@
+{
+  "stage": "encoder",
+  "status": "complete",
+  "smoke": false,
+  "models": [
+    "encoder"
+  ],
+  "modes": [
+    "baseline"
+  ],
+  "n": 1789,
+  "files": {
+    "encoder": {
+      "natural": "c96202d8580a5ee300f9973e37a5f75b3d1d6f562545f96edb1c67384af7998a",
+      "move": "95cb4d6a38561c4b87390ac6f51f64bf0349d08e319a931afa93d5e4d28d2c09",
+      "trivia": "5a703cc3409ae6530558d9d8973ff5558f4d301339a73507d08aa47cee1617bb",
+      "techqa": "ac7e7933c03ebe82af9bac9a3f2a9c314ece286a011ecdaf091e0c1e11536860",
+      "cuad": "dccc3c69950e4949a58297214f4c0ed2b73d6c958e899670d6d5cf0fe16905fa"
+    }
+  },
+  "checkpoints": {
+    "encoder": "eadaa00d148897036be188b453a687c61642e56b28373826ad93747905d3a4d1"
+  },
+  "metrics_sha256": "892e5dc47ffc62004f6c5f819af249bbc47af552c5df5f87a21a84c4deb0a50a",
+  "peak_reserved_gib": 30.328125
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "learned",
+  "status": "complete",
+  "smoke": false,
+  "models": [
+    "mixed"
+  ],
+  "modes": [
+    "learned",
+    "calibrated_5pct"
+  ],
+  "n": 1789,
+  "files": {
+    "mixed": {
+      "natural": "5cf9707fbada1135050b4de42b3dc3271ea5d66dc25933ad6c6ad8928b3f711c",
+      "move": "cce98552caa8031c467f4ddb13473413bcef69faaac0cf47fc127c7ad65da989",
+      "trivia": "a11f8a49e0118b45355a66a6d78f6c0f15b433e8e564bbdfa56304cea8e79311",
+      "techqa": "897cd302900d7ff15eccd9e673a786b7dbf18ff8c67502c21120d240a9947494",
+      "cuad": "025580b710da4587428e9c7e9c8fce509bc3ea8921964b6efc25261277d1050a"
+    }
+  },
+  "checkpoints": {
+    "mixed": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984"
+  },
+  "metrics_sha256": "5ce3c419aeae01255e380d415a7268a3a0171485e3fd627d6e7c7a6dd475d386",
+  "peak_reserved_gib": 30.953125,
+  "pool_sha256": "8858b2ec023797a61a8549acc8c9225a1a204e007ce75f8274be958f60fd6e9f",
+  "n_dev": 2129
+}

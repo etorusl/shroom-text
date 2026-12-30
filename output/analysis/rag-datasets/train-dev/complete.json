@@ -1,0 +1,30 @@
+{
+  "spec": {
+    "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+    "step": 1009,
+    "thresholds": {
+      "g_thr": 0.5,
+      "tau": 0.5
+    },
+    "gpu": "NVIDIA H100 80GB HBM3 (index 1)",
+    "code": "6dda819988bd9938e3c4ff87a6e2c385aac8a81c3a219e0389737a019b08d94a",
+    "tokens": "8dbf0689b42b61f460a5c5853f32d9428f91e9d1f796fe82953a3c7f3137a568",
+    "cached": 471,
+    "n": 5268,
+    "dev_replays": 147,
+    "train": 16141,
+    "dev": 2129
+  },
+  "sha256": "26b9836fa6727a264c7865baead7a168e7aa714cb3e6d569591c9b9480bba5f8",
+  "status": "complete",
+  "pid": 1501091,
+  "done": 5268,
+  "train": 4655,
+  "dev": 613,
+  "tp_train": 3637,
+  "tp_dev": 413,
+  "tokens": 9559644,
+  "seconds": 925.3,
+  "peak_gib": 33.38,
+  "updated": 1798396020.8862553
+}

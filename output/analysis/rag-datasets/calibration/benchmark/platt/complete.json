@@ -1,0 +1,71 @@
+{
+  "method": "platt",
+  "status": "complete",
+  "smoke": false,
+  "n_dev": 1122,
+  "policy": {
+    "threshold": 0.33500938866024993,
+    "feasible": true
+  },
+  "dev": {
+    "tp": 220,
+    "fp": 93,
+    "fn": 85,
+    "tn": 724,
+    "precision": 0.7028753993610224,
+    "recall": 0.7213114754098361,
+    "f1": 0.7119741100323624
+  },
+  "response": {
+    "tp": 284,
+    "fp": 149,
+    "fn": 109,
+    "tn": 927,
+    "precision": 0.6558891454965358,
+    "recall": 0.72264631043257,
+    "f1": 0.6876513317191283,
+    "accuracy": 0.8243703199455412,
+    "false_positive_rate": 0.13847583643122677
+  },
+  "sentence_f1": 0.7103327495621717,
+  "hit_recall": 0.7099236641221374,
+  "calibration": {
+    "brier": 0.10723707405624318,
+    "nll": 0.3469422194026133,
+    "ece": 0.032784911879395695,
+    "auroc": 0.8997642290265521
+  },
+  "bio_ceiling": 0.7404580152671756,
+  "natural": {
+    "n": 30,
+    "move": 14,
+    "hit_both": 16,
+    "target_move": 15,
+    "clean": 28,
+    "dual": 13,
+    "all_four": 13,
+    "exact": 35,
+    "hit": 42,
+    "empty": 17,
+    "extra": 8
+  },
+  "move": {
+    "n": 50,
+    "move": 43,
+    "hit_both": 50,
+    "target_move": 43,
+    "clean": 49,
+    "dual": 50,
+    "all_four": 43,
+    "exact": 92,
+    "hit": 100,
+    "empty": 0,
+    "extra": 8
+  },
+  "files": {
+    "model.json": "f4a46d74279f25cc664d825e7ab7dc0b3530c1a946604853e2c94276f07de1b1",
+    "selection.json": "c46dec735f338f064e003a032efcf33f9830dc69c228683847ad94b93687ccac",
+    "metrics.json": "ad43e327c9e09b29c26690f8ce425d2590fae20fc449054328985857b18b00e5",
+    "decisions.jsonl": "1ea9bfd0e751f73858e874cab6e3e14b5be008194a26194f4e5af5d1f24a50db"
+  }
+}

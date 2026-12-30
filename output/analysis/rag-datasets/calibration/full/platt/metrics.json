@@ -1,0 +1,902 @@
+{
+  "techqa": {
+    "n": 314,
+    "response": {
+      "tp": 120,
+      "fp": 51,
+      "fn": 11,
+      "tn": 132,
+      "precision": 0.7017543859649122,
+      "recall": 0.916030534351145,
+      "f1": 0.7947019867549668,
+      "accuracy": 0.802547770700637,
+      "false_positive_rate": 0.2786885245901639
+    },
+    "localization": {
+      "predicted": 1286,
+      "gold": 918,
+      "hit_predicted": 825,
+      "hit_gold": 825,
+      "precision": 0.6415241057542769,
+      "recall": 0.8986928104575164,
+      "f1": 0.7486388384754992,
+      "tp": 825,
+      "fp": 461,
+      "fn": 93,
+      "answer_hits": 116,
+      "partial_answers": 94,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 146734,
+      "gold": 112704,
+      "hit_predicted": 99183,
+      "hit_gold": 99183,
+      "precision": 0.6759374105524282,
+      "recall": 0.880030877342419,
+      "f1": 0.764598863697685,
+      "tp": 99183,
+      "fp": 47551,
+      "fn": 13521,
+      "total": 334105,
+      "highlighted_fraction": 0.4391852860627647,
+      "mean_highlighted_fraction": 0.36006781889675565
+    },
+    "hit_recall": 0.8854961832061069,
+    "calibration": {
+      "n": 314,
+      "positive_rate": 0.4171974522292994,
+      "mean_score": 0.47223246310027794,
+      "brier": 0.11478051181509669,
+      "nll": 0.3640302272577759,
+      "ece": 0.08493903909609195,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 60,
+          "mean_score": 0.06550016270734908,
+          "positive_rate": 0.016666666666666666
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 47,
+          "mean_score": 0.13745207554310251,
+          "positive_rate": 0.0425531914893617
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 20,
+          "mean_score": 0.2564447217906097,
+          "positive_rate": 0.25
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 21,
+          "mean_score": 0.35001975281151493,
+          "positive_rate": 0.23809523809523808
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 24,
+          "mean_score": 0.46153950624069146,
+          "positive_rate": 0.25
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 21,
+          "mean_score": 0.544445369505065,
+          "positive_rate": 0.42857142857142855
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 15,
+          "mean_score": 0.6525578884613576,
+          "positive_rate": 0.8
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 21,
+          "mean_score": 0.7481026664617532,
+          "positive_rate": 0.6190476190476191
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 34,
+          "mean_score": 0.8495853641743981,
+          "positive_rate": 0.7941176470588235
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 51,
+          "mean_score": 0.95130782826935,
+          "positive_rate": 1.0
+        }
+      ],
+      "auroc": 0.9236224085429442,
+      "average_precision": 0.9085286308169628
+    },
+    "diagnostics": {
+      "positive": 131,
+      "accepted": 197,
+      "accepted_empty": 26,
+      "positive_without_bio": 11,
+      "positive_bio_filtered": 0,
+      "flagged_positive_without_hit": 4,
+      "bio_recall_ceiling": 0.916030534351145,
+      "bio_hit_recall_ceiling": 0.8854961832061069
+    }
+  },
+  "cuad": {
+    "n": 510,
+    "response": {
+      "tp": 19,
+      "fp": 20,
+      "fn": 19,
+      "tn": 452,
+      "precision": 0.48717948717948717,
+      "recall": 0.5,
+      "f1": 0.4935064935064935,
+      "accuracy": 0.9235294117647059,
+      "false_positive_rate": 0.0423728813559322
+    },
+    "localization": {
+      "predicted": 88,
+      "gold": 109,
+      "hit_predicted": 41,
+      "hit_gold": 41,
+      "precision": 0.4659090909090909,
+      "recall": 0.3761467889908257,
+      "f1": 0.41624365482233505,
+      "tp": 41,
+      "fp": 47,
+      "fn": 68,
+      "answer_hits": 17,
+      "partial_answers": 36,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 9383,
+      "gold": 15736,
+      "hit_predicted": 4816,
+      "hit_gold": 4816,
+      "precision": 0.5132686773952894,
+      "recall": 0.30604982206405695,
+      "f1": 0.3834547553644651,
+      "tp": 4816,
+      "fp": 4567,
+      "fn": 10920,
+      "total": 389804,
+      "highlighted_fraction": 0.02407107161547855,
+      "mean_highlighted_fraction": 0.01700876457143158
+    },
+    "hit_recall": 0.4473684210526316,
+    "calibration": {
+      "n": 510,
+      "positive_rate": 0.07450980392156863,
+      "mean_score": 0.12922181119929452,
+      "brier": 0.05173621126103183,
+      "nll": 0.19653183498688556,
+      "ece": 0.05699307194962556,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 341,
+          "mean_score": 0.05492425137893281,
+          "positive_rate": 0.011730205278592375
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 93,
+          "mean_score": 0.13874722673989123,
+          "positive_rate": 0.08602150537634409
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 23,
+          "mean_score": 0.2507655177784973,
+          "positive_rate": 0.08695652173913043
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 12,
+          "mean_score": 0.3521540540062798,
+          "positive_rate": 0.3333333333333333
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 15,
+          "mean_score": 0.4471181807942007,
+          "positive_rate": 0.26666666666666666
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 10,
+          "mean_score": 0.5358694298392275,
+          "positive_rate": 0.5
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 6,
+          "mean_score": 0.6304489865550263,
+          "positive_rate": 0.3333333333333333
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 4,
+          "mean_score": 0.7526292273331041,
+          "positive_rate": 0.75
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 3,
+          "mean_score": 0.8517149386566607,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 3,
+          "mean_score": 0.954394564231869,
+          "positive_rate": 1.0
+        }
+      ],
+      "auroc": 0.8960749330954505,
+      "average_precision": 0.5522733170849525
+    },
+    "diagnostics": {
+      "positive": 38,
+      "accepted": 65,
+      "accepted_empty": 26,
+      "positive_without_bio": 19,
+      "positive_bio_filtered": 0,
+      "flagged_positive_without_hit": 2,
+      "bio_recall_ceiling": 0.5,
+      "bio_hit_recall_ceiling": 0.4473684210526316
+    }
+  },
+  "trivia": {
+    "n": 645,
+    "response": {
+      "tp": 151,
+      "fp": 92,
+      "fn": 73,
+      "tn": 329,
+      "precision": 0.6213991769547325,
+      "recall": 0.6741071428571429,
+      "f1": 0.6466809421841542,
+      "accuracy": 0.7441860465116279,
+      "false_positive_rate": 0.21852731591448932
+    },
+    "localization": {
+      "predicted": 245,
+      "gold": 229,
+      "hit_predicted": 153,
+      "hit_gold": 153,
+      "precision": 0.6244897959183674,
+      "recall": 0.6681222707423581,
+      "f1": 0.6455696202531646,
+      "tp": 153,
+      "fp": 92,
+      "fn": 76,
+      "answer_hits": 151,
+      "partial_answers": 5,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 8388,
+      "gold": 8936,
+      "hit_predicted": 5218,
+      "hit_gold": 5218,
+      "precision": 0.6220791607057702,
+      "recall": 0.583930170098478,
+      "f1": 0.6024012930039251,
+      "tp": 5218,
+      "fp": 3170,
+      "fn": 3718,
+      "total": 35654,
+      "highlighted_fraction": 0.2352611207718629,
+      "mean_highlighted_fraction": 0.33343597173724265
+    },
+    "hit_recall": 0.6741071428571429,
+    "calibration": {
+      "n": 645,
+      "positive_rate": 0.34728682170542635,
+      "mean_score": 0.3448017648425638,
+      "brier": 0.1501344157094671,
+      "nll": 0.46649773027049596,
+      "ece": 0.0703265953175956,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 271,
+          "mean_score": 0.0479218128147887,
+          "positive_rate": 0.07011070110701106
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 60,
+          "mean_score": 0.14191936117589504,
+          "positive_rate": 0.2
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 41,
+          "mean_score": 0.2437513605946376,
+          "positive_rate": 0.5121951219512195
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 22,
+          "mean_score": 0.35480133195490376,
+          "positive_rate": 0.36363636363636365
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 32,
+          "mean_score": 0.4476355107894842,
+          "positive_rate": 0.4375
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 32,
+          "mean_score": 0.5502244683561706,
+          "positive_rate": 0.34375
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 44,
+          "mean_score": 0.6412916850239271,
+          "positive_rate": 0.7045454545454546
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 48,
+          "mean_score": 0.7519621186009484,
+          "positive_rate": 0.625
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 38,
+          "mean_score": 0.8527709838100727,
+          "positive_rate": 0.7368421052631579
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 57,
+          "mean_score": 0.9552262761642485,
+          "positive_rate": 0.8771929824561403
+        }
+      ],
+      "auroc": 0.858346411605022,
+      "average_precision": 0.7458092749052933
+    },
+    "diagnostics": {
+      "positive": 224,
+      "accepted": 286,
+      "accepted_empty": 43,
+      "positive_without_bio": 72,
+      "positive_bio_filtered": 1,
+      "flagged_positive_without_hit": 0,
+      "bio_recall_ceiling": 0.6785714285714286,
+      "bio_hit_recall_ceiling": 0.6785714285714286
+    }
+  },
+  "move": {
+    "n": 200,
+    "response": {
+      "tp": 150,
+      "fp": 1,
+      "fn": 0,
+      "tn": 49,
+      "precision": 0.9933774834437086,
+      "recall": 1.0,
+      "f1": 0.9966777408637874,
+      "accuracy": 0.995,
+      "false_positive_rate": 0.02
+    },
+    "localization": {
+      "predicted": 209,
+      "gold": 200,
+      "hit_predicted": 200,
+      "hit_gold": 200,
+      "precision": 0.9569377990430622,
+      "recall": 1.0,
+      "f1": 0.9779951100244498,
+      "tp": 200,
+      "fp": 9,
+      "fn": 0,
+      "answer_hits": 150,
+      "partial_answers": 100,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 14607,
+      "gold": 14234,
+      "hit_predicted": 14016,
+      "hit_gold": 14016,
+      "precision": 0.9595399466009448,
+      "recall": 0.9846845581003232,
+      "f1": 0.9719496550050276,
+      "tp": 14016,
+      "fp": 591,
+      "fn": 218,
+      "total": 28668,
+      "highlighted_fraction": 0.5095228128924236,
+      "mean_highlighted_fraction": 0.5092533448463078
+    },
+    "hit_recall": 1.0,
+    "calibration": {
+      "n": 200,
+      "positive_rate": 0.75,
+      "mean_score": 0.7226947936357447,
+      "brier": 0.009773577925282169,
+      "nll": 0.06597274153582934,
+      "ece": 0.048583000357514616,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 49,
+          "mean_score": 0.04342406937399842,
+          "positive_rate": 0.0
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 0,
+          "mean_score": null,
+          "positive_rate": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 0,
+          "mean_score": null,
+          "positive_rate": null
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 0,
+          "mean_score": null,
+          "positive_rate": null
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 0,
+          "mean_score": null,
+          "positive_rate": null
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 0,
+          "mean_score": null,
+          "positive_rate": null
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 4,
+          "mean_score": 0.6718947932836665,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 3,
+          "mean_score": 0.7658266609347014,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 17,
+          "mean_score": 0.8657418857875679,
+          "positive_rate": 0.9411764705882353
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 127,
+          "mean_score": 0.9662087253031147,
+          "positive_rate": 1.0
+        }
+      ],
+      "auroc": 0.9984,
+      "average_precision": 0.9994498620137351
+    },
+    "diagnostics": {
+      "positive": 150,
+      "accepted": 151,
+      "accepted_empty": 0,
+      "positive_without_bio": 0,
+      "positive_bio_filtered": 0,
+      "flagged_positive_without_hit": 0,
+      "bio_recall_ceiling": 1.0,
+      "bio_hit_recall_ceiling": 1.0
+    },
+    "relocation": {
+      "n": 50,
+      "move": 43,
+      "hit_both": 50,
+      "target_move": 43,
+      "clean": 49,
+      "dual": 50,
+      "all_four": 43,
+      "exact": 92,
+      "hit": 100,
+      "empty": 0,
+      "extra": 8
+    }
+  },
+  "natural": {
+    "n": 120,
+    "response": {
+      "tp": 73,
+      "fp": 3,
+      "fn": 17,
+      "tn": 27,
+      "precision": 0.9605263157894737,
+      "recall": 0.8111111111111111,
+      "f1": 0.8795180722891566,
+      "accuracy": 0.8333333333333334,
+      "false_positive_rate": 0.1
+    },
+    "localization": {
+      "predicted": 119,
+      "gold": 120,
+      "hit_predicted": 88,
+      "hit_gold": 88,
+      "precision": 0.7394957983193278,
+      "recall": 0.7333333333333333,
+      "f1": 0.7364016736401673,
+      "tp": 88,
+      "fp": 31,
+      "fn": 32,
+      "answer_hits": 72,
+      "partial_answers": 90,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 8946,
+      "gold": 17378,
+      "hit_predicted": 5659,
+      "hit_gold": 5659,
+      "precision": 0.6325732170802594,
+      "recall": 0.3256416158361146,
+      "f1": 0.42994985564503874,
+      "tp": 5659,
+      "fp": 3287,
+      "fn": 11719,
+      "total": 112072,
+      "highlighted_fraction": 0.07982368477407381,
+      "mean_highlighted_fraction": 0.07361237362140399
+    },
+    "hit_recall": 0.8,
+    "calibration": {
+      "n": 120,
+      "positive_rate": 0.75,
+      "mean_score": 0.458429249509971,
+      "brier": 0.19412245993857252,
+      "nll": 0.5931044237100008,
+      "ece": 0.2915707504900289,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 23,
+          "mean_score": 0.06100836338782111,
+          "positive_rate": 0.2608695652173913
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 13,
+          "mean_score": 0.13671958922489252,
+          "positive_rate": 0.38461538461538464
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 6,
+          "mean_score": 0.22484388729320945,
+          "positive_rate": 0.8333333333333334
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 5,
+          "mean_score": 0.3525701156654498,
+          "positive_rate": 0.8
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 9,
+          "mean_score": 0.4604704840507673,
+          "positive_rate": 0.7777777777777778
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 15,
+          "mean_score": 0.55593527302592,
+          "positive_rate": 0.9333333333333333
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 17,
+          "mean_score": 0.653797748719934,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 24,
+          "mean_score": 0.7550508056404874,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 4,
+          "mean_score": 0.8250288559872936,
+          "positive_rate": 1.0
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 4,
+          "mean_score": 0.9249722704652696,
+          "positive_rate": 1.0
+        }
+      ],
+      "auroc": 0.922962962962963,
+      "average_precision": 0.9742442167643511
+    },
+    "diagnostics": {
+      "positive": 90,
+      "accepted": 79,
+      "accepted_empty": 3,
+      "positive_without_bio": 17,
+      "positive_bio_filtered": 0,
+      "flagged_positive_without_hit": 1,
+      "bio_recall_ceiling": 0.8111111111111111,
+      "bio_hit_recall_ceiling": 0.8
+    },
+    "relocation": {
+      "n": 30,
+      "move": 14,
+      "hit_both": 17,
+      "target_move": 16,
+      "clean": 27,
+      "dual": 13,
+      "all_four": 13,
+      "exact": 37,
+      "hit": 44,
+      "empty": 15,
+      "extra": 8
+    }
+  },
+  "english": {
+    "n": 1469,
+    "response": {
+      "tp": 290,
+      "fp": 163,
+      "fn": 103,
+      "tn": 913,
+      "precision": 0.6401766004415012,
+      "recall": 0.7379134860050891,
+      "f1": 0.6855791962174941,
+      "accuracy": 0.818924438393465,
+      "false_positive_rate": 0.15148698884758363
+    },
+    "localization": {
+      "predicted": 1619,
+      "gold": 1256,
+      "hit_predicted": 1019,
+      "hit_gold": 1019,
+      "precision": 0.6294008647313156,
+      "recall": 0.8113057324840764,
+      "f1": 0.7088695652173913,
+      "tp": 1019,
+      "fp": 600,
+      "fn": 237,
+      "answer_hits": 284,
+      "partial_answers": 135,
+      "mode": "sentence"
+    },
+    "char": {
+      "predicted": 164505,
+      "gold": 137376,
+      "hit_predicted": 109217,
+      "hit_gold": 109217,
+      "precision": 0.6639129509741345,
+      "recall": 0.7950224202189611,
+      "f1": 0.7235765086242592,
+      "tp": 109217,
+      "fp": 55288,
+      "fn": 28159,
+      "total": 759563,
+      "highlighted_fraction": 0.21657847999441784,
+      "mean_highlighted_fraction": 0.22927295223657795
+    },
+    "hit_recall": 0.72264631043257,
+    "calibration": {
+      "n": 1469,
+      "positive_rate": 0.2675289312457454,
+      "mean_score": 0.2971962256287142,
+      "brier": 0.10841609706308569,
+      "nll": 0.35086981839804166,
+      "ece": 0.04372011464654799,
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 672,
+          "mean_score": 0.05304462910039401,
+          "positive_rate": 0.03571428571428571
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 200,
+          "mean_score": 0.13939450653944704,
+          "positive_rate": 0.11
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 84,
+          "mean_score": 0.24869413248925923,
+          "positive_rate": 0.3333333333333333
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 55,
+          "mean_score": 0.35239805018409187,
+          "positive_rate": 0.3090909090909091
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 71,
+          "mean_score": 0.45222615784440995,
+          "positive_rate": 0.3380281690140845
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 63,
+          "mean_score": 0.5460195245300967,
+          "positive_rate": 0.3968253968253968
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 65,
+          "mean_score": 0.6428907136508201,
+          "positive_rate": 0.6923076923076923
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 73,
+          "mean_score": 0.7508884191489692,
+          "positive_rate": 0.6301369863013698
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 75,
+          "mean_score": 0.8512845944357637,
+          "positive_rate": 0.7733333333333333
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 111,
+          "mean_score": 0.9534034295116632,
+          "positive_rate": 0.9369369369369369
+        }
+      ],
+      "auroc": 0.8997642290265521,
+      "average_precision": 0.7835189942240337
+    },
+    "diagnostics": {
+      "positive": 393,
+      "accepted": 548,
+      "accepted_empty": 95,
+      "positive_without_bio": 102,
+      "positive_bio_filtered": 1,
+      "flagged_positive_without_hit": 6,
+      "bio_recall_ceiling": 0.7404580152671756,
+      "bio_hit_recall_ceiling": 0.7251908396946565
+    },
+    "length_slices": {
+      "chars_lt_3": {
+        "n": 28,
+        "response": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "tn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.35714285714285715,
+          "false_positive_rate": 0.0
+        },
+        "hit_recall": 0.0,
+        "diagnostics": {
+          "positive": 18,
+          "accepted": 23,
+          "accepted_empty": 23,
+          "positive_without_bio": 18,
+          "positive_bio_filtered": 0,
+          "flagged_positive_without_hit": 0,
+          "bio_recall_ceiling": 0.0,
+          "bio_hit_recall_ceiling": 0.0
+        }
+      },
+      "chars_ge_500": {
+        "n": 602,
+        "response": {
+          "tp": 124,
+          "fp": 59,
+          "fn": 27,
+          "tn": 392,
+          "precision": 0.6775956284153005,
+          "recall": 0.8211920529801324,
+          "f1": 0.7425149700598802,
+          "accuracy": 0.8571428571428571,
+          "false_positive_rate": 0.13082039911308205
+        },
+        "hit_recall": 0.7947019867549668,
+        "diagnostics": {
+          "positive": 151,
+          "accepted": 232,
+          "accepted_empty": 49,
+          "positive_without_bio": 27,
+          "positive_bio_filtered": 0,
+          "flagged_positive_without_hit": 4,
+          "bio_recall_ceiling": 0.8211920529801324,
+          "bio_hit_recall_ceiling": 0.7947019867549668
+        }
+      }
+    }
+  }
+}

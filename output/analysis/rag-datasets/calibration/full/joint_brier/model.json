@@ -1,0 +1,46 @@
+{
+  "state": {
+    "method": "joint_brier",
+    "n_fit": 2129,
+    "seed": 13,
+    "smoke": false,
+    "mean": [
+      -1.5636206015888616,
+      -2.4779632001988685
+    ],
+    "scale": [
+      2.9039901251061124,
+      2.86666946050276
+    ],
+    "weights": [
+      1.159029348757688,
+      1.12384226991985
+    ],
+    "bias": -1.4037683664082576,
+    "loss": "brier",
+    "l2": 0.001,
+    "objective_start": 0.20502572341378897,
+    "objective_end": 0.09179401573221443,
+    "iterations": 15
+  },
+  "policy": {
+    "threshold": 0.30458959841136235,
+    "feasible": true
+  },
+  "features": [
+    "gate",
+    "top5pct",
+    "top1pct",
+    "top10pct",
+    "max_p",
+    "mean_p",
+    "std_p",
+    "log1p_response_chars",
+    "log1p_context_tokens"
+  ],
+  "diagnostic_score": "fitted",
+  "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+  "smoke": false,
+  "n_dev": 2129,
+  "dev_sha256": "661b291a96f85a71bf9fbd7f736b9cac0b7f8cabf4eb7c0037748d08723011fa"
+}

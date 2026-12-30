@@ -1,0 +1,20 @@
+{
+  "delta": "topk minus baseline",
+  "seed": 13,
+  "repeats": 5000,
+  "source_groups": {
+    "techqa": 157,
+    "cuad": 102,
+    "trivia": 457
+  },
+  "delta_interval95": {
+    "sentence_f1": [
+      -0.002768180071106771,
+      0.005293402953343339
+    ],
+    "response_f1": [
+      -0.006808276228479235,
+      0.018047038932088342
+    ]
+  }
+}

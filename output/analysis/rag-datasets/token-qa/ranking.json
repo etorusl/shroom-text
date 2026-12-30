@@ -1,0 +1,17 @@
+{
+  "gate": {
+    "auroc": 0.9332167832167833,
+    "average_precision": 0.780560788084258,
+    "positive_rate": 0.18285714285714286
+  },
+  "topk": {
+    "auroc": 0.936756993006993,
+    "average_precision": 0.7771846334267652,
+    "positive_rate": 0.18285714285714286
+  },
+  "token_max": {
+    "auroc": 0.9418006993006993,
+    "average_precision": 0.8071176266126393,
+    "positive_rate": 0.18285714285714286
+  }
+}

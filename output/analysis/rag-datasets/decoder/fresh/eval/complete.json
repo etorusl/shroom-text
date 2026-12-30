@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "stage": "eval",
+  "smoke": false,
+  "n": 1789,
+  "architecture": "transformer_encoder",
+  "step": 505,
+  "checkpoint": "1d3e4b79a08624f17072f9c537653da804a4e6803a9b7a137cd62972fe439423",
+  "source": "df2a08d3f43b4981ea3af66ec0d3a8396f7b11e3c32b7cbaa37e360f20cf0d7f",
+  "files": {
+    "natural": "64233121153fed56b5aff236a1627346bb2bc82c801cfe161626ff1f7277edc0",
+    "move": "9c769c05c1159d9f544052c07a39171501655135e25608babe8934db0fc7c030",
+    "trivia": "3eb20795b166e4315b9878315824b34f817bc06046836cc0b79936f53e7e4780",
+    "techqa": "c806ebf56556620f028b9ccb0d6abd0a0255c7ac0d838bd0d5899de5c5e9f490",
+    "cuad": "8a69f1ce825c8c57af4e8c85db2fd2eedef31b67a3517c3c1cb6091e2c2d1669"
+  },
+  "metrics_sha256": "4cf7bb6e3a491d59a22334aa7bfae5682622f79ea512b82819edc5d238aed45f",
+  "peak_reserved_gib": 30.30859375
+}

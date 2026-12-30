@@ -49,7 +49,10 @@ def parser():
         p.add_argument("--out", type=Path, required=True)
         p.add_argument("--min-len", type=positive, default=3)
         p.add_argument("--merge-gap", type=int, default=2)
-        p.add_argument("--no-gates", action="store_true")
+        filtering = p.add_mutually_exclusive_group()
+        filtering.add_argument("--no-gates", action="store_true")
+        filtering.add_argument("--topk-only", action="store_true",
+                               help="Skip the response Gate and keep the checkpoint's top-k threshold")
     for p in (train, val):
         p.add_argument("--data", type=Path)
     for p in (train, val, predict):
@@ -120,7 +123,11 @@ def main():
     if (args.out / "predictions.jsonl").exists():
         raise SystemExit(f"Predictions already exist in {args.out}. Use a fresh --out directory.")
     bb, head, types = restore(state, device)
-    gates = {"tau": 0.0, "g_thr": 0.0} if args.no_gates else state["thresholds"]
+    gates = dict(state["thresholds"])
+    if args.no_gates or args.topk_only:
+        gates["g_thr"] = 0.0
+    if args.no_gates:
+        gates["tau"] = 0.0
     report = evaluate(bb, head, types, items, images, gates, args.out,
                       single=recipe["single"], condition=condition, seed=recipe["seed"],
                       min_len=args.min_len, merge_gap=args.merge_gap)

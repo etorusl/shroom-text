@@ -1,0 +1,52 @@
+{
+  "variant": "encoder",
+  "stage": "mixed",
+  "smoke": false,
+  "gpu": "H100",
+  "model": "google/gemma-4-E4B-it",
+  "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+  "taps": [
+    21,
+    28,
+    35,
+    41
+  ],
+  "rank": 16,
+  "seed": 13,
+  "dim": 768,
+  "data_hash": "65a1838f92dedabad99a034e601ab97816bced94674fdb1f52a412e0977fc6a8",
+  "source": "52cccb38a21081ae6cb682c375ab350cea5cd8807e24c43894f07d73d74da11e",
+  "n": 16141,
+  "n_dev": 2129,
+  "epochs": 1,
+  "steps": 1009,
+  "accum": 16,
+  "eval_steps": [
+    253,
+    505,
+    757,
+    1009
+  ],
+  "order": "6f9be21520dcce18863af258781d8f810adb2f0747c164048d64efe42f16b97d",
+  "longest_train": 81892,
+  "longest_dev": 62942,
+  "lr_head": 0.0001,
+  "lr_lora": 3e-05,
+  "selection": "macro_localization_f1",
+  "best_step": 1009,
+  "best_dev_macro_f1": 0.5821305496740449,
+  "transfer": {
+    "block": "3749ad8d6368561add6506e5cc97e0b208555bb0405540915d6524548959d819",
+    "lora": "bd32e03d4f4075afa4d5b39732478abd28f02d9fa7b2806c05a8898e04d568a4",
+    "shared": "24a0f29bea36c80f7f87c0ca2756ebc4f9d5a585741ea3a20701163a2d496ade",
+    "types": "8de772a6dbc030507518b483a5a0dea040763901eb812e885bac677038024f26"
+  },
+  "type_mlp": "61ef2bf221c83c0304e08b3208a64e04f4dac6e4331c0d997d8bf9731cb00f64",
+  "retries": 0,
+  "status": "complete",
+  "best_sha256": "4d44c69745feba862979a70bc05bc034506dcbb353662660961aeca47eaaa7ae",
+  "reload_verified": true,
+  "block_updated": true,
+  "peak_gib": 42.10546875,
+  "elapsed_seconds": 10348.088880139403
+}

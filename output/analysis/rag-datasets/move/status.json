@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "spec": {
+    "base": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1",
+    "mixed": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+    "step": 1009,
+    "cases_sha256": "98af104f4300653b0000965ff43d349a7f620822926819fd9750bc0b845157d0",
+    "code": {
+      "scripts/rag_transfer_queue.py": "19d2a70420c03c68ba100d8a4a7d2bd84635176005323cb7ee91ffa613494157",
+      "scripts/report_rag_transfer.py": "7386de0a685193f258c589f40fef44a0f5e3e1fc01200a51e847e25dd5f57a1d",
+      "scripts/guardian_gate.py": "ac4c32060b6f64a140f2d572d458b96e58c2b152fa3240c722076503b59edb8c",
+      "scripts/report_guardian_gate.py": "edecf1f2257a25e6f8b6db4daf5177a4aa0ba1b64f8c1ddf98fad99b39d3641b",
+      "shroom/backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+      "shroom/guardian_binary.py": "8ee4c2abb555bc8b71d212db0bbe5a72d38028d19b3bc4fe8759424944c06bf8",
+      "shroom/scoring.py": "38dca1087bbb705c10ef5f42a3a0ebde4e7dc1aa9be425c2c6c56fd66996a8d3",
+      "shroom/locator.py": "a3bba4f4ca5b50e1d62f80ab3b980d6f173dc179a50bb3c2c3c468318007f652",
+      "shroom/span_types.py": "872a7fdb3df9dfbc319f057b3462f9735bcebd47a364f748bf1955bdf1fa550d",
+      "scripts/eval_rag_mix.py": "84022319b43a2cc743ea80efb7378b06e6e124ab357c597a34312049d2015ac1",
+      "scripts/train_rag_mix.py": "40a8b78b4253870d859a54796fe4af605a326d011db295d2ccbcb1f6f450555a",
+      "scripts/train_guardian_binary.py": "1c9a4b8d840fbb28d77bdd8f6eb642f07014176f8dac5e77766323935671bd5c",
+      "scripts/rag_mix_tokens.py": "ad76c360122e90ebb00e0efc0cb252bae07261f7122335f05af7bdfed9428ee4",
+      "shroom/train.py": "56e23deda86e172024ee55de47aa461a69c60d5a10368600864156b954375071",
+      "scripts/eval_english_shuffle.py": "a80e790451eb1689d3d5871a00e8072f24ce41a46bd2214e8bfbe3bd2fdca2a5",
+      "scripts/eval_cf_semantics.py": "7b1ad75c49eae29ecdcf3c6e2c4803d5893d95b6b7701985210cfe118ded2582",
+      "scripts/prepare_cf_semantics.py": "1107b15a67f1f3de9ad79c864dffc829daaf20d431306c735362ca5d415ff767",
+      "scripts/english_shuffle_plan.py": "855903f2d6eabe3b92e22e7d2acbff311cb363919612ccb5b109394db2f73ef2",
+      "scripts/eval_move.py": "e9133c73c8940f11dd510a2ccbb6504fb4cceb02a22372786772ae6f920c1f70",
+      "scripts/prepare_move.py": "2f1ac387bc4bdf5f02b31eac61305ff71b23eb235c09f729bfcf468452602b46"
+    },
+    "thresholds": {
+      "g_thr": 0.5,
+      "tau": 0.5
+    },
+    "cleanup": {
+      "min_len": 3,
+      "merge_gap": 2
+    },
+    "rows": 200,
+    "seed": 13
+  },
+  "started": 1798284628.5876925,
+  "control": {
+    "base": {
+      "n": 2,
+      "max_delta": 0.0,
+      "spans_match": true
+    },
+    "mixed": {
+      "n": 2,
+      "max_delta": 0.0,
+      "spans_match": true
+    }
+  },
+  "smoke": {
+    "base": {
+      "model": "base",
+      "name": "move",
+      "smoke": true,
+      "plan_sha256": "98af104f4300653b0000965ff43d349a7f620822926819fd9750bc0b845157d0",
+      "sha256": "ac47a40b506d7bbe502755b838a726f4a6263e2c9894bae555dbffaeda345467",
+      "n": 8,
+      "longest": 283,
+      "tokens": 2204,
+      "seconds": 0.3729976788163185,
+      "flagged": 4,
+      "peak_gib": 22.453125
+    },
+    "mixed": {
+      "model": "mixed",
+      "name": "move",
+      "smoke": true,
+      "plan_sha256": "98af104f4300653b0000965ff43d349a7f620822926819fd9750bc0b845157d0",
+      "sha256": "c4155aeee8035a015ad1e8d36bec5ae1d5e604abe89f1f048732a65542d998e2",
+      "n": 8,
+      "longest": 283,
+      "tokens": 2204,
+      "seconds": 0.3443715553730726,
+      "flagged": 6,
+      "peak_gib": 22.455078125
+    }
+  },
+  "completed": {
+    "base": {
+      "model": "base",
+      "name": "move",
+      "smoke": false,
+      "plan_sha256": "98af104f4300653b0000965ff43d349a7f620822926819fd9750bc0b845157d0",
+      "sha256": "744d26e36110550373e1357722e7a01e91304da85c1e08ec4050fb7c4801ceef",
+      "n": 200,
+      "longest": 283,
+      "tokens": 49316,
+      "seconds": 8.461706400848925,
+      "flagged": 147,
+      "peak_gib": 22.455078125
+    },
+    "mixed": {
+      "model": "mixed",
+      "name": "move",
+      "smoke": false,
+      "plan_sha256": "98af104f4300653b0000965ff43d349a7f620822926819fd9750bc0b845157d0",
+      "sha256": "64a4a1eee209a6471096b5dff06bad431221cf0e867964939bfda015448df821",
+      "n": 200,
+      "longest": 283,
+      "tokens": 49316,
+      "seconds": 8.315671106800437,
+      "flagged": 151,
+      "peak_gib": 22.453125
+    }
+  },
+  "lengths_sha256": "838bdbcb405b538bf668b8cfe616a2faed4ece7c841b9eed5f33e01dd3a064de",
+  "current": null,
+  "finished": 1798284657.6578624
+}

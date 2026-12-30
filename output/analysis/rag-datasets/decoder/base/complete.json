@@ -1,0 +1,29 @@
+{
+  "stage": "base",
+  "status": "complete",
+  "smoke": false,
+  "models": [
+    "base"
+  ],
+  "modes": [
+    "baseline",
+    "gate",
+    "topk",
+    "bio"
+  ],
+  "n": 1789,
+  "files": {
+    "base": {
+      "natural": "a73c702128d1ab267843578d779005e36fc0abfc6f78d509855cb046b04e2c6a",
+      "move": "2f1a388635b2a131e4e63d9d9f257064b3c01e4166409ad020dc58a1de4fcf29",
+      "trivia": "1bb269e74cc86b8ccb223114a22d98d70dccdfccf673d1581cccfbfa45fc8f27",
+      "techqa": "277a76ef8dee8e09d0921c2a2d1e0d658c99a245e554419bf71e4c27ba93f579",
+      "cuad": "eb306ca8c139694cf475b7ebef260dc5f84536c879a4f482fd0f6ea41f6f3db2"
+    }
+  },
+  "checkpoints": {
+    "base": "a809850c0554009d689df7d6ec6895dccf6d5d38728da4762c4771506fd1afd1"
+  },
+  "metrics_sha256": "19904416d0c9c7518fd4d9d1fc4125ba1f17fb277b3ca67045ae42ccc2d78c1f",
+  "peak_reserved_gib": 30.208984375
+}

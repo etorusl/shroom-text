@@ -1,0 +1,173 @@
+{
+  "n": 1122,
+  "positive": 305,
+  "eligible": 335,
+  "seed": 13,
+  "n_folds": 5,
+  "folds": [
+    {
+      "fold": 0,
+      "n": 238,
+      "n_fit": 884,
+      "positive": 78,
+      "eligible": 85,
+      "groups": 87,
+      "groups_sha256": "6e91f9bd4002a07f279f06d394aff8d432020961fee7df91ab647c67c766ff6b",
+      "sources": {
+        "techqa": 60,
+        "cuad": 105,
+        "trivia": 73
+      }
+    },
+    {
+      "fold": 1,
+      "n": 221,
+      "n_fit": 901,
+      "positive": 65,
+      "eligible": 62,
+      "groups": 86,
+      "groups_sha256": "a9584f13ff0cc5de9d6cc1ceefe862e604c0ccda44070a2244b4f6d9e9b8b3a5",
+      "sources": {
+        "techqa": 60,
+        "cuad": 105,
+        "trivia": 56
+      }
+    },
+    {
+      "fold": 2,
+      "n": 224,
+      "n_fit": 898,
+      "positive": 52,
+      "eligible": 64,
+      "groups": 86,
+      "groups_sha256": "1a3528be64d737183017bf03d4b20343e0db97e275bacd5867e21d8e6bc8f322",
+      "sources": {
+        "techqa": 62,
+        "cuad": 100,
+        "trivia": 62
+      }
+    },
+    {
+      "fold": 3,
+      "n": 218,
+      "n_fit": 904,
+      "positive": 53,
+      "eligible": 58,
+      "groups": 86,
+      "groups_sha256": "e40d3e7d93359a9c300303fc5ed4e9dc4a547ad990b1f3dc07c5306431803c46",
+      "sources": {
+        "techqa": 60,
+        "cuad": 100,
+        "trivia": 58
+      }
+    },
+    {
+      "fold": 4,
+      "n": 221,
+      "n_fit": 901,
+      "positive": 57,
+      "eligible": 66,
+      "groups": 86,
+      "groups_sha256": "2a651dacea3f7ca469b8e12372cd9fe44c7ce9b8ff7f1ddaf633a749d89b3351",
+      "sources": {
+        "techqa": 60,
+        "cuad": 100,
+        "trivia": 61
+      }
+    }
+  ],
+  "folds_sha256": "490f20de317a14de642e8dc535c3679d5a9891d1894f79bf7dd5e66a7b9959a7",
+  "response": {
+    "tp": 224,
+    "fp": 95,
+    "fn": 81,
+    "tn": 722,
+    "precision": 0.7021943573667712,
+    "recall": 0.7344262295081967,
+    "f1": 0.717948717948718
+  },
+  "calibration": {
+    "n": 1122,
+    "positive_rate": 0.2718360071301248,
+    "mean_score": 0.24901643765797576,
+    "brier": 0.10462275312580906,
+    "nll": 0.3473904936080012,
+    "ece": 0.03654584328431206,
+    "reliability": [
+      {
+        "low": 0.0,
+        "high": 0.1,
+        "n": 656,
+        "mean_score": 0.027397466059050125,
+        "positive_rate": 0.05030487804878049
+      },
+      {
+        "low": 0.1,
+        "high": 0.2,
+        "n": 80,
+        "mean_score": 0.14451790547821627,
+        "positive_rate": 0.225
+      },
+      {
+        "low": 0.2,
+        "high": 0.3,
+        "n": 42,
+        "mean_score": 0.24545742709391946,
+        "positive_rate": 0.3333333333333333
+      },
+      {
+        "low": 0.3,
+        "high": 0.4,
+        "n": 41,
+        "mean_score": 0.3513031255456521,
+        "positive_rate": 0.4146341463414634
+      },
+      {
+        "low": 0.4,
+        "high": 0.5,
+        "n": 31,
+        "mean_score": 0.4604549719152888,
+        "positive_rate": 0.45161290322580644
+      },
+      {
+        "low": 0.5,
+        "high": 0.6,
+        "n": 30,
+        "mean_score": 0.5481978898305473,
+        "positive_rate": 0.6333333333333333
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 44,
+        "mean_score": 0.6561320562159915,
+        "positive_rate": 0.6363636363636364
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 72,
+        "mean_score": 0.7467362820243237,
+        "positive_rate": 0.6805555555555556
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 75,
+        "mean_score": 0.8533767532053116,
+        "positive_rate": 0.8933333333333333
+      },
+      {
+        "low": 0.9,
+        "high": 1.0,
+        "n": 51,
+        "mean_score": 0.9370884843136192,
+        "positive_rate": 0.9019607843137255
+      }
+    ],
+    "auroc": 0.9019844693701466,
+    "average_precision": 0.7899636063088611
+  },
+  "selection": "pooled_group_oof",
+  "precision_target": 0.7
+}

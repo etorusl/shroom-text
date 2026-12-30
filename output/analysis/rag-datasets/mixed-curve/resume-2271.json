@@ -1,0 +1,88 @@
+{
+  "status": {
+    "spec": {
+      "source_step": 2271,
+      "source_sha256": "18ca6da57156932782472439783c9fe55ca7d972ab0a25e347bc1256d981aadc",
+      "source_gpu": "NVIDIA H100 80GB HBM3 (source, index 1)",
+      "gpu": "NVIDIA H100 80GB HBM3 (target, index 0)",
+      "trainer": "8aa7ba2c9f1153fbd1a72c6d85c651e8b96a26c9b733c6f31676a50dbf892fc5",
+      "torch": "2.11.0+cu128",
+      "launcher": "90d85345451bd25409859ef28e7b42247ea6dfea68d305dd458676e793de5d49"
+    },
+    "start_step": 2271,
+    "start_sha256": "18ca6da57156932782472439783c9fe55ca7d972ab0a25e347bc1256d981aadc",
+    "started": 1798446733.8044393,
+    "current": "train",
+    "end": 4036,
+    "status": "running",
+    "updated": 1798446733.8319669,
+    "free_mib": 81090
+  },
+  "smoke": {
+    "source_step": 2271,
+    "step": 2272,
+    "changed": true,
+    "saved_weights": false,
+    "checkpoint_sha256": "18ca6da57156932782472439783c9fe55ca7d972ab0a25e347bc1256d981aadc",
+    "group_sha256": "c7df004a3bf6ff7f67dc22353f2dc878fa2fe22545f05733393a0e8bd5b9aa82",
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA H100 80GB HBM3 (target, index 0)",
+    "rng_restored": true,
+    "epoch": 3,
+    "epoch_count_before": 4048,
+    "n": 16,
+    "dev_verified": 10,
+    "rates": [
+      0.00001,
+      0.000003
+    ],
+    "adamw_states": 208,
+    "loss": 0.38913294672966003,
+    "grad": 4.035149097442627,
+    "norms": {
+      "lora": 2.6650044918060303,
+      "mix": 0.04246814548969269,
+      "project": 1.4680125713348389,
+      "char_pos": 0.0009603567305020988,
+      "refine": 0.997493326663971,
+      "gru": 0.3907443583011627,
+      "p": 1.8241692781448364,
+      "q": 0.050887852907180786,
+      "bio": 1.5922627449035645,
+      "gate": 0.10078383982181549
+    },
+    "retried": false,
+    "peak_reserved_gib": 34.05
+  },
+  "progress": {
+    "phase": "dev_eval",
+    "step": 2271,
+    "count": 384,
+    "n": 2129,
+    "tokens": 259281,
+    "total_tokens": 8959168,
+    "tok_s": 9447,
+    "timestamp": 1798446773.7052574,
+    "peak_reserved_gib": 22.81,
+    "free_gib": 55.7
+  },
+  "pause": {
+    "reason": "Requested pause to restore Gemma 26B on 9031",
+    "step": 2271,
+    "epoch": 3,
+    "epoch_count": 4048,
+    "optimizer_slots": 208,
+    "completed_evaluations": 4,
+    "pending_eval": true,
+    "best_step": 2018,
+    "retries": 0,
+    "checkpoints": {
+      "last.pt": "18ca6da57156932782472439783c9fe55ca7d972ab0a25e347bc1256d981aadc",
+      "best.pt": "522d94fe884f10aa0629e60ce917dc7b4f44822d762d5efb8c7ab455d9b31a90",
+      "curve.json": "1c7e6f26df71a9c3cfe94cfc33bb29c03ce56a4415b308d4857841607877dea5"
+    },
+    "timestamp": 1798432605.0283744,
+    "stopped": true,
+    "queue_returncode": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pid": 1516659,
+  "gpu": "NVIDIA H100 80GB HBM3 (index 1)",
+  "torch": "2.11.0a0+eb65b36914.nv26.02",
+  "model": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "seed": 13,
+  "data": {
+    "data/ragtruth-qa/train.jsonl": "2f082978bd4a97972c7c62ae0f01c98aa7a0460683a65509516b10bc879a8092",
+    "data/ragtruth-qa/dev.jsonl": "041fc3db0390391fa47adf8ba1237b77e26b2a7f1c2f2d3b922ee2ad298e2c94",
+    "data/ragtruth-qa/test.jsonl": "7c4ef27c1dd036332d531b884fba9b1cc476e4f151ceeb4edc10315b5f358e61",
+    "runs/ragtruth-echo/test/predictions.jsonl": "428cc0786217b2861bd6a15a25267f549f1480c323577dc56f8a93d04dea1d57"
+  },
+  "code": {
+    "train_token_qa.py": "c177056e19965dbf8def18b777ac61f406c07d28b128f308fade4f9eeae059b2",
+    "token_qa_backbone.py": "013e07be5933ada8ead398c3f818d3fefba43b38bcbb3e69bdfac9f0d4d9fed2",
+    "backbone.py": "600e5374c3a8825f8f77421574394bb1af0b150b6588045a2ed8328a3ae4cc15",
+    "token_locator.py": "66b329a8d577daee43c6925b236094a878ff6b422b635dc441f70f5851885557",
+    "compare_token_qa.py": "0b41768a96ba5e544c0c932db94e827572e86bcb165bff53708dfa1b7a85d1e5",
+    "report_token_qa.py": "3dbebe52a410e5778ae61d005383ef7b60582588c4b3c23c38196ba56b0aa331"
+  }
+}

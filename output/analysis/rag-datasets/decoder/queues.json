@@ -1,0 +1,25 @@
+{
+  "fresh-01": {
+    "status": "complete",
+    "jobs": {
+      "smoke-ragtruth": "complete",
+      "smoke-train": "complete",
+      "smoke-eval": "complete",
+      "ragtruth": "complete",
+      "train": "complete",
+      "eval": "complete"
+    }
+  },
+  "decoder-01": {
+    "status": "complete",
+    "jobs": {
+      "encoder-smoke": "complete",
+      "smoke": "complete",
+      "mixed": "complete",
+      "learned": "complete",
+      "base": "complete",
+      "encoder-train": "complete",
+      "encoder": "complete"
+    }
+  }
+}

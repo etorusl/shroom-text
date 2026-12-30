@@ -1,0 +1,50 @@
+{
+  "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+  "step": 1009,
+  "overall": {
+    "short": 28,
+    "positive": 393,
+    "n": 1469,
+    "original_tp": 249,
+    "original_fp": 94,
+    "original_hits": 247,
+    "fallback_tp": 267,
+    "fallback_fp": 98,
+    "fallback_hits": 265
+  },
+  "by_source": {
+    "techqa": {
+      "short": 0,
+      "positive": 131,
+      "n": 314,
+      "original_tp": 109,
+      "original_fp": 25,
+      "original_hits": 107,
+      "fallback_tp": 109,
+      "fallback_fp": 25,
+      "fallback_hits": 107
+    },
+    "cuad": {
+      "short": 0,
+      "positive": 38,
+      "n": 510,
+      "original_tp": 9,
+      "original_fp": 5,
+      "original_hits": 9,
+      "fallback_tp": 9,
+      "fallback_fp": 5,
+      "fallback_hits": 9
+    },
+    "trivia": {
+      "short": 28,
+      "positive": 224,
+      "n": 645,
+      "original_tp": 131,
+      "original_fp": 64,
+      "original_hits": 131,
+      "fallback_tp": 149,
+      "fallback_fp": 68,
+      "fallback_hits": 149
+    }
+  }
+}

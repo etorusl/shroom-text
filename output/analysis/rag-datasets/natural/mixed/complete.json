@@ -1,0 +1,13 @@
+{
+  "model": "mixed",
+  "name": "move",
+  "smoke": false,
+  "plan_sha256": "158700bc3b4dedd44a6bf34bb1aa40bbb2925d4eb5d7c913a5dd02dea8339fef",
+  "sha256": "56e08c5ae44e4b3018fa68502efce304006a9331432d72be6acff8a96cccfd37",
+  "n": 120,
+  "longest": 9562,
+  "tokens": 309804,
+  "seconds": 25.56365683861077,
+  "flagged": 59,
+  "peak_gib": 23.7265625
+}

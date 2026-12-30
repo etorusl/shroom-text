@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "stage": "eval",
+  "variant": "encoder",
+  "smoke": false,
+  "gpu": "H100",
+  "n": 1469,
+  "step": 1009,
+  "source": "4d44c69745feba862979a70bc05bc034506dcbb353662660961aeca47eaaa7ae",
+  "metrics_sha256": "aff6ea0ec2b82fd6011dc40fa86089499c813dd5f4fdfe4b43d4ea517e47c2be",
+  "thresholds": {
+    "g_thr": 0.5,
+    "tau": 0.5
+  },
+  "cleanup": {
+    "min_len": 3,
+    "merge_gap": 2
+  },
+  "files": {
+    "techqa": {
+      "sha256": "c12b0fb34662d810740d497555eb10d4d4c8f8c29efd4be84734277ee0d1f773",
+      "test_sha256": "0ba6b5cff4eb64c4bccf45471663675f9a5068390c2ab656b0c2143fc03026a8",
+      "longest": 18829,
+      "n": 314
+    },
+    "cuad": {
+      "sha256": "343021c37d2b0823fbb61b505c1d777995a5ec42933b4940709627f15474fc28",
+      "test_sha256": "fa2a5457c5ba12abfe077fa2a1d461df975bbe1082e41f8e6ad237bee44e7f5f",
+      "longest": 58060,
+      "n": 510
+    },
+    "trivia": {
+      "sha256": "9f4a9540f90793e40fe0d0a1903abbedf295d9f41552206b0279643f276614fe",
+      "test_sha256": "1f26f5e6c35964b26d4cf494c4a528fc3a7c773941404ee5a2c233551bcb0a02",
+      "longest": 29413,
+      "n": 645
+    }
+  },
+  "peak_reserved_gib": 21.84765625
+}

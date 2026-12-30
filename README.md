@@ -1,14 +1,30 @@
 # SHROOM Text · Поиск галлюцинаций в ответах RAG
 
+**[Лучшее решение и запуск на своём ответе](docs/BEST_SOLUTION.md)** · [Веса Mixed](runs/rag-mix-01/inference.pt) · [Английский бенчмарк](benchmark/README.md) · [Выходы моделей](output/analysis/rag-datasets/benchmark-predictions/)
+
 **[Все эксперименты, тюнинг и аблейшены](docs/README.md)** · [Четыре новых zero-shot теста](docs/rag-transfer/RESULTS.md) · [Полные таблицы](docs/rag-transfer/TABLES.md) · [Смешанное обучение](docs/rag-mix/README.md) · **[Тесты до и после дообучения](docs/rag-mix/RESULTS.md)**
 
 Детектор получает вопрос, найденные документы и готовый ответ. Он оценивает риск ошибки для всего ответа и подсвечивает места, которые стоит сверить с источниками. Для RAGTruth он дополнительно различает противоречия и утверждения без подтверждения. Проверка ограничена переданными документами.
 
+## Лучшее решение на английском
+
+**Gemma 4 12B IT → Echo → LoRA r16 → символьный BiGRU.** Пять эпох RAGTruth QA, выбор четвёртой по dev, затем одна эпоха Mixed на 16 141 ответе. Максимальный микро-F1 по предложениям на 1 469 ответах TechQA, CUAD и TRIVIA+ получен на шаге 1 009 с фильтром top-k.
+
+| Версия | F1 предложений | F1 ответов | Попадания в ошибку | Ложные тревоги |
+|---|---:|---:|---:|---:|
+| RAGTruth QA | 50,05% | 45,73% | 133 / 393 | 59 / 1 076 |
+| Mixed с Gate и top-k | 71,36% | 67,66% | 247 / 393 | 94 / 1 076 |
+| Mixed только с top-k | **71,46%** | **68,16%** | 257 / 393 | 108 / 1 076 |
+
+В эталоне бенчмарка сохранены оба порога по 0,5. Для режима с одним порогом добавьте `--topk-only`. Отключение Gate дало 10 дополнительных попаданий и 14 дополнительных ложных тревог. [Интервал разницы F1 предложений](docs/rag-mix/DECODER_QUEUE.md) включает ноль. [Отдельное описание](docs/BEST_SOLUTION.md) разбирает выбор режима, ограничения и команды воспроизведения.
+
+## Базовая модель RAGTruth QA
+
 **На RAGognize без дообучения детектор нашёл 2 102 из 3 194 ошибочных ответов и дал 132 ложные тревоги на 7 930 чистых.** В 2 067 из 2 102 верно отмеченных ответов подсветка пересеклась хотя бы с одной размеченной ошибкой. Основная потеря полноты связана с ответами, которые целиком прошли без замечаний.
 
-[Проверить попадания](docs/overlap/RESULTS.md) · [Обучение и инференс](docs/ragtruth/PROTOCOL.md) · [Данные](docs/RAG_DATA.md) · [Чекпоинт](runs/ragtruth-echo/best.pt) · [Карта файлов](ARTIFACTS.md)
+[Проверить попадания](docs/overlap/RESULTS.md) · [Обучение и инференс](docs/ragtruth/PROTOCOL.md) · [Данные](docs/RAG_DATA.md) · [Чекпоинт RAGTruth](runs/ragtruth-echo/best.pt) · [Карта файлов](ARTIFACTS.md)
 
-## Результаты на отложенных данных
+### Результаты на отложенных данных
 
 Один запуск на английском RAGTruth QA. Эпоха 4 и оба порога 0,5 выбраны на dev. На RAGognize проверен весь официальный test с тем же декодированием. В разметке этого набора у спанов нет типа, поэтому итоговый MLP там отключён.
 
@@ -61,7 +77,7 @@ python3.12 -m venv .venv-h100
 PY=.venv-h100/bin/python
 "$PY" -m pip install -r requirements-h100-cu128.txt
 printf '%s\n' '{"id":"demo","context":"The company was founded in 2018.","prompt":"When was it founded?","response":"The company was founded in 2015."}' > runs/demo-input.jsonl
-"$PY" -m shroom predict --checkpoint runs/ragtruth-echo/best.pt \
+"$PY" -m shroom predict --checkpoint runs/rag-mix-01/inference.pt --topk-only \
   --input runs/demo-input.jsonl --out runs/demo
 ```
 

@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "n": 54,
+    "total_chars": 9036,
+    "median_chars": 134.5,
+    "single_token": null
+  },
+  "token": {
+    "n": 80,
+    "total_chars": 8401,
+    "median_chars": 56.5,
+    "single_token": 9
+  },
+  "new_only": {
+    "n": 34,
+    "total_chars": 1696,
+    "median_chars": 21.5,
+    "single_token": 7
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 11,
+  "longest": 81758,
+  "dev_verified": 10,
+  "status": "smoke_ok",
+  "pid": 1501091,
+  "done": 477,
+  "train": 1,
+  "dev": 476,
+  "tp_train": 0,
+  "tp_dev": 413,
+  "tokens": 93487,
+  "seconds": 19.9,
+  "peak_gib": 33.37,
+  "updated": 1798395115.5281103
+}

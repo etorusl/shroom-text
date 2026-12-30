@@ -1,0 +1,29 @@
+{
+  "state": {
+    "method": "baseline",
+    "n_fit": 1122,
+    "seed": 13,
+    "smoke": false
+  },
+  "policy": {
+    "g_thr": 0.5,
+    "tau": 0.5,
+    "feasible": true
+  },
+  "features": [
+    "gate",
+    "top5pct",
+    "top1pct",
+    "top10pct",
+    "max_p",
+    "mean_p",
+    "std_p",
+    "log1p_response_chars",
+    "log1p_context_tokens"
+  ],
+  "diagnostic_score": "min(g,topk)",
+  "checkpoint": "d85849cae8341648778f3fa8f6885db6045def3fbbaf5f6442c62a524aa32984",
+  "smoke": false,
+  "n_dev": 1122,
+  "dev_sha256": "661b291a96f85a71bf9fbd7f736b9cac0b7f8cabf4eb7c0037748d08723011fa"
+}

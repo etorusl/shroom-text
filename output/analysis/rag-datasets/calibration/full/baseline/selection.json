@@ -1,0 +1,183 @@
+{
+  "n": 2129,
+  "positive": 613,
+  "eligible": 627,
+  "seed": 13,
+  "n_folds": 5,
+  "folds": [
+    {
+      "fold": 0,
+      "n": 429,
+      "n_fit": 1700,
+      "positive": 125,
+      "eligible": 123,
+      "groups": 115,
+      "groups_sha256": "91fcf7385ec1b403197044342a96a83eb4416b4b5c67b3543c64ce5528b6fd97",
+      "sources": {
+        "ragtruth": 60,
+        "ragognize": 148,
+        "techqa": 60,
+        "cuad": 105,
+        "trivia": 56
+      }
+    },
+    {
+      "fold": 1,
+      "n": 420,
+      "n_fit": 1709,
+      "positive": 120,
+      "eligible": 135,
+      "groups": 115,
+      "groups_sha256": "19bd3b3c92eb719f0f9798750cda6ac393062b79e2d24c3372efe9c04148ad27",
+      "sources": {
+        "ragtruth": 59,
+        "ragognize": 132,
+        "techqa": 62,
+        "cuad": 105,
+        "trivia": 62
+      }
+    },
+    {
+      "fold": 2,
+      "n": 422,
+      "n_fit": 1707,
+      "positive": 102,
+      "eligible": 103,
+      "groups": 115,
+      "groups_sha256": "8d5b0c779b02dc08f4fb3d5525a71bb8e0a820760fe733d77351fa2a72732e6e",
+      "sources": {
+        "ragtruth": 60,
+        "ragognize": 144,
+        "techqa": 60,
+        "cuad": 100,
+        "trivia": 58
+      }
+    },
+    {
+      "fold": 3,
+      "n": 419,
+      "n_fit": 1710,
+      "positive": 112,
+      "eligible": 120,
+      "groups": 115,
+      "groups_sha256": "8cdf4d6d80109f0472100548706652de8357446f469bee128d07f3f460c98290",
+      "sources": {
+        "ragtruth": 58,
+        "ragognize": 140,
+        "techqa": 60,
+        "cuad": 100,
+        "trivia": 61
+      }
+    },
+    {
+      "fold": 4,
+      "n": 439,
+      "n_fit": 1690,
+      "positive": 154,
+      "eligible": 146,
+      "groups": 115,
+      "groups_sha256": "c769631db6c723fd2695da994f56fbc3f1ea7f8f3c43b06a402f741918793ebd",
+      "sources": {
+        "ragtruth": 58,
+        "ragognize": 148,
+        "techqa": 60,
+        "cuad": 100,
+        "trivia": 73
+      }
+    }
+  ],
+  "folds_sha256": "9075b257b127ecdbfd037ecf5e8c063ee7c84b0e1cd6be5fa99b5973c7549edf",
+  "response": {
+    "tp": 413,
+    "fp": 83,
+    "fn": 200,
+    "tn": 1433,
+    "precision": 0.8326612903225806,
+    "recall": 0.6737357259380098,
+    "f1": 0.7448151487826871
+  },
+  "calibration": {
+    "n": 2129,
+    "positive_rate": 0.2879286049788633,
+    "mean_score": 0.2449572371618822,
+    "brier": 0.0940638239413513,
+    "nll": 0.3199492099336394,
+    "ece": 0.04443545108054794,
+    "reliability": [
+      {
+        "low": 0.0,
+        "high": 0.1,
+        "n": 1311,
+        "mean_score": 0.020488210494230837,
+        "positive_rate": 0.05263157894736842
+      },
+      {
+        "low": 0.1,
+        "high": 0.2,
+        "n": 116,
+        "mean_score": 0.14620113436703086,
+        "positive_rate": 0.2413793103448276
+      },
+      {
+        "low": 0.2,
+        "high": 0.3,
+        "n": 67,
+        "mean_score": 0.24690369633064504,
+        "positive_rate": 0.373134328358209
+      },
+      {
+        "low": 0.3,
+        "high": 0.4,
+        "n": 72,
+        "mean_score": 0.3501011422885321,
+        "positive_rate": 0.5
+      },
+      {
+        "low": 0.4,
+        "high": 0.5,
+        "n": 55,
+        "mean_score": 0.4534825406330251,
+        "positive_rate": 0.5454545454545454
+      },
+      {
+        "low": 0.5,
+        "high": 0.6,
+        "n": 45,
+        "mean_score": 0.5493164368399149,
+        "positive_rate": 0.6444444444444445
+      },
+      {
+        "low": 0.6,
+        "high": 0.7,
+        "n": 67,
+        "mean_score": 0.6551103440324934,
+        "positive_rate": 0.7014925373134329
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 101,
+        "mean_score": 0.7481041250897708,
+        "positive_rate": 0.7326732673267327
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 133,
+        "mean_score": 0.8557265920683614,
+        "positive_rate": 0.9097744360902256
+      },
+      {
+        "low": 0.9,
+        "high": 1.0,
+        "n": 162,
+        "mean_score": 0.944576707729993,
+        "positive_rate": 0.9506172839506173
+      }
+    ],
+    "auroc": 0.9262408157467708,
+    "average_precision": 0.8524719014057934
+  },
+  "selection": "pooled_group_oof",
+  "precision_target": 0.7
+}

@@ -1,0 +1,187 @@
+{"phase": "load", "train": 4597, "dev": 295, "elapsed": 0.3, "peak_gib": 0.0}
+Loading weights:   0%|                                                                                                                                                                             | 0/677 [00:00<?, ?it/s]Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 677/677 [00:00<00:00, 8107.63it/s]
+{"phase": "encoded", "max_tokens": 1461, "tokens": 3221485, "elapsed": 39.8, "peak_gib": 0.04}
+{"phase": "prefix", "count": 252, "n": 4892, "tokens": 285723, "seconds": 10.61, "elapsed": 52.4, "peak_gib": 12.6}
+{"phase": "prefix", "count": 500, "n": 4892, "tokens": 529146, "seconds": 18.75, "elapsed": 60.5, "peak_gib": 12.61}
+{"phase": "prefix", "count": 752, "n": 4892, "tokens": 757625, "seconds": 26.41, "elapsed": 68.2, "peak_gib": 12.61}
+{"phase": "prefix", "count": 1000, "n": 4892, "tokens": 970270, "seconds": 33.51, "elapsed": 75.3, "peak_gib": 12.61}
+{"phase": "prefix", "count": 1252, "n": 4892, "tokens": 1175762, "seconds": 40.29, "elapsed": 82.0, "peak_gib": 12.61}
+{"phase": "prefix", "count": 1502, "n": 4892, "tokens": 1370826, "seconds": 46.73, "elapsed": 88.5, "peak_gib": 12.61}
+{"phase": "prefix", "count": 1752, "n": 4892, "tokens": 1556911, "seconds": 52.84, "elapsed": 94.6, "peak_gib": 12.61}
+{"phase": "prefix", "count": 2002, "n": 4892, "tokens": 1734506, "seconds": 58.69, "elapsed": 100.4, "peak_gib": 12.61}
+{"phase": "prefix", "count": 2255, "n": 4892, "tokens": 1906422, "seconds": 64.32, "elapsed": 106.1, "peak_gib": 12.61}
+{"phase": "prefix", "count": 2501, "n": 4892, "tokens": 2066411, "seconds": 69.6, "elapsed": 111.3, "peak_gib": 12.61}
+{"phase": "prefix", "count": 2753, "n": 4892, "tokens": 2223257, "seconds": 74.73, "elapsed": 116.5, "peak_gib": 12.61}
+{"phase": "prefix", "count": 3004, "n": 4892, "tokens": 2371625, "seconds": 79.61, "elapsed": 121.4, "peak_gib": 12.61}
+{"phase": "prefix", "count": 3256, "n": 4892, "tokens": 2513073, "seconds": 84.24, "elapsed": 126.0, "peak_gib": 12.61}
+{"phase": "prefix", "count": 3501, "n": 4892, "tokens": 2643293, "seconds": 88.49, "elapsed": 130.2, "peak_gib": 12.61}
+{"phase": "prefix", "count": 3752, "n": 4892, "tokens": 2769384, "seconds": 92.62, "elapsed": 134.4, "peak_gib": 12.61}
+{"phase": "prefix", "count": 4000, "n": 4892, "tokens": 2886674, "seconds": 96.5, "elapsed": 138.2, "peak_gib": 12.61}
+{"phase": "prefix", "count": 4252, "n": 4892, "tokens": 2997723, "seconds": 100.16, "elapsed": 141.9, "peak_gib": 12.61}
+{"phase": "prefix", "count": 4501, "n": 4892, "tokens": 3098030, "seconds": 103.43, "elapsed": 145.2, "peak_gib": 12.61}
+{"phase": "prefix", "count": 4758, "n": 4892, "tokens": 3186708, "seconds": 106.34, "elapsed": 148.1, "peak_gib": 12.61}
+{"phase": "prefix", "count": 4892, "n": 4892, "tokens": 3221485, "seconds": 107.5, "elapsed": 149.2, "peak_gib": 12.61}
+{"phase": "smoke", "step": 1, "longest": 1433, "grad": 4.22755765914917, "head": 0.9989942312240601, "up": 0.04483604431152344, "down": 0.0, "elapsed": 158.8, "peak_gib": 12.61}
+{"phase": "smoke", "step": 2, "longest": 1433, "grad": 2.7548775672912598, "head": 0.9965595006942749, "up": 0.08274885267019272, "down": 0.004615535493940115, "elapsed": 160.4, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 16, "n": 4597, "loss": 0.859825, "joint": false, "budget": 4096, "seconds": 0.5, "elapsed": 160.9, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 160, "n": 4597, "loss": 0.708, "joint": false, "budget": 4096, "seconds": 5.1, "elapsed": 165.5, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 320, "n": 4597, "loss": 0.636181, "joint": false, "budget": 4096, "seconds": 10.4, "elapsed": 170.8, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 480, "n": 4597, "loss": 0.596089, "joint": false, "budget": 4096, "seconds": 15.9, "elapsed": 176.3, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 640, "n": 4597, "loss": 0.599887, "joint": false, "budget": 4096, "seconds": 21.2, "elapsed": 181.6, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 800, "n": 4597, "loss": 0.61063, "joint": false, "budget": 4096, "seconds": 26.5, "elapsed": 186.9, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 960, "n": 4597, "loss": 0.587654, "joint": false, "budget": 4096, "seconds": 31.7, "elapsed": 192.1, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1120, "n": 4597, "loss": 0.56559, "joint": false, "budget": 4096, "seconds": 37.1, "elapsed": 197.5, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1280, "n": 4597, "loss": 0.55159, "joint": false, "budget": 4096, "seconds": 42.7, "elapsed": 203.1, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1440, "n": 4597, "loss": 0.534786, "joint": false, "budget": 4096, "seconds": 48.3, "elapsed": 208.7, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1600, "n": 4597, "loss": 0.518537, "joint": false, "budget": 4096, "seconds": 53.8, "elapsed": 214.2, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1760, "n": 4597, "loss": 0.509612, "joint": false, "budget": 4096, "seconds": 59.3, "elapsed": 219.7, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 1920, "n": 4597, "loss": 0.49004, "joint": false, "budget": 4096, "seconds": 64.8, "elapsed": 225.2, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2080, "n": 4597, "loss": 0.477354, "joint": false, "budget": 4096, "seconds": 70.2, "elapsed": 230.6, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2240, "n": 4597, "loss": 0.469298, "joint": false, "budget": 4096, "seconds": 75.3, "elapsed": 235.7, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2400, "n": 4597, "loss": 0.46015, "joint": false, "budget": 4096, "seconds": 81.0, "elapsed": 241.4, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2560, "n": 4597, "loss": 0.458449, "joint": false, "budget": 4096, "seconds": 86.4, "elapsed": 246.8, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2720, "n": 4597, "loss": 0.45731, "joint": false, "budget": 4096, "seconds": 91.8, "elapsed": 252.2, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 2880, "n": 4597, "loss": 0.452253, "joint": false, "budget": 4096, "seconds": 97.1, "elapsed": 257.5, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3040, "n": 4597, "loss": 0.452782, "joint": false, "budget": 4096, "seconds": 102.6, "elapsed": 263.0, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3200, "n": 4597, "loss": 0.445989, "joint": false, "budget": 4096, "seconds": 108.2, "elapsed": 268.6, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3360, "n": 4597, "loss": 0.438671, "joint": false, "budget": 4096, "seconds": 113.6, "elapsed": 274.0, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3520, "n": 4597, "loss": 0.43308, "joint": false, "budget": 4096, "seconds": 118.6, "elapsed": 279.0, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3680, "n": 4597, "loss": 0.431944, "joint": false, "budget": 4096, "seconds": 124.0, "elapsed": 284.4, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 3840, "n": 4597, "loss": 0.429505, "joint": false, "budget": 4096, "seconds": 129.2, "elapsed": 289.6, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 4000, "n": 4597, "loss": 0.424886, "joint": false, "budget": 4096, "seconds": 134.5, "elapsed": 294.9, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 4160, "n": 4597, "loss": 0.424761, "joint": false, "budget": 4096, "seconds": 139.9, "elapsed": 300.3, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 4320, "n": 4597, "loss": 0.420813, "joint": false, "budget": 4096, "seconds": 145.4, "elapsed": 305.8, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 4480, "n": 4597, "loss": 0.418083, "joint": false, "budget": 4096, "seconds": 150.6, "elapsed": 311.0, "peak_gib": 12.61}
+{"phase": "train", "epoch": 1, "count": 4597, "n": 4597, "loss": 0.415216, "joint": false, "budget": 4096, "seconds": 154.7, "elapsed": 315.1, "peak_gib": 12.61}
+{"phase": "validation", "epoch": 1, "train_loss": 0.41521585438856745, "threshold": 0.53, "dev_iou": 0.7456097709526935, "response": {"tp": 80, "fp": 18, "fn": 19, "support": 99, "precision": 0.8163265306122449, "recall": 0.8080808080808081, "f1": 0.8121827411167513, "tn": 178}, "char": {"tp": 10746, "fp": 8149, "fn": 4301, "support": 15047, "precision": 0.5687218840963217, "recall": 0.7141622914866751, "f1": 0.6331978080254552}, "dirty_hits": 73, "seconds": 164.03, "elapsed": 324.6, "peak_gib": 12.61}
+{"phase": "train", "epoch": 2, "count": 16, "n": 4597, "loss": 0.241672, "joint": true, "budget": 4096, "seconds": 1.9, "elapsed": 326.5, "peak_gib": 12.92}
+{"phase": "train", "epoch": 2, "count": 160, "n": 4597, "loss": 0.310796, "joint": true, "budget": 4096, "seconds": 17.9, "elapsed": 342.5, "peak_gib": 12.92}
+{"phase": "train", "epoch": 2, "count": 320, "n": 4597, "loss": 0.339137, "joint": true, "budget": 4096, "seconds": 34.7, "elapsed": 359.3, "peak_gib": 12.92}
+{"phase": "train", "epoch": 2, "count": 480, "n": 4597, "loss": 0.331502, "joint": true, "budget": 4096, "seconds": 51.6, "elapsed": 376.2, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 640, "n": 4597, "loss": 0.310445, "joint": true, "budget": 4096, "seconds": 68.8, "elapsed": 393.4, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 800, "n": 4597, "loss": 0.319625, "joint": true, "budget": 4096, "seconds": 85.5, "elapsed": 410.1, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 960, "n": 4597, "loss": 0.308686, "joint": true, "budget": 4096, "seconds": 103.6, "elapsed": 428.2, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 1120, "n": 4597, "loss": 0.322378, "joint": true, "budget": 4096, "seconds": 119.9, "elapsed": 444.5, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 1280, "n": 4597, "loss": 0.321431, "joint": true, "budget": 4096, "seconds": 137.7, "elapsed": 462.3, "peak_gib": 12.94}
+{"phase": "train", "epoch": 2, "count": 1440, "n": 4597, "loss": 0.320944, "joint": true, "budget": 4096, "seconds": 155.2, "elapsed": 479.8, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 1600, "n": 4597, "loss": 0.316579, "joint": true, "budget": 4096, "seconds": 172.6, "elapsed": 497.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 1760, "n": 4597, "loss": 0.31987, "joint": true, "budget": 4096, "seconds": 188.6, "elapsed": 513.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 1920, "n": 4597, "loss": 0.322576, "joint": true, "budget": 4096, "seconds": 205.8, "elapsed": 530.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2080, "n": 4597, "loss": 0.320403, "joint": true, "budget": 4096, "seconds": 221.9, "elapsed": 546.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2240, "n": 4597, "loss": 0.319382, "joint": true, "budget": 4096, "seconds": 239.2, "elapsed": 563.8, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2400, "n": 4597, "loss": 0.319668, "joint": true, "budget": 4096, "seconds": 257.8, "elapsed": 582.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2560, "n": 4597, "loss": 0.321957, "joint": true, "budget": 4096, "seconds": 275.3, "elapsed": 599.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2720, "n": 4597, "loss": 0.319553, "joint": true, "budget": 4096, "seconds": 291.9, "elapsed": 616.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 2880, "n": 4597, "loss": 0.316578, "joint": true, "budget": 4096, "seconds": 308.9, "elapsed": 633.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3040, "n": 4597, "loss": 0.313706, "joint": true, "budget": 4096, "seconds": 326.1, "elapsed": 650.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3200, "n": 4597, "loss": 0.313565, "joint": true, "budget": 4096, "seconds": 344.0, "elapsed": 668.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3360, "n": 4597, "loss": 0.309539, "joint": true, "budget": 4096, "seconds": 361.6, "elapsed": 686.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3520, "n": 4597, "loss": 0.305974, "joint": true, "budget": 4096, "seconds": 379.7, "elapsed": 704.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3680, "n": 4597, "loss": 0.311328, "joint": true, "budget": 4096, "seconds": 396.8, "elapsed": 721.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 3840, "n": 4597, "loss": 0.311263, "joint": true, "budget": 4096, "seconds": 414.2, "elapsed": 738.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 4000, "n": 4597, "loss": 0.315322, "joint": true, "budget": 4096, "seconds": 431.7, "elapsed": 756.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 4160, "n": 4597, "loss": 0.314039, "joint": true, "budget": 4096, "seconds": 448.4, "elapsed": 773.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 4320, "n": 4597, "loss": 0.313243, "joint": true, "budget": 4096, "seconds": 464.5, "elapsed": 789.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 4480, "n": 4597, "loss": 0.313665, "joint": true, "budget": 4096, "seconds": 482.0, "elapsed": 806.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 2, "count": 4597, "n": 4597, "loss": 0.310178, "joint": true, "budget": 4096, "seconds": 494.5, "elapsed": 819.1, "peak_gib": 13.04}
+{"phase": "validation", "epoch": 2, "train_loss": 0.3101780959217606, "threshold": 0.53, "dev_iou": 0.7570557633748906, "response": {"tp": 77, "fp": 12, "fn": 22, "support": 99, "precision": 0.8651685393258427, "recall": 0.7777777777777778, "f1": 0.8191489361702128, "tn": 184}, "char": {"tp": 9755, "fp": 7192, "fn": 5292, "support": 15047, "precision": 0.5756181034991444, "recall": 0.6483019871070645, "f1": 0.6098018378445959}, "dirty_hits": 70, "seconds": 503.85, "elapsed": 828.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 16, "n": 4597, "loss": 0.173728, "joint": true, "budget": 4096, "seconds": 1.5, "elapsed": 830.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 160, "n": 4597, "loss": 0.337884, "joint": true, "budget": 4096, "seconds": 17.3, "elapsed": 845.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 320, "n": 4597, "loss": 0.278734, "joint": true, "budget": 4096, "seconds": 34.6, "elapsed": 863.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 480, "n": 4597, "loss": 0.267207, "joint": true, "budget": 4096, "seconds": 51.6, "elapsed": 880.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 640, "n": 4597, "loss": 0.255027, "joint": true, "budget": 4096, "seconds": 69.0, "elapsed": 897.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 800, "n": 4597, "loss": 0.259518, "joint": true, "budget": 4096, "seconds": 85.5, "elapsed": 914.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 960, "n": 4597, "loss": 0.262383, "joint": true, "budget": 4096, "seconds": 103.0, "elapsed": 931.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1120, "n": 4597, "loss": 0.25911, "joint": true, "budget": 4096, "seconds": 120.2, "elapsed": 948.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1280, "n": 4597, "loss": 0.258773, "joint": true, "budget": 4096, "seconds": 137.1, "elapsed": 965.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1440, "n": 4597, "loss": 0.253177, "joint": true, "budget": 4096, "seconds": 153.8, "elapsed": 982.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1600, "n": 4597, "loss": 0.25042, "joint": true, "budget": 4096, "seconds": 171.2, "elapsed": 999.8, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1760, "n": 4597, "loss": 0.247254, "joint": true, "budget": 4096, "seconds": 188.0, "elapsed": 1016.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 1920, "n": 4597, "loss": 0.244479, "joint": true, "budget": 4096, "seconds": 205.0, "elapsed": 1033.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2080, "n": 4597, "loss": 0.243216, "joint": true, "budget": 4096, "seconds": 222.8, "elapsed": 1051.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2240, "n": 4597, "loss": 0.242473, "joint": true, "budget": 4096, "seconds": 240.4, "elapsed": 1069.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2400, "n": 4597, "loss": 0.241716, "joint": true, "budget": 4096, "seconds": 257.9, "elapsed": 1086.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2560, "n": 4597, "loss": 0.242435, "joint": true, "budget": 4096, "seconds": 275.3, "elapsed": 1104.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2720, "n": 4597, "loss": 0.245546, "joint": true, "budget": 4096, "seconds": 293.1, "elapsed": 1121.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 2880, "n": 4597, "loss": 0.248657, "joint": true, "budget": 4096, "seconds": 309.6, "elapsed": 1138.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3040, "n": 4597, "loss": 0.250844, "joint": true, "budget": 4096, "seconds": 327.3, "elapsed": 1156.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3200, "n": 4597, "loss": 0.247036, "joint": true, "budget": 4096, "seconds": 344.4, "elapsed": 1173.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3360, "n": 4597, "loss": 0.243899, "joint": true, "budget": 4096, "seconds": 361.7, "elapsed": 1190.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3520, "n": 4597, "loss": 0.245537, "joint": true, "budget": 4096, "seconds": 378.8, "elapsed": 1207.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3680, "n": 4597, "loss": 0.247848, "joint": true, "budget": 4096, "seconds": 396.9, "elapsed": 1225.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 3840, "n": 4597, "loss": 0.249561, "joint": true, "budget": 4096, "seconds": 412.4, "elapsed": 1241.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 4000, "n": 4597, "loss": 0.248311, "joint": true, "budget": 4096, "seconds": 428.5, "elapsed": 1257.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 4160, "n": 4597, "loss": 0.24638, "joint": true, "budget": 4096, "seconds": 445.3, "elapsed": 1274.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 4320, "n": 4597, "loss": 0.246189, "joint": true, "budget": 4096, "seconds": 463.0, "elapsed": 1291.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 4480, "n": 4597, "loss": 0.247602, "joint": true, "budget": 4096, "seconds": 480.0, "elapsed": 1308.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 3, "count": 4597, "n": 4597, "loss": 0.247283, "joint": true, "budget": 4096, "seconds": 493.3, "elapsed": 1322.0, "peak_gib": 13.04}
+{"phase": "validation", "epoch": 3, "train_loss": 0.24728300604115938, "threshold": 0.59, "dev_iou": 0.758194715018306, "response": {"tp": 78, "fp": 13, "fn": 21, "support": 99, "precision": 0.8571428571428571, "recall": 0.7878787878787878, "f1": 0.8210526315789474, "tn": 183}, "char": {"tp": 9788, "fp": 7141, "fn": 5259, "support": 15047, "precision": 0.5781794553724379, "recall": 0.6504951153053765, "f1": 0.6122091568676508}, "dirty_hits": 72, "seconds": 502.64, "elapsed": 1331.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 16, "n": 4597, "loss": 0.060211, "joint": true, "budget": 4096, "seconds": 1.9, "elapsed": 1333.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 160, "n": 4597, "loss": 0.145273, "joint": true, "budget": 4096, "seconds": 18.0, "elapsed": 1349.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 320, "n": 4597, "loss": 0.155561, "joint": true, "budget": 4096, "seconds": 34.7, "elapsed": 1366.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 480, "n": 4597, "loss": 0.157573, "joint": true, "budget": 4096, "seconds": 51.6, "elapsed": 1383.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 640, "n": 4597, "loss": 0.162993, "joint": true, "budget": 4096, "seconds": 68.6, "elapsed": 1400.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 800, "n": 4597, "loss": 0.185471, "joint": true, "budget": 4096, "seconds": 86.6, "elapsed": 1418.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 960, "n": 4597, "loss": 0.188577, "joint": true, "budget": 4096, "seconds": 103.6, "elapsed": 1435.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1120, "n": 4597, "loss": 0.193393, "joint": true, "budget": 4096, "seconds": 120.4, "elapsed": 1452.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1280, "n": 4597, "loss": 0.196085, "joint": true, "budget": 4096, "seconds": 137.3, "elapsed": 1468.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1440, "n": 4597, "loss": 0.200862, "joint": true, "budget": 4096, "seconds": 153.8, "elapsed": 1485.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1600, "n": 4597, "loss": 0.199138, "joint": true, "budget": 4096, "seconds": 170.7, "elapsed": 1502.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1760, "n": 4597, "loss": 0.196141, "joint": true, "budget": 4096, "seconds": 187.8, "elapsed": 1519.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 1920, "n": 4597, "loss": 0.198918, "joint": true, "budget": 4096, "seconds": 205.3, "elapsed": 1536.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2080, "n": 4597, "loss": 0.19742, "joint": true, "budget": 4096, "seconds": 223.2, "elapsed": 1554.8, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2240, "n": 4597, "loss": 0.199101, "joint": true, "budget": 4096, "seconds": 241.1, "elapsed": 1572.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2400, "n": 4597, "loss": 0.200639, "joint": true, "budget": 4096, "seconds": 258.9, "elapsed": 1590.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2560, "n": 4597, "loss": 0.200356, "joint": true, "budget": 4096, "seconds": 275.9, "elapsed": 1607.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2720, "n": 4597, "loss": 0.201395, "joint": true, "budget": 4096, "seconds": 292.7, "elapsed": 1624.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 2880, "n": 4597, "loss": 0.199578, "joint": true, "budget": 4096, "seconds": 309.0, "elapsed": 1640.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3040, "n": 4597, "loss": 0.198745, "joint": true, "budget": 4096, "seconds": 326.3, "elapsed": 1657.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3200, "n": 4597, "loss": 0.200062, "joint": true, "budget": 4096, "seconds": 343.3, "elapsed": 1674.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3360, "n": 4597, "loss": 0.197579, "joint": true, "budget": 4096, "seconds": 360.4, "elapsed": 1692.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3520, "n": 4597, "loss": 0.19692, "joint": true, "budget": 4096, "seconds": 378.0, "elapsed": 1709.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3680, "n": 4597, "loss": 0.199078, "joint": true, "budget": 4096, "seconds": 395.0, "elapsed": 1726.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 3840, "n": 4597, "loss": 0.196492, "joint": true, "budget": 4096, "seconds": 413.1, "elapsed": 1744.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 4000, "n": 4597, "loss": 0.196372, "joint": true, "budget": 4096, "seconds": 431.0, "elapsed": 1762.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 4160, "n": 4597, "loss": 0.199221, "joint": true, "budget": 4096, "seconds": 447.9, "elapsed": 1779.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 4320, "n": 4597, "loss": 0.198716, "joint": true, "budget": 4096, "seconds": 465.8, "elapsed": 1797.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 4480, "n": 4597, "loss": 0.197352, "joint": true, "budget": 4096, "seconds": 484.1, "elapsed": 1815.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 4, "count": 4597, "n": 4597, "loss": 0.198989, "joint": true, "budget": 4096, "seconds": 496.2, "elapsed": 1827.8, "peak_gib": 13.04}
+{"phase": "validation", "epoch": 4, "train_loss": 0.19898925795875633, "threshold": 0.91, "dev_iou": 0.7436647609423469, "response": {"tp": 73, "fp": 13, "fn": 26, "support": 99, "precision": 0.8488372093023255, "recall": 0.7373737373737373, "f1": 0.7891891891891892, "tn": 183}, "char": {"tp": 8716, "fp": 6281, "fn": 6331, "support": 15047, "precision": 0.5811829032473161, "recall": 0.5792516780753638, "f1": 0.5802156836639595}, "dirty_hits": 64, "seconds": 505.64, "elapsed": 1837.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 16, "n": 4597, "loss": 0.04613, "joint": true, "budget": 4096, "seconds": 1.7, "elapsed": 1839.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 160, "n": 4597, "loss": 0.143529, "joint": true, "budget": 4096, "seconds": 17.5, "elapsed": 1854.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 320, "n": 4597, "loss": 0.176035, "joint": true, "budget": 4096, "seconds": 36.2, "elapsed": 1873.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 480, "n": 4597, "loss": 0.170822, "joint": true, "budget": 4096, "seconds": 52.9, "elapsed": 1890.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 640, "n": 4597, "loss": 0.155232, "joint": true, "budget": 4096, "seconds": 69.9, "elapsed": 1907.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 800, "n": 4597, "loss": 0.156458, "joint": true, "budget": 4096, "seconds": 87.5, "elapsed": 1924.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 960, "n": 4597, "loss": 0.145572, "joint": true, "budget": 4096, "seconds": 104.7, "elapsed": 1942.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1120, "n": 4597, "loss": 0.1441, "joint": true, "budget": 4096, "seconds": 121.9, "elapsed": 1959.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1280, "n": 4597, "loss": 0.145418, "joint": true, "budget": 4096, "seconds": 139.0, "elapsed": 1976.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1440, "n": 4597, "loss": 0.141304, "joint": true, "budget": 4096, "seconds": 155.2, "elapsed": 1992.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1600, "n": 4597, "loss": 0.141278, "joint": true, "budget": 4096, "seconds": 172.2, "elapsed": 2009.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1760, "n": 4597, "loss": 0.138573, "joint": true, "budget": 4096, "seconds": 189.6, "elapsed": 2027.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 1920, "n": 4597, "loss": 0.14451, "joint": true, "budget": 4096, "seconds": 206.9, "elapsed": 2044.3, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2080, "n": 4597, "loss": 0.14965, "joint": true, "budget": 4096, "seconds": 223.2, "elapsed": 2060.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2240, "n": 4597, "loss": 0.150071, "joint": true, "budget": 4096, "seconds": 240.4, "elapsed": 2077.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2400, "n": 4597, "loss": 0.152261, "joint": true, "budget": 4096, "seconds": 258.0, "elapsed": 2095.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2560, "n": 4597, "loss": 0.151102, "joint": true, "budget": 4096, "seconds": 275.5, "elapsed": 2112.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2720, "n": 4597, "loss": 0.150305, "joint": true, "budget": 4096, "seconds": 292.9, "elapsed": 2130.4, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 2880, "n": 4597, "loss": 0.149903, "joint": true, "budget": 4096, "seconds": 309.6, "elapsed": 2147.0, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3040, "n": 4597, "loss": 0.148159, "joint": true, "budget": 4096, "seconds": 326.7, "elapsed": 2164.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3200, "n": 4597, "loss": 0.14676, "joint": true, "budget": 4096, "seconds": 344.8, "elapsed": 2182.2, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3360, "n": 4597, "loss": 0.148001, "joint": true, "budget": 4096, "seconds": 363.1, "elapsed": 2200.6, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3520, "n": 4597, "loss": 0.147276, "joint": true, "budget": 4096, "seconds": 380.1, "elapsed": 2217.5, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3680, "n": 4597, "loss": 0.145388, "joint": true, "budget": 4096, "seconds": 397.2, "elapsed": 2234.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 3840, "n": 4597, "loss": 0.144994, "joint": true, "budget": 4096, "seconds": 414.4, "elapsed": 2251.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 4000, "n": 4597, "loss": 0.145754, "joint": true, "budget": 4096, "seconds": 431.5, "elapsed": 2268.9, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 4160, "n": 4597, "loss": 0.145869, "joint": true, "budget": 4096, "seconds": 449.7, "elapsed": 2287.1, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 4320, "n": 4597, "loss": 0.146076, "joint": true, "budget": 4096, "seconds": 466.3, "elapsed": 2303.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 4480, "n": 4597, "loss": 0.147603, "joint": true, "budget": 4096, "seconds": 483.2, "elapsed": 2320.7, "peak_gib": 13.04}
+{"phase": "train", "epoch": 5, "count": 4597, "n": 4597, "loss": 0.146921, "joint": true, "budget": 4096, "seconds": 496.1, "elapsed": 2333.5, "peak_gib": 13.04}
+{"phase": "validation", "epoch": 5, "train_loss": 0.14692106371681043, "threshold": 0.62, "dev_iou": 0.7575469363731719, "response": {"tp": 78, "fp": 12, "fn": 21, "support": 99, "precision": 0.8666666666666667, "recall": 0.7878787878787878, "f1": 0.8253968253968254, "tn": 184}, "char": {"tp": 9405, "fp": 7086, "fn": 5642, "support": 15047, "precision": 0.5703110787702383, "recall": 0.6250415365189074, "f1": 0.5964233622931068}, "dirty_hits": 70, "seconds": 505.43, "elapsed": 2343.1, "peak_gib": 13.04}
+{"phase": "test", "epoch": 3, "threshold": 0.59, "elapsed": 2343.3, "peak_gib": 13.04}
+{"phase": "prefix", "count": 253, "n": 875, "tokens": 218931, "seconds": 7.0, "elapsed": 2365.3, "peak_gib": 13.04}
+{"phase": "prefix", "count": 500, "n": 875, "tokens": 378850, "seconds": 12.0, "elapsed": 2370.3, "peak_gib": 13.04}
+{"phase": "prefix", "count": 751, "n": 875, "tokens": 505629, "seconds": 15.96, "elapsed": 2374.2, "peak_gib": 13.04}
+{"phase": "prefix", "count": 875, "n": 875, "tokens": 551086, "seconds": 17.39, "elapsed": 2375.7, "peak_gib": 13.04}
+Paired QA comparison {'tp': 132, 'fp': 54, 'fn': 28, 'support': 160, 'precision': 0.7096774193548387, 'recall': 0.825, 'f1': 0.7630057803468208, 'tn': 661} {'tp': 136, 'fp': 80, 'fn': 24, 'support': 160, 'precision': 0.6296296296296297, 'recall': 0.85, 'f1': 0.723404255319149, 'tn': 635}
+{"phase": "complete", "test": 875, "epoch": 3, "threshold": 0.59, "elapsed": 2406.4, "peak_gib": 13.04}
